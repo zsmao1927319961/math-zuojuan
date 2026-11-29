@@ -1,0 +1,86 @@
+{
+  "paper": {
+    "name": "郭伟冲刺四套卷2027 卷二（数学二）",
+    "date": "2026-11-29",
+    "total": 22,
+    "right": [2, 6, 7, 10, 11, 12, 14, 15, 17, 18, 19, 20],
+    "score_note": "选择1-10(5分/题) 填空11-16(5分/题) 解答17-22(17题10分,18-22各12分)。错题按 2026-11-29 试题册红圈标记录入（选1/3/4/5/8/9+填13/16+解21/22）；自报分数与做卷日期待补：按错题清单全扣硬算=86 分。",
+    "taken": true,
+    "answers": "1C 2D 3A 4C 5B 6B 7C 8B 9A 10D；11=1 12=(e^π+1)/(2π) 13=y=x+1 14=(0,0) 15=−x^(2/3) 16=−2；17 (1) y=ln|cos x| (2) 极大值 y(0)=0，无极小值；18 ln|2x+1|−(1/2)ln(x^2+x+1)+(√3/3)arctan((2x+1)/√3)+C；19 V=25π/27；20 2√2/15；21 证明见解析；22 k=1，f=y1^2+y2^2，P=αα^T+ββ^T=[[5/6,−1/6,1/3],[−1/6,5/6,1/3],[1/3,1/3,1/3]]",
+    "spages": ["images/zw4b_pages/p1.jpg", "images/zw4b_pages/p2.jpg", "images/zw4b_pages/p3.jpg", "images/zw4b_pages/p4.jpg"],
+    "reviewed": "2026-11-29",
+    "group": "郭伟冲刺四套卷2027"
+  },
+  "errors": [
+    {
+      "no": 1, "type": "选择", "score": 5, "subject": "高数", "chapter": "一元积分",
+      "kp": "定积分比大小（换元+对称性）",
+      "q": "设 $I_1=\\int_1^{e^{2\\pi}}\\dfrac{\\sin(\\ln t)}{t\\ln t}\\,dt$，$I_2=\\int_1^{e^{2\\pi}}\\dfrac{\\sin(\\ln t)}{t(2\\pi-\\ln t)}\\,dt$，$I_3=\\int_1^{e^{2\\pi}}\\dfrac{\\sin(\\ln t)}{t\\ln t(2\\pi-\\ln t)}\\,dt$，则（　）。\n(A) $I_3<I_1<I_2$　　(B) $I_3<I_2<I_1$\n(C) $I_2<I_3<I_1$　　(D) $I_1<I_2<I_3$",
+      "ans": "(C)",
+      "sol": "换元 $\\ln t=x$（$\\frac{dt}{t}=dx$，$t:1\\to e^{2\\pi}$ 对应 $x:0\\to2\\pi$）：$I_1=\\int_0^{2\\pi}\\frac{\\sin x}{x}dx$，$I_2=\\int_0^{2\\pi}\\frac{\\sin x}{2\\pi-x}dx$，$I_3=\\int_0^{2\\pi}\\frac{\\sin x}{x(2\\pi-x)}dx$。\n$I_1$：拆 $[0,\\pi]$ 与 $[\\pi,2\\pi]$，第二段换元 $x\\to x+\\pi$ 后合并，$I_1=\\int_0^{\\pi}\\left(\\frac1x-\\frac1{x+\\pi}\\right)\\sin x\\,dx>0$（两因子在 $(0,\\pi)$ 内均为正）。\n$I_2$：换元 $x\\to2\\pi-x$，$I_2=\\int_0^{2\\pi}\\frac{\\sin(2\\pi-x)}{x}dx=-\\int_0^{2\\pi}\\frac{\\sin x}{x}dx<0$。\n$I_3$：$g(x)=\\frac{\\sin x}{x(2\\pi-x)}$ 满足 $g(2\\pi-x)=-g(x)$（分子 $\\sin(2\\pi-x)=-\\sin x$ 变一次号、分母 $x\\to2\\pi-x$ 又变一次号，合起来奇对称），故 $I_3=0$。\n故 $I_2<0=I_3<I_1$，选 C。易错：判 $I_3$ 时对称性用错（当成偶对称会得 $I_3$ 最大），或忘了 $\\sin x$ 在 $[\\pi,2\\pi]$ 上为负。"
+    },
+    {
+      "no": 3, "type": "选择", "score": 5, "subject": "高数", "chapter": "极限",
+      "kp": "间断点分类（第一类计数）",
+      "q": "函数 $f(x)=\\dfrac{e^{\\frac1x}\\cdot\\ln|x+2|\\cdot\\left[1-\\cos(x-1)\\right]}{\\sin(\\pi x)}$ 的第一类间断点个数是（　）。\n(A) $3$　　(B) $2$　　(C) $1$　　(D) $4$",
+      "ans": "(A)",
+      "sol": "无定义点：$x=0$（$e^{1/x}$）、$x=-2$（$\\ln|x+2|$）与一切整数（$\\sin\\pi x$），即 $0,\\pm1,\\pm2,\\pm3,\\cdots$。\n$x\\to0^\\pm$：$e^{1/x}$ 一侧趋于 $+\\infty$，极限为 $\\infty$，第二类。\n$x\\to1$：$1-\\cos(x-1)\\sim\\frac{(x-1)^2}{2}$，$\\sin\\pi x=\\sin(\\pi+\\pi(x-1))\\sim-\\pi(x-1)$，极限为 $0$，可去间断（第一类）。\n$x\\to-1$：$\\ln|x+2|=\\ln\\left(1+(x+1)\\right)\\sim x+1$，$\\sin\\pi x\\sim-\\pi(x+1)$，极限 $=-\\dfrac{e^{-1}(1-\\cos2)}{\\pi}\\neq0$，跳跃间断（第一类）。\n$x\\to\\pm2$：$\\ln|x+2|\\to\\ln0=-\\infty$ 且 $\\sin(\\pm2\\pi)=0$，极限 $\\infty$，第二类。\n$x\\to-3$：$\\ln|x+2|=\\ln\\left(1-(x+3)\\right)\\sim-(x+3)$，$\\sin\\pi x=\\sin(-3\\pi+\\pi(x+3))\\sim-\\pi(x+3)$，极限 $=\\dfrac{1-\\cos4}{\\sqrt[3]e\\cdot\\pi}\\neq0$，跳跃间断（第一类）。\n其余整数 $k$（$\\pm4,\\pm5,\\cdots$）：$\\ln|k+2|\\neq0$、$1-\\cos(k-1)\\neq0$ 而 $\\sin\\pi k=0$，极限 $\\infty$，第二类。\n综上第一类间断点为 $1,-1,-3$，共 $3$ 个，选 A。易错：最容易漏掉 $x=-3$ 这个 $\\ln$ 与 $\\sin$ 同时趋于 0 的隐藏第一类点，也容易把 $\\pm2$ 的无穷型误当第一类。"
+    },
+    {
+      "no": 4, "type": "选择", "score": 5, "subject": "高数", "chapter": "导数概念",
+      "kp": "二阶可导的含义（定义嵌套+点态连续）",
+      "q": "设 $f''(x_0)$ 存在，下列说法正确的个数是（　）。\n① $f(x)$ 在 $x_0$ 的某邻域内连续；② $f(x)$ 在 $x_0$ 的某邻域内可导；\n③ $f'(x)$ 在 $x_0$ 处连续；④ $f'(x)$ 在 $x_0$ 的某去心邻域内连续。\n(A) $1$　　(B) $2$　　(C) $3$　　(D) $4$",
+      "ans": "(C)",
+      "sol": "$f''(x_0)=\\lim\\limits_{h\\to0}\\dfrac{f'(x_0+h)-f'(x_0)}{h}$ 要有意义，必须 $f'(x)$ 在 $x_0$ 的某邻域内处处存在 ⟹ ② 对；邻域内每点可导，逐点用“可导必连续” ⟹ ① 对。\n③ 对：把 $f‘$ 看成一个函数，条件即“$f’$ 在 $x_0$ 可导”，可导必连续；硬算：差商有有限极限 ⟹ 分子 $f'(x_0+h)-f'(x_0)$ 必随 $h\\to0$ 缩到 $0$。\n④ 错：“可导必连续”是点态工具，$f''(x_0)$ 存在只管住 $f‘$ 在 $x_0$ 这一个点的连续性；去心邻域内其他点只知道 $f’$ 存在、不知道 $f‘$ 在那些点可不可导。反例：$f(x)=\\sum\\limits_{n=1}^{\\infty}2^{-n}\\left(x-\\tfrac1n\\right)^2\\sin\\dfrac{1}{x-\\tfrac1n}$，$f’‘$ 在 $0$ 存在，但 $f’$ 在每个 $x=\\tfrac1n$ 处都不连续。\n综上 ①②③ 对、④ 错，共 $3$ 个，选 C。易错：最大坑是 ④——把“$f‘$ 在 $x_0$ 连续”擅自扩大成“$f’$ 在去心邻域连续”。"
+    },
+    {
+      "no": 5, "type": "选择", "score": 5, "subject": "高数", "chapter": "一元积分",
+      "kp": "反常积分敛散性（含瑕点拆段）",
+      "q": "反常积分 ① $\\int_1^{+\\infty}\\dfrac{\\ln x}{x^2}\\,dx$，② $\\int_1^{+\\infty}\\dfrac1x\\ln\\left(1-\\dfrac1x\\right)dx$ 的敛散性为（　）。\n(A) ①收敛，②发散　　(B) ①收敛，②收敛\n(C) ①发散，②收敛　　(D) ①发散，②发散",
+      "ans": "(B)",
+      "sol": "① 令 $x=\\dfrac1t$：$\\int_1^{+\\infty}\\dfrac{\\ln x}{x^2}dx=\\int_0^1(-\\ln t)\\,dt=1$，收敛。\n② 拆 $\\int_1^{+\\infty}=\\int_1^2+\\int_2^{+\\infty}$（$x=1$ 是瑕点）。$x\\to1^+$：$\\dfrac{\\ln(1-\\frac1x)}{x}=\\dfrac{\\ln(x-1)-\\ln x}{x}\\sim\\ln(x-1)$，而 $\\int_1^2\\ln(x-1)\\,dx$ 收敛；$x\\to+\\infty$：$\\ln\\left(1-\\dfrac1x\\right)\\sim-\\dfrac1x$，被积函数 $\\sim-\\dfrac1{x^2}$，$\\int_2^{+\\infty}\\dfrac{dx}{x^2}$ 收敛。两段均收敛 ⟹ ② 收敛。综上①②均收敛，选 B。易错：② 的下限 $1$ 是瑕点，不拆段直接只看 $+\\infty$ 端会漏判。"
+    },
+    {
+      "no": 8, "type": "选择", "score": 5, "subject": "线代", "chapter": "矩阵",
+      "kp": "反对称矩阵的秩+秩不等式",
+      "q": "设 $A$ 为 3 阶非零的反对称矩阵，矩阵 $B=\\begin{pmatrix}a&b&1\\\\0&4&0\\\\3&6&4\\end{pmatrix}$ 且 $r(AB-A)=1$，则必有（　）。\n(A) $Ax=0$ 仅有零解，$Bx=0$ 仅有零解\n(B) $Ax=0$ 有非零解，$Bx=0$ 仅有零解\n(C) $Ax=0$ 仅有零解，$Bx=0$ 有非零解\n(D) $Ax=0$ 有非零解，$Bx=0$ 有非零解",
+      "ans": "(B)",
+      "sol": "$A^T=-A\\Rightarrow|A|=(-1)^3|A|\\Rightarrow|A|=0$（奇数阶反对称行列式必为 $0$），$r(A)=1$ 或 $2$；若 $r(A)=1$，则 $A$ 至少两行全为零，结合 $A^T=-A$ 可推 $A=O$，与“非零”矛盾，故 $r(A)=2$，$Ax=0$ 有非零解。\n$r(AB-A)=r\\left(A(B-E)\\right)\\ge r(A)+r(B-E)-3\\Rightarrow1\\ge2+r(B-E)-3\\Rightarrow r(B-E)\\le2$，故 $|B-E|=\\begin{vmatrix}a-1&b&1\\\\0&3&0\\\\3&6&3\\end{vmatrix}=3\\left[3(a-1)-3\\right]=9(a-2)=0\\Rightarrow a=2$。\n$|B|=4(4a-3)\\neq0\\Rightarrow r(B)=3$，$Bx=0$ 仅有零解。选 B。易错：只推出 $|A|=0$ 就选“有非零解”不稳——必须用“非零反对称”排除 $r(A)=1$ 才能落到 $r(A)=2$。"
+    },
+    {
+      "no": 9, "type": "选择", "score": 5, "subject": "线代", "chapter": "线性方程组",
+      "kp": "A(BA+C)=0 型解结构与秩",
+      "q": "设 $A,B$ 分别为 $m\\times n$ 与 $n\\times m$ 矩阵，$n$ 阶矩阵 $C$ 的行列式不为零，且 $r(A)=r<n$，$A(BA+C)=0$，则下列说法（　）。\n① $r(BA+C)=n-r$；\n② 线性方程组 $Ax=0$ 的通解为 $x=(BA+C)\\gamma$，其中 $\\gamma$ 为任意的 $n$ 维列向量。\n(A) ①②均对　　(B) ①错，②对　　(C) ①对，②错　　(D) ①②均错",
+      "ans": "(A)",
+      "sol": "$A(BA+C)=O$ 说明 $BA+C$ 的每个列向量都是 $Ax=0$ 的解，故 $r(BA+C)\\le n-r$。\n反证：若 $r(BA+C)<n-r$，则 $r\\binom{A}{BA+C}\\le r(A)+r(BA+C)<n$，方程组 $\\begin{cases}Ax=0\\\\(BA+C)x=0\\end{cases}$ 有非零解 $\\eta$：$A\\eta=0$，且 $(BA+C)\\eta=BA\\eta+C\\eta=C\\eta=0$，与 $C$ 可逆矛盾。故 $r(BA+C)=n-r$，① 对。\n②：$BA+C$ 的列向量都落在 $Ax=0$ 的解空间里，且其秩恰为解空间维数 $n-r$，故其列向量组与 $Ax=0$ 的基础解系等价，通解可写成 $x=(BA+C)\\gamma$（$\\gamma$ 任意），② 对。选 A。易错：② 要“都是解 + 秩等于解空间维数”两条一起说才能下结论，漏秩的论证会误选 C。"
+    },
+    {
+      "no": 13, "type": "填空", "score": 5, "subject": "高数", "chapter": "导数应用",
+      "kp": "斜渐近线（含振荡项）",
+      "q": "曲线 $y=x\\left(1+\\sin\\dfrac1x\\right)$ 的斜渐近线方程为 ______。",
+      "ans": "$y=x+1$",
+      "sol": "$k=\\lim\\limits_{x\\to\\infty}\\dfrac yx=\\lim\\limits_{x\\to\\infty}\\left(1+\\sin\\dfrac1x\\right)=1$；$b=\\lim\\limits_{x\\to\\infty}(y-kx)=\\lim\\limits_{x\\to\\infty}x\\sin\\dfrac1x$，令 $u=\\dfrac1x$ 得 $\\lim\\limits_{u\\to0}\\dfrac{\\sin u}{u}=1$。故斜渐近线 $y=x+1$。易错：$x\\sin\\frac1x$ 是 $\\infty\\cdot0$ 型，靠重要极限收敛到 $1$，不是发散，别漏。"
+    },
+    {
+      "no": 16, "type": "填空", "score": 5, "subject": "线代", "chapter": "线性方程组",
+      "kp": "解集包含关系定秩（解全是+有不同解）",
+      "q": "已知 $A=\\begin{pmatrix}1&0&3\\\\0&1&a\\\\0&1&a\\end{pmatrix}$，$B=\\begin{pmatrix}1&2\\\\1&2\\\\b&4\\end{pmatrix}$，方程组 $Ax=0$ 的解全是 $B^Tx=0$ 的解，但二者有不同解，则 $ab=$ ______。",
+      "ans": "$-2$",
+      "sol": "$r(A)=2$（后两行相同）。“解全是”$\\Leftrightarrow r\\binom{A}{B^T}=r(A)=2$；“有不同解”$\\Rightarrow B^Tx=0$ 的解集真包含 $Ax=0$ 的解集。若 $r(B)=r(A)=2$，两解空间维数都是 $3-2=1$，真包含则维数必严格变大，矛盾，故 $r(B)<2$；又 $1\\le r(B)\\le2$，故 $r(B)=1$：$B$ 的三行全成比例 $\\Rightarrow[b,4]=2[1,2]\\Rightarrow b=2$。\n再由 $r\\binom{A}{B^T}=2$：把 $B^T$ 的行 $[1,1,2],[2,2,4]$ 拼入 $A$ 消元，$[2,2,4]-2[1,0,3]-2[0,1,a]=[0,0,-2-2a]$ 必为零行 $\\Rightarrow a=-1$。\n故 $ab=-2$。易错：漏掉“有不同解”这个反向条件就会按同解处理；$r(B)=1$ 的来源正是“解集真包含 ⟹ 维数严格变大”。"
+    },
+    {
+      "no": 21, "type": "解答", "score": 12, "subject": "高数", "chapter": "极限",
+      "kp": "递推数列极限存在（拉格朗日+单调有界）",
+      "q": "已知数列 $\\{a_n\\}$ 满足 $a_{n+1}-a_n=e^{-a_n}$，$a_0=1$，$n=0,1,2,\\cdots$。\n（1）证明：$e^{a_{n+1}}-e^{a_n}>1$；\n（2）构造 $b_n=a_n-\\ln n$，证明数列 $\\{b_n\\}$ 极限存在。",
+      "ans": "证明见解析",
+      "sol": "（1）$a_{n+1}-a_n=e^{-a_n}>0$，故 $\\{a_n\\}$ 单调递增且 $a_n\\ge a_0=1$。对 $e^x$ 在 $[a_n,a_{n+1}]$ 上用拉格朗日中值定理：存在 $\\xi\\in(a_n,a_{n+1})$，使 $e^{a_{n+1}}-e^{a_n}=e^{\\xi}(a_{n+1}-a_n)=e^{\\xi-a_n}>e^0=1$（$\\xi>a_n$ 由递增保证）。\n（2）① 有下界：反复用（1），$e^{a_n}>e^{a_{n-1}}+1>e^{a_{n-2}}+2>\\cdots>e^{a_0}+n=e+n$，故 $a_n>\\ln(e+n)$，$b_n=a_n-\\ln n>\\ln(e+n)-\\ln n>0$，有下界。\n② 单调：$b_{n+1}-b_n=e^{-a_n}-\\left[\\ln(n+1)-\\ln n\\right]$；对 $\\ln x$ 在 $[n,n+1]$ 用拉格朗日，$\\ln(n+1)-\\ln n=\\dfrac1\\eta$（$n<\\eta<n+1$），故 $\\dfrac1{n+1}<\\ln(n+1)-\\ln n<\\dfrac1n$；又由 $a_n>\\ln(e+n)$ 得 $e^{-a_n}<\\dfrac1{e+n}$。于是 $b_{n+1}-b_n<\\dfrac1{e+n}-\\dfrac1{n+1}<0$（因 $e+n>n+1$），$\\{b_n\\}$ 单调递减。\n单调递减且有下界 ⟹ $\\{b_n\\}$ 极限存在。易错：本题全部工具就是两次拉格朗日（$e^x$、$\\ln x$）加单调有界；证下界用 $\\ln(e+n)-\\ln n>0$ 比硬估 $a_n$ 干净。"
+    },
+    {
+      "no": 22, "type": "解答", "score": 12, "subject": "线代", "chapter": "二次型",
+      "kp": "tr 型二次型+标准形+平方分解矩阵 P",
+      "q": "设 $f(x)=k\\left[\\mathrm{tr}\\left(\\alpha x^T\\right)\\right]^2+\\left[\\mathrm{tr}\\left(\\beta x^T\\right)\\right]^2$ 的二次型矩阵的迹为 $2$，其中\n$x=(x_1,x_2,x_3)^T$，$\\alpha=\\left(\\dfrac1{\\sqrt2},-\\dfrac1{\\sqrt2},0\\right)^T$，$\\beta=\\left(\\dfrac1{\\sqrt3},\\dfrac1{\\sqrt3},\\dfrac1{\\sqrt3}\\right)^T$。\n（1）求 $k$ 的值，并求正交矩阵 $Q$，将 $f(x)$ 化为标准形；\n（2）求一个实对称矩阵 $P$，使 $f(x)=(Px)^TPx$。",
+      "ans": "$k=1$；标准形 $f=y_1^2+y_2^2$；$P=\\alpha\\alpha^T+\\beta\\beta^T=\\begin{pmatrix}\\frac56&-\\frac16&\\frac13\\\\-\\frac16&\\frac56&\\frac13\\\\\\frac13&\\frac13&\\frac13\\end{pmatrix}$",
+      "sol": "$\\mathrm{tr}(\\alpha x^T)=x^T\\alpha=\\alpha^Tx$（1×3 乘 3×1 的迹即该数），故 $f(x)=k(\\alpha^Tx)^2+(\\beta^Tx)^2=x^T\\left(k\\alpha\\alpha^T+\\beta\\beta^T\\right)x$，二次型矩阵 $A=k\\alpha\\alpha^T+\\beta\\beta^T$。\n（1）$\\mathrm{tr}(A)=k\\,\\alpha^T\\alpha+\\beta^T\\beta=k+1=2\\Rightarrow k=1$。$\\alpha^T\\beta=0$，且 $A\\alpha=\\alpha(\\alpha^T\\alpha)+\\beta(\\beta^T\\alpha)=\\alpha$，$A\\beta=\\beta$，故 $\\alpha,\\beta$ 是属于 $\\lambda=1$ 的特征向量；$r(A)=r\\left[(\\alpha,\\beta)\\binom{\\alpha^T}{\\beta^T}\\right]\\le r(\\alpha,\\beta)\\le2<3$，故 $\\lambda=0$ 也是特征值，其特征向量 $\\gamma$ 与 $\\alpha,\\beta$ 都正交，解 $\\begin{cases}\\alpha^Tx=0\\\\\\beta^Tx=0\\end{cases}$ 取 $\\gamma=\\dfrac1{\\sqrt6}(1,1,-2)^T$。\n取正交矩阵 $Q=(\\alpha,\\beta,\\gamma)$，则 $Q^TAQ=\\Lambda=\\mathrm{diag}(1,1,0)$，令 $x=Qy$ 得标准形 $f=y_1^2+y_2^2$。\n（2）由 $A=Q\\Lambda Q^T$ 且 $\\Lambda^2=\\Lambda$，取 $P=Q\\Lambda Q^T=A$，则 $P^T=P$ 且 $P^2=A$，$f(x)=x^TAx=(Px)^TPx$ 成立。$P=\\alpha\\alpha^T+\\beta\\beta^T=\\begin{pmatrix}\\frac56&-\\frac16&\\frac13\\\\-\\frac16&\\frac56&\\frac13\\\\\\frac13&\\frac13&\\frac13\\end{pmatrix}$。易错：$P$ 不唯一（对角元开方可取 $\\pm1$），取 $P=A$ 最省事——本质是 $\\Lambda^2=\\Lambda$；别把 $P$ 当正交矩阵算。"
+    }
+  ]
+}

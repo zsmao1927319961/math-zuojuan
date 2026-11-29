@@ -385,6 +385,9 @@ function buildPapers(d){
 function renderSide(){
   var groups={}, order=[];
   DATA.forEach(function(p){ if(!groups[p.group]){ groups[p.group]=[]; order.push(p.group); } groups[p.group].push(p); });
+  /* 组序固定：真题错题 → 模考卷 → 各模拟卷系，模拟与真题错题分开整理；其余组按出现顺序排后 */
+  var gfirst=['真题错题','模考卷','张宇八套卷2027','李林六套卷2027','郭伟冲刺四套卷2027','李林终极预测4套卷2027'];
+  order=gfirst.filter(function(g){return groups[g];}).concat(order.filter(function(g){return gfirst.indexOf(g)<0;}));
   var html='<div class="side-cap"><span class="pill">📚 卷册</span><span class="n">'+DATA.length+' 套</span></div>';
   order.forEach(function(g){
     var list=groups[g];
@@ -395,7 +398,10 @@ function renderSide(){
     list.forEach(function(p){
       var vb = p.errors.length ? '<span class="vb has">'+p.errors.length+' 错</span>'
              : (p.vol&&p.vol.done ? '<span class="vb done">待录</span>' : '<span class="vb">未做</span>');
-      html+='<div class="vol" data-k="'+p.key+'"><span class="vn">'+escHtml(p.name.replace(p.group+' · ',''))+'</span>'+vb+'</div>';
+      var vn=p.name;
+      if(vn.indexOf(p.group+' · ')===0) vn=vn.slice((p.group+' · ').length);
+      else if(vn.indexOf(p.group)===0) vn=vn.slice(p.group.length).replace(/^[\s·]+/,'');
+      html+='<div class="vol" data-k="'+p.key+'"><span class="vn">'+escHtml(vn)+'</span>'+vb+'</div>';
     });
     html+='</div>';
   });
