@@ -248,14 +248,17 @@ function renderMixed(el, str){
     try{ katex.render(str, el, {throwOnError:false, macros:{'\frac':'\dfrac'}}); }catch(e){ el.textContent=str; }
     return;
   }
-  var parts=str.split('$');
-  for(var i=0;i<parts.length;i++){
-    if(!parts[i]) continue;
-    if(i%2===1){ var sp=document.createElement('span');
-      try{ katex.render(parts[i], sp, {throwOnError:false, macros:{'\frac':'\dfrac'}}); }catch(e){ sp.textContent=parts[i]; }
-      el.appendChild(sp);
-    } else { el.appendChild(document.createTextNode(parts[i])); }
+  var re=/\$\$([\s\S]+?)\$\$|\$([^$]+?)\$/g, m, last=0;
+  while((m=re.exec(str))!==null){
+    if(m.index>last) el.appendChild(document.createTextNode(str.slice(last,m.index)));
+    var sp=document.createElement('span');
+    var tex=m[1]!==undefined?m[1]:m[2];
+    try{ katex.render(tex, sp, {throwOnError:false, displayMode:m[1]!==undefined, macros:{'\frac':'\dfrac'}}); }
+    catch(e){ sp.textContent=m[0]; }
+    el.appendChild(sp);
+    last=re.lastIndex;
   }
+  if(last<str.length) el.appendChild(document.createTextNode(str.slice(last)));
 }
 
 /* ---------- 进度存取（按设备） ---------- */
