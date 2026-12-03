@@ -95,7 +95,7 @@
       '  <div class="gate-err" id="gate-err"></div>',
       '  <button id="gate-btn" type="button">进入</button>',
       '  <div class="gate-note">仅限本人使用 · 请勿公开传播密码</div>',
-      '  <div class="gate-lock">忘记密码？在浏览器地址后加 ?lock=1 可重新验证</div>',
+      '  <div class="gate-lock">需要重新验证？在地址后加 ?lock=1</div>',
       '</div>'
     ].join("");
     document.body.appendChild(wrap);
