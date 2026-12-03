@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>考研政治 · 一页纸题库</title>
+<meta name="theme-color" content="#8f1d2c">
+<style>
+  :root{
+    --bg:#f6f2ee;
+    --card:#fffdfa;
+    --ink:#2b2320;
+    --muted:#7d716a;
+    --line:#e9dfd7;
+    --accent:#9f1d2c;
+    --accent-2:#fbeeef;
+    --gold:#b7791f;
+    --green:#0f7b4f;
+    --green-bg:#eaf7f0;
+    --red:#b42318;
+    --red-bg:#fef0ee;
+    --shadow:0 12px 34px rgba(80,35,25,.08);
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,-apple-system,sans-serif;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  button{font:inherit;cursor:pointer}
+  .app{display:flex;min-height:100vh}
+  .side{
+    width:300px;flex:none;background:var(--card);border-right:1px solid var(--line);
+    display:flex;flex-direction:column;position:sticky;top:0;height:100vh;z-index:30;
+  }
+  .brand{padding:22px 20px 16px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center}
+  .logo{
+    width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#8f1d2c,#c04a45);
+    color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;
+    box-shadow:0 7px 18px rgba(143,29,44,.23);flex:none;
+  }
+  .brand h1{font-size:17px;margin:0;line-height:1.25}
+  .brand p{margin:4px 0 0;color:var(--muted);font-size:12px}
+  .side-scroll{overflow:auto;flex:1;padding:14px 12px 18px}
+  .side-block{margin-bottom:18px}
+  .side-title{font-size:11px;font-weight:700;color:#a29388;letter-spacing:.12em;margin:0 8px 8px}
+  .sections{display:flex;flex-direction:column;gap:2px}
+  .sec-btn{
+    display:flex;align-items:center;gap:8px;width:100%;border:0;background:transparent;border-radius:10px;
+    padding:8px 9px;color:#4b3f39;text-align:left;font-size:13px;line-height:1.35;
+  }
+  .sec-btn:hover{background:#fbf6f1}
+  .sec-btn.on{background:var(--accent-2);color:var(--accent);font-weight:700}
+  .sec-btn .n{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .sec-btn .c{font-size:11px;color:#a29388;font-variant-numeric:tabular-nums}
+  .sec-btn.on .c{color:var(--accent)}
+  .filter{margin:0 8px}
+  .filter label{display:block;font-size:11px;color:#a29388;margin:9px 0 5px}
+  .filter input[type="search"],.filter select{
+    width:100%;border:1px solid var(--line);border-radius:9px;padding:8px 9px;outline:none;
+    background:#fffdfa;color:var(--ink);font-size:12.5px;
+  }
+  .filter input:focus,.filter select:focus{border-color:#d8a9a4;background:#fff}
+  .checks{display:flex;flex-direction:column;gap:6px;margin:10px 0 0}
+  .check{display:flex;align-items:center;gap:7px;font-size:12.5px;color:#5b4e47;user-select:none;cursor:pointer}
+  .check input{accent-color:var(--accent);width:14px;height:14px}
+  .side-foot{border-top:1px solid var(--line);padding:12px 16px;font-size:11px;color:#a29388;line-height:1.65}
+  .side-foot a{color:var(--accent);text-decoration:none}
+  details.help{margin-top:7px}
+  details.help summary{cursor:pointer;font-size:11px;color:#8d7f76;outline:none}
+  details.help p{margin:8px 0 0;font-size:11px;line-height:1.65;color:#8d7f76}
+
+  .main{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;padding:0 28px 28px}
+  .top{
+    width:100%;max-width:980px;display:flex;align-items:center;gap:12px;padding:18px 0 10px;
+    position:sticky;top:0;background:linear-gradient(var(--bg) 78%,rgba(246,242,238,0));z-index:20;
+  }
+  .menu-btn{display:none;border:1px solid var(--line);background:#fffdfa;border-radius:10px;width:38px;height:38px}
+  .top-title{font-size:13px;color:var(--muted);flex:1;min-width:0}
+  .top-title b{color:var(--ink);font-size:15px}
+  .top-actions{display:flex;gap:8px;flex:none}
+  .btn{
+    border:1px solid var(--line);background:#fffdfa;color:#4b3f39;border-radius:10px;
+    padding:8px 12px;font-size:12.5px;transition:.15s;white-space:nowrap;
+  }
+  .btn:hover{border-color:#d8b9b2;background:#fff}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.primary:hover{background:#7f1423}
+  .btn.ghost{background:transparent}
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+  .stats{width:100%;max-width:980px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 16px;color:var(--muted);font-size:12px}
+  .pill{background:#fffdfa;border:1px solid var(--line);border-radius:999px;padding:5px 10px;white-space:nowrap}
+  .pill b{color:var(--ink);font-variant-numeric:tabular-nums}
+  .pill.green b{color:var(--green)}
+  .pill.red b{color:var(--red)}
+  .pill.gold b{color:var(--gold)}
+  .progress{flex:1;min-width:120px;height:7px;background:#eadfd6;border-radius:999px;overflow:hidden;margin-left:2px}
+  .progress > i{display:block;height:100%;width:0;background:linear-gradient(90deg,#9f1d2c,#d08a4e);border-radius:999px;transition:width .25s}
+
+  .card{
+    width:100%;max-width:980px;background:var(--card);border:1px solid var(--line);
+    border-radius:18px;box-shadow:var(--shadow);padding:28px 30px 22px;position:relative;overflow:hidden;
+  }
+  .meta{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:16px}
+  .chip{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:#fffaf4;color:#6d5d54;border-radius:999px;padding:4px 9px;font-size:11px;line-height:1.4;white-space:nowrap}
+  .chip.accent{background:var(--accent-2);border-color:#efc9c7;color:var(--accent);font-weight:700}
+  .chip.gold{background:#fff7e8;border-color:#efd8b0;color:#9a6700;font-weight:700}
+  .chip.type{background:#f7f2ff;border-color:#e6dcff;color:#5b4bb7}
+  .chip.multi{background:#fff4e8;border-color:#f3d5b4;color:#a85b00}
+  .qno{margin-left:auto;color:#b3a59c;font-size:12px;font-variant-numeric:tabular-nums}
+  .stem{font-size:19px;line-height:1.9;margin:2px 0 18px;white-space:pre-wrap;word-break:break-word}
+  .multi-hint{font-size:12px;color:#a85b00;background:#fff8ec;border:1px solid #f3dfc3;border-radius:9px;padding:7px 10px;margin:-6px 0 14px}
+  .opts{display:flex;flex-direction:column;gap:10px}
+  .opt{
+    display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;border:1px solid var(--line);
+    background:#fffdfa;border-radius:12px;padding:13px 15px;color:var(--ink);font-size:15.5px;line-height:1.65;transition:.14s;
+  }
+  .opt:hover:not(:disabled){border-color:#d8b9b2;background:#fffaf5;transform:translateY(-1px)}
+  .opt:disabled{cursor:default}
+  .opt .k{flex:none;width:24px;height:24px;border-radius:7px;background:#f3ece6;color:#6d5d54;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .opt .t{flex:1;min-width:0;white-space:pre-wrap;word-break:break-word}
+  .opt.picked{border-color:#d8a9a4;background:#fdf5f4}
+  .opt.picked .k{background:var(--accent);color:#fff}
+  .opt.correct{border-color:#9fd8bd;background:var(--green-bg)}
+  .opt.correct .k{background:var(--green);color:#fff}
+  .opt.wrong{border-color:#f3b9b2;background:var(--red-bg)}
+  .opt.wrong .k{background:var(--red);color:#fff}
+  .opt.dim{opacity:.62}
+  .result{margin-top:16px;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.7;background:#fbf7f3;border:1px solid var(--line);color:#5b4e47}
+  .result.ok{background:var(--green-bg);border-color:#c9ead9;color:#0b5c3b}
+  .result.bad{background:var(--red-bg);border-color:#f3c8c3;color:#8d1d14}
+  .result b{font-weight:800}
+  .analysis{margin-top:12px;background:#fbf7f3;border-left:3px solid #d8a9a4;border-radius:0 10px 10px 0;padding:13px 15px;color:#5b4e47;font-size:13.5px;line-height:1.9;white-space:pre-wrap;word-break:break-word}
+  .analysis[hidden]{display:none}
+  .card-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+  .card-actions .spacer{flex:1}
+  .mini{font-size:11px;color:#b3a59c;max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .bottom{width:100%;max-width:980px;display:flex;align-items:center;gap:12px;padding:16px 0 0}
+  .bottom .btn{min-width:86px}
+  #counter{flex:1;text-align:center;color:#a29388;font-size:12px;font-variant-numeric:tabular-nums}
+  .empty{width:100%;max-width:980px;background:#fffdfa;border:1px dashed #d9cbc0;border-radius:18px;padding:48px 24px;text-align:center;color:#8d7f76}
+  .empty b{display:block;color:var(--ink);font-size:17px;margin-bottom:8px}
+  .empty .btn{margin-top:14px}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(16px);background:#2b2320;color:#fff;border-radius:10px;padding:9px 14px;font-size:12.5px;opacity:0;pointer-events:none;transition:.2s;z-index:80;white-space:nowrap}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  .overlay{display:none}
+  @media(max-width:920px){
+    .main{padding:0 14px 22px}
+    .side{position:fixed;left:0;top:0;bottom:0;transform:translateX(-104%);transition:transform .22s ease;box-shadow:20px 0 50px rgba(80,35,25,.18)}
+    body.side-open .side{transform:translateX(0)}
+    body.side-open .overlay{display:block;position:fixed;inset:0;background:rgba(43,35,32,.32);z-index:25}
+    .menu-btn{display:inline-flex;align-items:center;justify-content:center}
+    .top{padding-top:12px}
+    .top-actions .btn{padding:7px 9px;font-size:11.5px}
+    .card{padding:20px 16px 16px;border-radius:15px}
+    .stem{font-size:17px;line-height:1.85}
+    .opt{font-size:14.5px;padding:11px 12px}
+    .qno{width:100%;margin-left:0;order:9}
+    .stats{gap:6px;font-size:11px}
+    .pill{padding:4px 8px}
+    .card-actions .mini{display:none}
+    .bottom{gap:8px;flex-wrap:wrap}
+    #counter{order:-1;width:100%;text-align:center}
+    .bottom .btn{flex:1;min-width:0;padding:8px 10px}
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="brand">
+      <div class="logo">政治</div>
+      <div><h1>一页纸题库</h1><p>单选 + 多选 · <span id="brandTotal">400</span> 题</p></div>
+    </div>
+    <div class="side-scroll">
+      <div class="side-block">
+        <div class="side-title">板块</div>
+        <div class="sections" id="sectionList"></div>
+      </div>
+      <div class="side-block">
+        <div class="side-title">筛选</div>
+        <div class="filter">
+          <label for="search">搜索题干 / 选项</label>
+          <input id="search" type="search" placeholder="输入关键词，如：实践、会议" autocomplete="off">
+          <label for="sub">小节</label>
+          <select id="sub"><option value="all">全部小节</option></select>
+          <label for="type">题型</label>
+          <select id="type"><option value="all">全部题型</option></select>
+          <label for="kp">考点编号</label>
+          <select id="kp"><option value="all">全部考点</option></select>
+          <div class="checks">
+            <label class="check"><input id="todoOnly" type="checkbox"> 只看未做</label>
+            <label class="check"><input id="wrongOnly" type="checkbox"> 只看错题</label>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="side-foot">
+      <div>共 <b id="footTotal">400</b> 题 · 100 个知识点</div>
+      <div style="margin-top:4px">资料依据：2027 一页纸·知识点手册（澄潇宇）</div>
+      <div style="margin-top:4px">答案与解析来自配套题库，仅供个人复习。</div>
+      <details class="help">
+        <summary>使用说明 / 快捷键</summary>
+        <p>← → 上一题 / 下一题；1–4 或 A–D 选择；多选题选完按 Enter 提交；空格显示/收起解析。作答记录只保存在本机浏览器。</p>
+      </details>
+      <div style="margin-top:8px"><a href="index.html">← 返回组题网门户</a></div>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <main class="main">
+    <header class="top">
+      <button class="menu-btn" id="menuBtn" aria-label="打开板块">☰</button>
+      <div class="top-title"><b id="rangeTitle">全部题目</b><span id="rangeSub"></span></div>
+      <div class="top-actions">
+        <button class="btn" id="randomBtn">随机一题</button>
+        <button class="btn ghost" id="resetBtn">重置进度</button>
+      </div>
+    </header>
+
+    <div class="stats">
+      <span class="pill">当前 <b id="statCount">0</b> 题</span>
+      <span class="pill green">已做 <b id="statDone">0</b></span>
+      <span class="pill red">错题 <b id="statWrong">0</b></span>
+      <span class="pill gold">多选 <b id="statMulti">0</b></span>
+      <div class="progress"><i id="progressBar"></i></div>
+    </div>
+
+    <section class="card" id="card"></section>
+    <div class="empty" id="empty" hidden>
+      <b>没有符合条件的题目</b>
+      换个板块、小节，或取消“只看未做/错题”。
+      <div><button class="btn primary" id="emptyReset">清空筛选</button></div>
+    </div>
+
+    <footer class="bottom">
+      <button class="btn" id="prevBtn">← 上一题</button>
+      <div id="counter">0 / 0</div>
+      <button class="btn primary" id="nextBtn">下一题 →</button>
+    </footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="zhengzhi_tiku_data.js"></script>
+<script>
+(function(){
+  "use strict";
+  const DATA = window.ZZ_TIKU_DATA;
+  if(!DATA){ document.body.innerHTML = '<div style="padding:40px;font-family:sans-serif">zhengzhi_tiku_data.js 未加载。</div>'; return; }
+  const LS_KEY = "zz_tiku_v1";
+  const LETTERS = ["A","B","C","D"];
+  const $ = id => document.getElementById(id);
+
+  function loadState(){
+    try{ return JSON.parse(localStorage.getItem(LS_KEY) || "{}"); }catch(e){ return {}; }
+  }
+  function saveState(){
+    try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){}
+  }
+  let state = loadState();
+  state.done = state.done || {};
+  state.wrong = state.wrong || {};
+  state.selected = state.selected || {};
+  state.submitted = state.submitted || {};
+  state.reveal = state.reveal || {};
+
+  const all = DATA.questions.slice();
+  const sections = DATA.sections.slice();
+  let filter = { section:"all", sub:"all", type:"all", kp:"all", q:"", todoOnly:false, wrongOnly:false };
+  let list = [];
+  let idx = 0;
+
+  function esc(s){
+    return String(s == null ? "" : s)
+      .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+      .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  }
+  function answerLetters(q){ return String(q.answer || "").toUpperCase().split("").filter(x=>"ABCD".includes(x)); }
+  function isCorrect(q, selected){
+    const a = answerLetters(q).sort().join("");
+    const s = (Array.isArray(selected) ? selected.slice() : String(selected||"").split("")).sort().join("");
+    return a === s;
+  }
+  function selectedArray(q){
+    const v = state.selected[q.id];
+    if(Array.isArray(v)) return v.slice().sort();
+    if(typeof v === "string" && v) return v.split("");
+    return [];
+  }
+  function matches(q){
+    if(filter.section !== "all" && q.section_id !== filter.section) return false;
+    if(filter.sub !== "all" && q.subsection !== filter.sub) return false;
+    if(filter.type !== "all" && q.type !== filter.type) return false;
+    if(filter.kp !== "all" && q.kp !== filter.kp) return false;
+    if(filter.todoOnly && state.done[q.id]) return false;
+    if(filter.wrongOnly && !state.wrong[q.id]) return false;
+    if(filter.q){
+      const s = [q.stem, (q.options||[]).join(" "), q.section, q.subsection, q.kp, q.analysis].join(" ").toLowerCase();
+      if(!s.includes(filter.q.toLowerCase())) return false;
+    }
+    return true;
+  }
+
+  function applyFilter(reset=true){
+    list = all.filter(matches);
+    if(reset) idx = 0;
+    if(idx >= list.length) idx = 0;
+    renderAll();
+  }
+
+  function sectionName(id){
+    const s = sections.find(x=>x.id===id);
+    return s ? s.name : "";
+  }
+
+  function renderSections(){
+    const box = $("sectionList");
+    let html = `<button class="sec-btn ${filter.section==="all"?"on":""}" data-sec="all"><span class="n">全部板块</span><span class="c">${DATA.total}</span></button>`;
+    sections.forEach(s=>{
+      html += `<button class="sec-btn ${filter.section===s.id?"on":""}" data-sec="${s.id}"><span class="n">${esc(s.short)} · ${esc(s.name)}</span><span class="c">${s.count}</span></button>`;
+    });
+    box.innerHTML = html;
+    box.querySelectorAll("[data-sec]").forEach(btn=>{
+      btn.addEventListener("click", ()=>{
+        filter.section = btn.dataset.sec;
+        filter.sub = "all";
+        renderSubOptions();
+        document.body.classList.remove("side-open");
+        applyFilter();
+      });
+    });
+  }
+
+  function renderSubOptions(){
+    const sel = $("sub");
+    const pool = filter.section === "all" ? sections : sections.filter(s=>s.id===filter.section);
+    let html = '<option value="all">全部小节</option>';
+    pool.forEach(s=>{
+      html += `<optgroup label="${esc(s.short)}">`;
+      s.subs.forEach(sub=>{
+        html += `<option value="${esc(sub.name)}">${esc(sub.name)}（${sub.count}）</option>`;
+      });
+      html += '</optgroup>';
+    });
+    sel.innerHTML = html;
+    sel.value = filter.sub;
+  }
+
+  function renderTypeKp(){
+    const t = $("type");
+    t.innerHTML = '<option value="all">全部题型</option><option value="单选">单选</option><option value="多选">多选</option>';
+    t.value = filter.type;
+    const k = $("kp");
+    let html = '<option value="all">全部考点</option>';
+    for(let i=1;i<=100;i++){
+      const v=String(i).padStart(3,"0");
+      html += `<option value="${v}">考点 ${v}</option>`;
+    }
+    k.innerHTML = html;
+    k.value = filter.kp;
+  }
+
+  function renderStats(){
+    const done = list.filter(q=>state.done[q.id]).length;
+    const wrong = list.filter(q=>state.wrong[q.id]).length;
+    const multi = list.filter(q=>q.type==="多选").length;
+    $("statCount").textContent = list.length;
+    $("statDone").textContent = done;
+    $("statWrong").textContent = wrong;
+    $("statMulti").textContent = multi;
+    $("progressBar").style.width = (list.length ? (done/list.length*100) : 0) + "%";
+    $("rangeTitle").textContent = filter.section==="all" ? "全部题目" : sectionName(filter.section);
+    const bits = [];
+    if(filter.sub !== "all") bits.push(filter.sub);
+    if(filter.type !== "all") bits.push(filter.type);
+    if(filter.kp !== "all") bits.push("考点 " + filter.kp);
+    if(filter.todoOnly) bits.push("只看未做");
+    if(filter.wrongOnly) bits.push("只看错题");
+    if(filter.q) bits.push("搜索：" + filter.q);
+    $("rangeSub").textContent = bits.length ? " · " + bits.join(" · ") : "";
+  }
+
+  function renderCard(){
+    const card = $("card");
+    const empty = $("empty");
+    if(!list.length){
+      card.hidden = true; empty.hidden = false;
+      $("counter").textContent = "0 / 0";
+      $("prevBtn").disabled = true; $("nextBtn").disabled = true;
+      return;
+    }
+    card.hidden = false; empty.hidden = true;
+    $("prevBtn").disabled = false; $("nextBtn").disabled = false;
+    const q = list[idx];
+    const selected = selectedArray(q);
+    const submitted = !!state.submitted[q.id];
+    const ok = submitted && isCorrect(q, selected);
+    const revealed = !!state.reveal[q.id] || submitted;
+    const isMulti = q.type === "多选";
+    $("counter").textContent = (idx+1) + " / " + list.length;
+
+    let opts = "";
+    (q.options||[]).forEach((text,i)=>{
+      const L = LETTERS[i] || String(i+1);
+      let cls = "opt";
+      if(!submitted && selected.includes(L)) cls += " picked";
+      if(submitted){
+        const right = answerLetters(q).includes(L);
+        if(right) cls += " correct";
+        else if(selected.includes(L)) cls += " wrong";
+        else cls += " dim";
+      }
+      opts += `<button class="${cls}" data-opt="${L}" ${submitted?"disabled":""}><span class="k">${L}</span><span class="t">${esc(text)}</span></button>`;
+    });
+
+    let result = "";
+    if(submitted){
+      result = ok
+        ? `<div class="result ok">✅ 回答正确。正确答案：<b>${esc(q.answer)}</b>${q.answer_text?` · ${esc(q.answer_text)}`:""}</div>`
+        : `<div class="result bad">❌ 回答错误。你选的是 <b>${esc(selected.join(""))}</b>，正确答案是 <b>${esc(q.answer)}</b>${q.answer_text?` · ${esc(q.answer_text)}`:""}</div>`;
+    }else{
+      result = isMulti
+        ? `<div class="result">多选题：选完所有正确项后，点“提交答案”。</div>`
+        : `<div class="result">选择一个答案，或按键盘 1–4 / A–D。</div>`;
+    }
+
+    const analysis = q.analysis ? `<div class="analysis" id="analysis" ${revealed?"":"hidden"}>${esc(q.analysis)}</div>` : `<div class="analysis" id="analysis" hidden>暂无解析。</div>`;
+    const actions = [];
+    if(isMulti && !submitted) actions.push('<button class="btn primary" id="submitMulti">提交答案</button>');
+    if(submitted) actions.push('<button class="btn" id="redo">重做本题</button>');
+    actions.push('<button class="btn" id="toggleAnalysis">' + (revealed?"收起解析":"显示解析") + '</button>');
+    actions.push('<button class="btn" id="markWrong">' + (state.wrong[q.id]?"取消错题":"标记错题") + '</button>');
+
+    card.innerHTML = `
+      <div class="meta">
+        <span class="chip accent">${esc(q.section)}</span>
+        <span class="chip">${esc(q.subsection)}</span>
+        <span class="chip ${isMulti?"multi":"type"}">${esc(q.type)}</span>
+        <span class="chip gold">考点 ${esc(q.kp)}</span>
+        <span class="qno">第 ${idx+1} / ${list.length} 题</span>
+      </div>
+      <div class="stem">${esc(q.stem)}</div>
+      ${isMulti && !submitted ? '<div class="multi-hint">多选题：可多选，选完点“提交答案”。</div>' : ''}
+      <div class="opts">${opts}</div>
+      ${result}
+      ${analysis}
+      <div class="card-actions">
+        ${actions.join("")}
+        <span class="spacer"></span>
+        <span class="mini">ID：${esc(q.id)}</span>
+      </div>
+    `;
+
+    card.querySelectorAll("[data-opt]").forEach(btn=>{
+      btn.addEventListener("click", ()=>choose(btn.dataset.opt));
+    });
+    if($("submitMulti")) $("submitMulti").addEventListener("click", submitMulti);
+    if($("redo")) $("redo").addEventListener("click", ()=>{
+      delete state.selected[q.id]; delete state.submitted[q.id]; delete state.reveal[q.id];
+      saveState(); renderCard(); renderStats();
+    });
+    $("toggleAnalysis").addEventListener("click", ()=>{
+      state.reveal[q.id] = !state.reveal[q.id];
+      saveState(); renderCard();
+    });
+    $("markWrong").addEventListener("click", ()=>{
+      if(state.wrong[q.id]) delete state.wrong[q.id];
+      else state.wrong[q.id] = 1;
+      saveState(); renderCard(); renderStats();
+    });
+  }
+
+  function choose(letter){
+    if(!list.length) return;
+    const q = list[idx];
+    if(state.submitted[q.id]) return;
+    if(q.type === "多选"){
+      let arr = selectedArray(q);
+      if(arr.includes(letter)) arr = arr.filter(x=>x!==letter);
+      else arr.push(letter);
+      state.selected[q.id] = arr.sort();
+      saveState(); renderCard();
+      return;
+    }
+    state.selected[q.id] = letter;
+    state.submitted[q.id] = 1;
+    state.done[q.id] = 1;
+    if(!isCorrect(q, letter)) state.wrong[q.id] = 1;
+    state.reveal[q.id] = true;
+    saveState(); renderCard(); renderStats();
+  }
+
+  function submitMulti(){
+    if(!list.length) return;
+    const q = list[idx];
+    const arr = selectedArray(q);
+    if(!arr.length){ toast("先选至少一个选项"); return; }
+    state.submitted[q.id] = 1;
+    state.done[q.id] = 1;
+    if(!isCorrect(q, arr)) state.wrong[q.id] = 1;
+    state.reveal[q.id] = true;
+    saveState(); renderCard(); renderStats();
+  }
+
+  function renderAll(){ renderSections(); renderSubOptions(); renderStats(); renderCard(); }
+
+  function move(delta){
+    if(!list.length) return;
+    idx = (idx + delta + list.length) % list.length;
+    renderCard();
+    window.scrollTo({top:0, behavior:"smooth"});
+  }
+
+  function toast(msg){
+    const t=$("toast"); t.textContent=msg; t.classList.add("show");
+    clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove("show"),1600);
+  }
+
+  $("menuBtn").addEventListener("click", ()=>document.body.classList.toggle("side-open"));
+  $("overlay").addEventListener("click", ()=>document.body.classList.remove("side-open"));
+  $("prevBtn").addEventListener("click", ()=>move(-1));
+  $("nextBtn").addEventListener("click", ()=>move(1));
+  $("randomBtn").addEventListener("click", ()=>{
+    if(!list.length) return;
+    let n=idx; if(list.length>1){ while(n===idx) n=Math.floor(Math.random()*list.length); }
+    idx=n; renderCard(); window.scrollTo({top:0,behavior:"smooth"});
+  });
+  $("resetBtn").addEventListener("click", ()=>{
+    if(!confirm("确定清空本机的作答记录和错题标记？题目数据不会删除。")) return;
+    state = {done:{},wrong:{},selected:{},submitted:{},reveal:{}};
+    saveState(); renderAll(); toast("已重置");
+  });
+  $("emptyReset").addEventListener("click", ()=>{
+    filter = { section:"all", sub:"all", type:"all", kp:"all", q:"", todoOnly:false, wrongOnly:false };
+    $("search").value=""; $("type").value="all"; $("kp").value="all";
+    $("todoOnly").checked=false; $("wrongOnly").checked=false;
+    renderSubOptions(); applyFilter();
+  });
+
+  let searchTimer=0;
+  $("search").addEventListener("input", e=>{
+    clearTimeout(searchTimer);
+    searchTimer=setTimeout(()=>{ filter.q=e.target.value.trim(); applyFilter(); },140);
+  });
+  $("sub").addEventListener("change", e=>{ filter.sub=e.target.value; applyFilter(); });
+  $("type").addEventListener("change", e=>{ filter.type=e.target.value; applyFilter(); });
+  $("kp").addEventListener("change", e=>{ filter.kp=e.target.value; applyFilter(); });
+  $("todoOnly").addEventListener("change", e=>{ filter.todoOnly=e.target.checked; applyFilter(); });
+  $("wrongOnly").addEventListener("change", e=>{ filter.wrongOnly=e.target.checked; applyFilter(); });
+
+  document.addEventListener("keydown", e=>{
+    if(e.target.matches("input,select,textarea")) return;
+    if(e.key==="ArrowLeft"){ e.preventDefault(); move(-1); }
+    else if(e.key==="ArrowRight"){ e.preventDefault(); move(1); }
+    else if(e.key===" "){ e.preventDefault(); if(list.length){ const q=list[idx]; state.reveal[q.id]=!state.reveal[q.id]; saveState(); renderCard(); } }
+    else if(e.key==="Enter"){ if(list.length && list[idx].type==="多选" && !state.submitted[list[idx].id]){ e.preventDefault(); submitMulti(); } }
+    else if(/^[1-4]$/.test(e.key)){ const i=Number(e.key)-1; if(list.length && list[idx].options[i]) choose(LETTERS[i]); }
+    else if(/^[a-dA-D]$/.test(e.key)){ const L=e.key.toUpperCase(); if(list.length && list[idx].options[LETTERS.indexOf(L)]) choose(L); }
+  });
+
+  $("brandTotal").textContent = DATA.total;
+  $("footTotal").textContent = DATA.total;
+  renderTypeKp();
+  applyFilter();
+})();
+</script>
+</body>
+</html>
