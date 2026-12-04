@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 5,
+  "version": 6,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "已录入：第一段第1句（积极/消极/通用/主动自我介绍四版）、第2句（来信意图框架）、工具区目的动词 15 个。"
+  "note": "已录入：第一段第1句四版、第2句来信意图、第二段第1句过渡（As for）、工具区目的动词15个+名词形式10个。"
  },
  "sents": [
   {
@@ -71,6 +71,27 @@
    "zh": "作为艺术系的一名学生，我写信是想……",
    "meta": "主动信开头：自我介绍 + 目的，两句并一句。Art Department 是例子，换成题干给的院系；题干没给就写 a university。注意 writing 只有一个 t。",
    "tips": "这句和「背景（积极/消极/通用）」三选一：回信用背景，主动信用这句。目的动词见工具区。"
+  },
+  {
+   "id": "x-p2-1",
+   "cat": "p2",
+   "grp": "第二段",
+   "slot": "第二段第1句（全篇第3句）· 过渡",
+   "lvl": 1,
+   "en": "<span class='tpl'>As for the questions you raised, here are my answers.</span>",
+   "zh": "至于你提出的问题，以下是我的回答。",
+   "meta": "回复信/答复信专用：对方来信问了问题。其他场景换 The details can be listed as follows. 或 There are at least two factors accounting for my...。",
+   "tips": "这句后面直接接 To begin with / In addition / Finally 三个分点。"
+  },
+  {
+   "id": "x-tool-nouns",
+   "cat": "tl",
+   "grp": "工具区",
+   "slot": "书信名词形式 10 个",
+   "lvl": 3,
+   "en": "<table class='sltab'><colgroup><col style='width:22%'><col style='width:50%'><col style='width:28%'></colgroup><thead><tr><th>中文</th><th>名词形式</th><th>备注</th></tr></thead><tbody><tr><td class='k'>建议</td><td class='p'>suggestion / advice</td><td>advice 不可数</td></tr><tr><td class='k'>投诉</td><td class='p'>complaint</td><td></td></tr><tr><td class='k'>邀请</td><td class='p'>invitation</td><td></td></tr><tr><td class='k'>感谢</td><td class='p'>gratitude</td><td></td></tr><tr><td class='k'>道歉</td><td class='p'>apology</td><td></td></tr><tr><td class='k'>申请</td><td class='p'>application</td><td></td></tr><tr><td class='k'>推荐</td><td class='p'>recommendation</td><td></td></tr><tr><td class='k'>请求</td><td class='p'>request</td><td></td></tr><tr><td class='k'>询问</td><td class='p'>inquiry</td><td></td></tr><tr><td class='k'>辞职</td><td class='p'>resignation</td><td>低频，放弃</td></tr></tbody></table>",
+   "zh": "过渡句里 my… 用名词形式；介词搭配见备注。",
+   "meta": "必背 10 个：suggestion/advice、complaint、invitation、gratitude、apology、application、recommendation、request、inquiry、resignation（辞职低频，放弃）。眼熟：notification、introduction、congratulation、reply、confirmation、reminder、condolence。"
   }
  ]
 }
