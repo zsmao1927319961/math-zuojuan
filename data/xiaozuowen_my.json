@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 12,
+  "version": 13,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "通知已录入第1句概况、第2句目的、第二段万能句3句；待报名方式与纪要。"
+  "note": "第三段第二句（期待回信）按 PDF 第二句：Your prompt reply will be highly appreciated."
  },
  "sents": [
   {
@@ -456,10 +456,10 @@
    "grp": "第三段",
    "slot": "第三段第2句 · 期待回信",
    "lvl": 1,
-   "en": "<span class='tpl'>I am looking forward to hearing from you soon.</span>",
-   "zh": "期待很快收到你的回信。",
-   "meta": "look forward to doing 期待做某事；to 是介词，后面接 hearing。",
-   "tips": "也可换：I would be grateful if you could reply at your earliest convenience. / Your prompt reply will be highly appreciated."
+   "en": "<span class='tpl'>Your prompt reply will be highly appreciated.</span>",
+   "zh": "非常感谢您的及时回复。",
+   "meta": "prompt 及时的；highly appreciated 非常感谢。",
+   "tips": "备选：I would be grateful if you could reply at your earliest convenience. / I am looking forward to hearing from you soon."
   },
   {
    "id": "x-nt-1",
