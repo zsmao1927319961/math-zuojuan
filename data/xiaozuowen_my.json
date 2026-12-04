@@ -1,10 +1,44 @@
 {
-"meta": {
- "version": 1,
- "updated": "2026-12-04",
- "exam": "2026-12-19",
- "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
- "note": "7 句骨架：第一段 2 句（背景/自我介绍 + 目的），第二段 3 句（To begin with / In addition / Finally），第三段 2 句（感谢 + 期待）。从第一段开始逐句录入。"
-},
-"sents": []
+ "meta": {
+  "version": 2,
+  "updated": "2026-12-04",
+  "exam": "2026-12-19",
+  "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
+  "note": "7 句骨架：第一段 2 句（背景/自我介绍 + 目的），第二段 3 句（To begin with / In addition / Finally），第三段 2 句（感谢 + 期待）。已录入第一段第1句：积极 / 消极 / 通用三版。"
+ },
+ "sents": [
+  {
+   "id": "x-p1-1a",
+   "cat": "p1",
+   "grp": "第一段",
+   "slot": "第1句 · 背景（积极）",
+   "lvl": 1,
+   "en": "<span class='tpl'>Thanks for your email. I am so glad to hear that</span> <span class='blank'>题干内容</span><span class='tpl'>.</span>",
+   "zh": "谢谢你的来信，很高兴得知……",
+   "meta": "积极回信开头：对方来信是赞美、分享或询问。glad 可换 pleased / excited；对方是坏消息时才用 sorry。",
+   "tips": "that 后面接题干内容：that you are interested in ... / that you enjoyed ..."
+  },
+  {
+   "id": "x-p1-1b",
+   "cat": "p1",
+   "grp": "第一段",
+   "slot": "第1句 · 背景（消极）",
+   "lvl": 2,
+   "en": "<span class='tpl'>I want to express my disappointment through this letter regarding the</span> <span class='blank'>主题词</span> <span class='tpl'>that</span> <span class='blank'>具体情况</span><span class='tpl'>.</span>",
+   "zh": "我想通过这封信表达我对……的不满，因为……",
+   "meta": "消极回信开头：对方来信是投诉、坏消息或我的过错。disappointment 可换 displeasure / regret / apology。",
+   "tips": "主题词写具体事物（the electronic dictionary / the service）；that 后面写具体问题（I purchased last week / I received yesterday）。"
+  },
+  {
+   "id": "x-p1-1c",
+   "cat": "p1",
+   "grp": "第一段",
+   "slot": "第1句 · 背景（通用寒暄）",
+   "lvl": 1,
+   "en": "<span class='tpl'>I hope this letter finds you well and</span> <span class='blank'>一切顺利</span><span class='tpl'>.</span>",
+   "zh": "展信佳，希望你一切顺利。",
+   "meta": "通用寒暄：不知道对方近况、或不想太热情时用。letter 可换 email；find(s) you well 是固定搭配。",
+   "tips": "and 后面可接 everything is going well with you / you are having a good week。"
+  }
+ ]
 }
