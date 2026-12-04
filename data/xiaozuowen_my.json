@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 16,
+  "version": 17,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "工具区表格已并入对应分区：目的动词配第2句、名词配过渡、活动/地点配句3、流程配句14/15、能力配句28。"
+  "note": "工具区表格已并入对应分区：目的动词配第2句、名词配过渡、活动/地点配句3、流程配句14/15、能力配句28。句14/15已改成句6同款：红槽=考场填的内容，🧩=槽位词组升级。"
  },
  "sents": [
   {
@@ -163,10 +163,10 @@
    "grp": "第二段 · 活动",
    "slot": "句14 · 流程（团队挑战）",
    "lvl": 1,
-   "en": "<span class='tpl'>Participants will be divided into teams for a collaborative challenge, designed to foster teamwork and creative problem-solving.</span>",
-   "zh": "参与者将被分成小组，进行团队协作挑战，旨在培养团队精神和创造性解决问题的能力。",
-   "meta": "be divided into = 被分成；collaborative challenge 协作挑战；designed to 旨在；foster teamwork 培养团队合作。",
-   "tips": "流程词见工具区「流程环节 18 个」，按题目选三个。"
+   "en": "<span class='tpl'>Participants will be divided into</span> <span class='blank'>小组</span> <span class='tpl'>for</span> <span class='blank'>活动/挑战</span><span class='tpl'>, designed to</span> <span class='blank'>目的1</span> <span class='tpl'>and</span> <span class='blank'>目的2</span><span class='tpl'>.</span>",
+   "zh": "【参与者】将被分成【小组】，进行【活动/挑战】，旨在【目的1】和【目的2】。",
+   "meta": "be divided into + 名词；for + 活动名词；designed to + 动词原形。目的动词可用：foster teamwork / encourage cooperation / raise awareness / improve skills。",
+   "tips": "升级：Centered on the theme of 【主题】, the activity is designed to 【目的1】 and 【目的2】。流程词从下面「流程环节 18 个」里选三个。"
   },
   {
    "id": "x-p2-15",
@@ -174,10 +174,10 @@
    "grp": "第二段 · 活动",
    "slot": "句15 · 流程（会议/仪式）",
    "lvl": 1,
-   "en": "<span class='tpl'>The event will commence with an opening ceremony, followed by a series of workshops and a keynote speech, and will conclude with a discussion session where participants can exchange ideas.</span>",
-   "zh": "活动将以开幕式开始，随后是一系列工作坊和一场主题演讲，最后以讨论环节收尾，参与者可以交流想法。",
-   "meta": "commence with 以……开始；be followed by 随后是；a series of 一系列；conclude with 以……结束。",
-   "tips": "流程词见工具区「流程环节 18 个」，按题目选三个；100 词里可删 where 从句。"
+   "en": "<span class='tpl'>The</span> <span class='blank'>活动</span> <span class='tpl'>will commence with</span> <span class='blank'>开场环节</span><span class='tpl'>, followed by</span> <span class='blank'>中间环节1</span> <span class='tpl'>and</span> <span class='blank'>中间环节2</span><span class='tpl'>, and will conclude with</span> <span class='blank'>收尾环节</span><span class='tpl'>, where participants can</span> <span class='blank'>目的</span><span class='tpl'>.</span>",
+   "zh": "【活动】将以【开场环节】开始，随后是【中间环节1】和【中间环节2】，最后以【收尾环节】收尾，参与者可以【目的】。",
+   "meta": "commence with + 名词；be followed by + 名词；conclude with + 名词；where participants can + 动词原形。100 词超了可删 where 从句。",
+   "tips": "升级：Centered on the theme of 【主题】, the event aims to 【目的】。流程词从下面「流程环节 18 个」里选三个；开场、中间、收尾各挑一个。"
   },
   {
    "id": "x-tool-process",
@@ -187,7 +187,7 @@
    "lvl": 3,
    "en": "<table class='sltab'><colgroup><col style='width:48%'><col style='width:37%'><col style='width:15%'></colgroup><thead><tr><th>英文</th><th>中文</th><th>高频</th></tr></thead><tbody><tr><td class='p'>opening ceremony</td><td>开幕式</td><td>★</td></tr><tr><td class='p'>welcome address</td><td>欢迎辞</td><td></td></tr><tr><td class='p'>keynote speech</td><td>主题演讲</td><td>★</td></tr><tr><td class='p'>lecture</td><td>讲座</td><td></td></tr><tr><td class='p'>interview</td><td>访谈</td><td></td></tr><tr><td class='p'>workshop</td><td>工作坊</td><td>★</td></tr><tr><td class='p'>group discussion</td><td>分组讨论</td><td>★</td></tr><tr><td class='p'>debate</td><td>辩论</td><td></td></tr><tr><td class='p'>coffee break</td><td>茶歇</td><td></td></tr><tr><td class='p'>networking session</td><td>交流环节</td><td></td></tr><tr><td class='p'>Q&A session</td><td>问答环节</td><td>★</td></tr><tr><td class='p'>presentation</td><td>展示</td><td></td></tr><tr><td class='p'>competition</td><td>比赛</td><td>★</td></tr><tr><td class='p'>performance</td><td>表演</td><td>★</td></tr><tr><td class='p'>Hands-on session</td><td>动手环节</td><td></td></tr><tr><td class='p'>award presentation</td><td>颁奖</td><td>★</td></tr><tr><td class='p'>summary</td><td>总结</td><td></td></tr><tr><td class='p'>celebration dinner</td><td>庆祝晚宴</td><td></td></tr></tbody></table>",
    "zh": "流程：选三个环节写进第二段。",
-   "meta": "★ 为高频；14/15 两句用这里的三项替换。"
+   "meta": "★ 为高频；句14/15 的红槽从这里选三个替换：开场、中间、收尾各挑一个。点这张卡可展开 18 个环节。"
   },
   {
    "id": "x-p2-17",
