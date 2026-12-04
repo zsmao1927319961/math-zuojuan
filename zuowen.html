@@ -150,20 +150,28 @@
     <h1>背作文 · 我的模板</h1>
     <a class="back" href="index.html">← 返回主站</a>
   </div>
+  <div class="tabs" id="tabs">
+    <button data-mode="da" class="on">大作文</button>
+    <button data-mode="xiao">小作文</button>
+  </div>
   <div class="chips">
     <span class="chip" id="cd"></span>
     <span class="chip" id="pc"></span>
   </div>
   <div id="app"><div class="empty">加载中…</div></div>
 
-  <div class="tipbox"><b>用法</b>:只背两套——第一段分<b>动态/静态两版</b>(只差三处),第二段是苦瓜经济类三句(动/静通用),第三段通用,共14句必背+1句推荐+1句备用。四区按考场装配排:P1 图表描述(动态→静态) / P2 苦瓜经济类(过渡→槽A→槽B) / P3 总结、措施与收尾 / 工具区(开头词链+填空规则+槽A槽B速查+六大方面+高危拼写)。两种背法:①列表式:看中文→<b>遮住默写英文</b>→点卡核对(少一个 the 也算错)→背过打勾;②<b>「逐句过卡」</b>:一次只出一句话,✓背过 / ✗没背住(自动排队尾),可只过★必背14句。动笔流程:<b>先判动/静</b>→<b>备菜</b>(把主题词、数据先写下来,再扫速查表20秒定槽A、槽B)→套框架→全文约190词,写不下按序删(第3句补丁A→第2句第二个变化量→第6句)。蓝字=必背框架,红字=考场填的槽(填法在核对区🧩);默错的隔 1/3/7 天重默。数据只存本机浏览器。</div>
-  <div class="foot">背作文 v10.0 · 我的独有模板 ｜ 12-04 英二200词定稿:第二段三句改写+第三段编号重排 ｜ 数据:data/zuowen_my.json(必背14句·200词版)</div>
+  <div class="tipbox" id="tip-da"><b>用法</b>:只背两套——第一段分<b>动态/静态两版</b>(只差三处),第二段是苦瓜经济类三句(动/静通用),第三段通用,共14句必背+1句推荐+1句备用。四区按考场装配排:P1 图表描述(动态→静态) / P2 苦瓜经济类(过渡→槽A→槽B) / P3 总结、措施与收尾 / 工具区(开头词链+填空规则+槽A槽B速查+六大方面+高危拼写)。两种背法:①列表式:看中文→<b>遮住默写英文</b>→点卡核对(少一个 the 也算错)→背过打勾;②<b>「逐句过卡」</b>:一次只出一句话,✓背过 / ✗没背住(自动排队尾),可只过★必背14句。动笔流程:<b>先判动/静</b>→<b>备菜</b>(把主题词、数据先写下来,再扫速查表20秒定槽A、槽B)→套框架→全文约190词,写不下按序删(第3句补丁A→第2句第二个变化量→第6句)。蓝字=必背框架,红字=考场填的槽(填法在核对区🧩);默错的隔 1/3/7 天重默。数据只存本机浏览器。</div>
+  <div class="foot" id="foot-da">背作文 v10.0 · 我的独有模板 ｜ 12-04 英二200词定稿:第二段三句改写+第三段编号重排 ｜ 数据:data/zuowen_my.json(必背14句·200词版)</div>
+  <div class="tipbox" id="tip-xiao" style="display:none"><b>用法</b>:小作文 100 词、7 句。第一段 2 句（背景/自我介绍 + 目的），第二段 3 句（To begin with / In addition / Finally），第三段 2 句（感谢 + 期待）。四区：第一段 / 第二段 / 第三段 / 通知·纪要。看中文→<b>遮住默写英文</b>→点卡核对；支持「逐句过卡」。句子从第一段开始逐句录入，数据:data/xiaozuowen_my.json。</div>
+  <div class="foot" id="foot-xiao" style="display:none">小作文 v1.0 · 我的模板 ｜ 7 句骨架（2+3+2）｜ 数据:data/xiaozuowen_my.json（逐句录入中）</div>
 </div>
 
 <script>
 'use strict';
 const LS = 'zuowen_';
 let DATA = null, P = null;
+let MODE = 'da';
+const SETS = {};
 let kw = '';
 
 const $ = s => document.querySelector(s);
@@ -209,12 +217,19 @@ function bindSens(root){
 }
 
 /* —— 装配分区(11-18改版) —— */
-const SECS = [
+const SECS_DA = [
   { tag:'P1', name:'第一段 · 图表描述(动态/静态两版)', pres:['第一段'], desc:'装配顺序:首句→细节(数字照图抄)→小结(主题词照抄首句)。两版只差三处:第1句的时间空、第2句、第3句的概括词(a marked change in / the main features of)。先背熟一版,再记另一版这三处不同。' },
   { tag:'P2', name:'第二段 · 苦瓜经济类(动/静通用)', pres:['第二段'], desc:'装配顺序:过渡句(按图选 the steady rise of / the popularity of / the formation of)→原因①现实升级(槽A:人们更重视的生活领域)→原因②意识加深(槽B:公众越来越重视的那件事)。两个槽从工具区速查表里选,对不上就自造:槽B 填主题词,槽A 填 personal growth / material life 这类领域名词。苦瓜原句,动/静通用;坏现象图不用这段(见工具区)。' },
   { tag:'P3', name:'第三段 · 总结、措施与收尾', pres:['第三段'], desc:'装配顺序:承上(仍有改进余地)→措施三连(政府 / 学校·社区·公司+媒体 / 每个人,主语各不相同)→收尾。全段没有倒装。' },
   { tag:'工具', name:'工具区 · 词链、填空规则、槽A槽B速查、六大方面、高危拼写', pres:['工具区'], desc:'○眼熟,不强制打卡。动笔前先来这里:按开头词链定顺序,扫速查表把槽A、槽B定下来,再动笔。' },
 ];
+const SECS_XIAO = [
+  { tag:'P1', name:'第一段 · 背景/自我介绍 + 目的', pres:['第一段'], desc:'两句：回信先用感谢 + 点题，再写 I am writing to；主动信先自我介绍，再写目的。' },
+  { tag:'P2', name:'第二段 · 三个要点', pres:['第二段'], desc:'固定三句：To begin with / In addition / Finally。按题型填活动信息、目的、参与对象、流程、奖励或好处。' },
+  { tag:'P3', name:'第三段 · 情感 + 期待', pres:['第三段'], desc:'两句：Thank you for your time. / I am looking forward to hearing from you.' },
+  { tag:'格式', name:'通知 / 纪要', pres:['通知','纪要'], desc:'通知：Notice + 概况 + 目的 + 3 点 + 报名 + 署名/日期。纪要：五要素 + 5 句正文。' },
+];
+let SECS = SECS_DA;
 
 /* —— 逐句过卡(11-18改版) —— */
 let FC = null;
@@ -257,6 +272,10 @@ function renderFC(){
 /* —— 模板库视图(搜索框只渲染一次,输入只刷新列表,不打断输入法) —— */
 function vLib(){
   const st = stats();
+  if (!DATA.sents.length){
+    $('#app').innerHTML = `<div class="card"><h2>${MODE === 'xiao' ? '小作文' : '大作文'} · 待录入</h2><div class="notice">${MODE === 'xiao' ? '小作文句子还没加入。从第一段开始，把选好的句子发给 ZCode，我逐句录入。' : '数据为空，请检查 data/zuowen_my.json。'}</div></div>`;
+    return;
+  }
   let h = `<div class="card">
     <h2>模板库 · ${st.total}句</h2>
     <div style="font-size:13.5px;color:#5a6472">必背 <b>${st.l1d}/${st.l1t}</b> 句 · 全库已背 <b>${st.done}</b>/${st.total} 句。★必背=成文最小集(${st.l1t}句),按分组顺序从头啃;◎推荐=必背熟了再背的变体句;○眼熟=工具区(词链/填空规则/六大方面/高危拼写),不强制打卡。</div>
@@ -307,6 +326,19 @@ function toast(msg){ const t = document.createElement('div'); t.textContent = ms
   t.style.cssText = 'position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:rgba(20,24,32,.92);color:#fff;border-radius:10px;padding:9px 18px;font-size:13.5px;z-index:99';
   document.body.appendChild(t); setTimeout(() => t.remove(), 2200); }
 
+function applyMode(m){
+  const s = SETS[m];
+  if (!s) return;
+  MODE = m;
+  DATA = s.data; P = s.meta; SECS = s.secs;
+  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
+  $('#tip-da').style.display = m === 'da' ? '' : 'none';
+  $('#tip-xiao').style.display = m === 'xiao' ? '' : 'none';
+  $('#foot-da').style.display = m === 'da' ? '' : 'none';
+  $('#foot-xiao').style.display = m === 'xiao' ? '' : 'none';
+  render();
+}
+
 function render(){
   const st = stats();
   $('#cd').innerHTML = `距初试还有 <b>${Math.max(diffDays(P.exam, todayISO()), 0)}</b> 天`;
@@ -314,23 +346,36 @@ function render(){
   vLib();
 }
 
+async function loadSet(key, url){
+  const r = await fetch(url + '?' + Date.now());
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const d = await r.json();
+  if (!d || !Array.isArray(d.sents) || !d.meta) throw new Error('bad data');
+  d.smap = {};
+  d.sents.forEach(s => d.smap[s.id] = s);
+  SETS[key] = { data: d, meta: d.meta, secs: key === 'da' ? SECS_DA : SECS_XIAO };
+}
+
 async function init(){
   try {
-    const r = await fetch('data/zuowen_my.json?' + Date.now());
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    DATA = await r.json();
+    await loadSet('da', 'data/zuowen_my.json');
   } catch(e){
-    $('#app').innerHTML = '<div class="notice">数据加载失败,请联网后刷新重试。</div>';
+    $('#app').innerHTML = '<div class="notice">大作文数据加载失败,请联网后刷新重试。</div>';
     return;
   }
-  if (!DATA || !Array.isArray(DATA.sents) || !DATA.meta){
-    $('#app').innerHTML = '<div class="notice">数据格式不对,请联系 ZCode 检查 data/zuowen_my.json。</div>';
-    return;
+  try {
+    await loadSet('xiao', 'data/xiaozuowen_my.json');
+  } catch(e){
+    SETS.xiao = { data: { meta: { exam: '2026-12-19' }, sents: [], smap: {} }, meta: { exam: '2026-12-19' }, secs: SECS_XIAO };
   }
-  P = DATA.meta;
-  DATA.smap = {};
-  DATA.sents.forEach(s => DATA.smap[s.id] = s);
-  render();
+  const start = location.hash === '#xiao' ? 'xiao' : 'da';
+  applyMode(start);
+  document.querySelectorAll('#tabs button').forEach(b =>
+    b.addEventListener('click', () => {
+      const m = b.dataset.mode;
+      try { history.replaceState(null, '', m === 'xiao' ? '#xiao' : '#da'); } catch(e) {}
+      applyMode(m);
+    }));
 }
 init();
 </script>
