@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 14,
+  "version": 15,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "通知第二段万能句只选第3句（放句末）；第1、2句降为备选眼熟。"
+  "note": "通知已录入第1句概况、第2句目的、第二段万能句第3句、第三段邀请+报名（Welcome to 句）。"
  },
  "sents": [
   {
@@ -515,6 +515,17 @@
    "zh": "为确保活动顺利进行，请大家积极配合，共同营造良好的活动氛围。",
    "meta": "ensure the smooth progress 确保顺利进行；actively cooperate 积极配合；jointly create 共同营造。",
    "tips": "只背这句；写在正文 3 点之后、报名句之前，作第二段最后一句。"
+  },
+  {
+   "id": "x-nt-3",
+   "cat": "nt",
+   "grp": "通知",
+   "slot": "通知第三段 · 邀请 + 报名",
+   "lvl": 1,
+   "en": "<span class='tpl'>Welcome to join us. If you are interested in this activity and are willing to have a quite different experience these days, please do not hesitate to email us at</span> <span class='blank'>邮箱</span><span class='tpl'>.</span>",
+   "zh": "欢迎加入我们。如果你对本次活动感兴趣，并愿意在这些天体验一些不同的东西，请随时发邮件至【邮箱】报名。",
+   "meta": "Welcome to join us 欢迎加入；be willing to do 愿意做；do not hesitate to do 请随时做；email us at 发邮件至。",
+   "tips": "通知第三段：先邀请，再给报名方式；邮箱可换具体地址，也可换成二维码句 Please scan the QR code below to sign up."
   }
  ]
 }
