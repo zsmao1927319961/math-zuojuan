@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
@@ -35,9 +35,9 @@
    "grp": "第一段",
    "slot": "第1句 · 背景（通用寒暄）",
    "lvl": 1,
-   "en": "<span class='tpl'>I hope this letter finds you well and</span> <span class='blank'>一切顺利</span><span class='tpl'>.</span>",
+   "en": "<span class='tpl'>I hope this email finds you well and</span> <span class='blank'>一切顺利</span><span class='tpl'>.</span>",
    "zh": "展信佳，希望你一切顺利。",
-   "meta": "通用寒暄：不知道对方近况、或不想太热情时用。letter 可换 email；find(s) you well 是固定搭配。",
+   "meta": "通用寒暄：不知道对方近况、或不想太热情时用。email 可换 letter；find(s) you well 是固定搭配。",
    "tips": "and 后面可接 everything is going well with you / you are having a good week。"
   }
  ]
