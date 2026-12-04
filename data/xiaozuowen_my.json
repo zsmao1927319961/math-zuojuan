@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 13,
+  "version": 14,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "第三段第二句（期待回信）按 PDF 第二句：Your prompt reply will be highly appreciated."
+  "note": "通知第二段万能句只选第3句（放句末）；第1、2句降为备选眼熟。"
  },
  "sents": [
   {
@@ -487,8 +487,8 @@
    "id": "x-nt-u1",
    "cat": "nt",
    "grp": "通知",
-   "slot": "通知第二段万能句1",
-   "lvl": 1,
+   "slot": "通知万能句1（备选，不背）",
+   "lvl": 3,
    "en": "<span class='tpl'>Please arrange your time in advance and attend the activity on time.</span>",
    "zh": "请提前安排好时间，准时参加活动。",
    "meta": "arrange one's time in advance 提前安排时间；attend...on time 准时参加。",
@@ -498,8 +498,8 @@
    "id": "x-nt-u2",
    "cat": "nt",
    "grp": "通知",
-   "slot": "通知第二段万能句2",
-   "lvl": 1,
+   "slot": "通知万能句2（备选，不背）",
+   "lvl": 3,
    "en": "<span class='tpl'>During the activity, please abide by the on-site order and follow the arrangements of the staff.</span>",
    "zh": "活动期间，请遵守现场秩序，听从工作人员的安排。",
    "meta": "abide by 遵守；on-site order 现场秩序；follow the arrangements 听从安排。",
@@ -509,12 +509,12 @@
    "id": "x-nt-u3",
    "cat": "nt",
    "grp": "通知",
-   "slot": "通知第二段万能句3",
+   "slot": "通知第二段万能句 · 放句末",
    "lvl": 1,
    "en": "<span class='tpl'>In order to ensure the smooth progress of the activity, please actively cooperate and jointly create a good activity atmosphere.</span>",
    "zh": "为确保活动顺利进行，请大家积极配合，共同营造良好的活动氛围。",
    "meta": "ensure the smooth progress 确保顺利进行；actively cooperate 积极配合；jointly create 共同营造。",
-   "tips": "字数不够时放第二段尾；比前两句更“官方”。"
+   "tips": "只背这句；写在正文 3 点之后、报名句之前，作第二段最后一句。"
   }
  ]
 }
