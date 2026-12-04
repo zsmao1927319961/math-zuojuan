@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 11,
+  "version": 12,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "通知已录入第1句概况、第2句目的；待录入正文3点、报名方式、署名日期。"
+  "note": "通知已录入第1句概况、第2句目的、第二段万能句3句；待报名方式与纪要。"
  },
  "sents": [
   {
@@ -482,6 +482,39 @@
    "zh": "现将相关事宜通知如下。",
    "meta": "hereby 特此；as follows 如下。正式通知常用。",
    "tips": "备选：This notice is intended to introduce some details of this contest. / This notice serves the purpose of introducing some of the activities."
+  },
+  {
+   "id": "x-nt-u1",
+   "cat": "nt",
+   "grp": "通知",
+   "slot": "通知第二段万能句1",
+   "lvl": 1,
+   "en": "<span class='tpl'>Please arrange your time in advance and attend the activity on time.</span>",
+   "zh": "请提前安排好时间，准时参加活动。",
+   "meta": "arrange one's time in advance 提前安排时间；attend...on time 准时参加。",
+   "tips": "字数不够时放第二段尾；正式通知常用。"
+  },
+  {
+   "id": "x-nt-u2",
+   "cat": "nt",
+   "grp": "通知",
+   "slot": "通知第二段万能句2",
+   "lvl": 1,
+   "en": "<span class='tpl'>During the activity, please abide by the on-site order and follow the arrangements of the staff.</span>",
+   "zh": "活动期间，请遵守现场秩序，听从工作人员的安排。",
+   "meta": "abide by 遵守；on-site order 现场秩序；follow the arrangements 听从安排。",
+   "tips": "字数不够时放第二段尾；有现场活动的通知用。"
+  },
+  {
+   "id": "x-nt-u3",
+   "cat": "nt",
+   "grp": "通知",
+   "slot": "通知第二段万能句3",
+   "lvl": 1,
+   "en": "<span class='tpl'>In order to ensure the smooth progress of the activity, please actively cooperate and jointly create a good activity atmosphere.</span>",
+   "zh": "为确保活动顺利进行，请大家积极配合，共同营造良好的活动氛围。",
+   "meta": "ensure the smooth progress 确保顺利进行；actively cooperate 积极配合；jointly create 共同营造。",
+   "tips": "字数不够时放第二段尾；比前两句更“官方”。"
   }
  ]
 }
