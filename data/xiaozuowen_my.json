@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 8,
+  "version": 9,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "已录入：第一段4版+来信意图、第二段过渡+活动8句+推荐5句+能力1句+感谢道歉2句+通用10句、工具区目的动词15个+名词形式10个。"
+  "note": "按 PDF 原句和注整理：21-24 原句、23 沈括、24 学生会；注1/注2 全文进工具区（活动16、地点10、流程18、能力29）；3/14/15/28 的 tips 指向工具区。"
  },
  "sents": [
   {
@@ -102,7 +102,7 @@
    "en": "<span class='tpl'>The</span> <span class='blank'>活动</span> <span class='tpl'>is scheduled to take place in</span> <span class='blank'>地点</span> <span class='tpl'>on</span> <span class='blank'>日期</span> <span class='tpl'>from</span> <span class='blank'>时间</span> <span class='tpl'>to</span> <span class='blank'>时间</span><span class='tpl'>.</span>",
    "zh": "【活动】定于【日期】【时间】至【时间】在【地点】举行。",
    "meta": "be scheduled to take place = 定于举行；in + 地点，on + 日期，from...to... 时间区间。",
-   "tips": "注1 高频活动：exhibition / contest / lecture / workshop / conference / festival / performance / charity sale。注2 高频地点：student activity center / auditorium / playground / library / conference room / online platform。"
+   "tips": "活动词见工具区「活动类型 16 个」，地点见「地点 10 个」；高频已标 ★。"
   },
   {
    "id": "x-p2-6",
@@ -146,7 +146,7 @@
    "en": "<span class='tpl'>Participants will be divided into teams for a collaborative challenge, designed to foster teamwork and creative problem-solving.</span>",
    "zh": "参与者将被分成小组，进行团队协作挑战，旨在培养团队精神和创造性解决问题的能力。",
    "meta": "be divided into = 被分成；collaborative challenge 协作挑战；designed to 旨在；foster teamwork 培养团队合作。",
-   "tips": "注1 流程词选三个：opening ceremony / keynote speech / workshop / group discussion / competition / performance / award presentation。"
+   "tips": "流程词见工具区「流程环节 18 个」，按题目选三个。"
   },
   {
    "id": "x-p2-15",
@@ -157,7 +157,7 @@
    "en": "<span class='tpl'>The event will commence with an opening ceremony, followed by a series of workshops and a keynote speech, and will conclude with a discussion session where participants can exchange ideas.</span>",
    "zh": "活动将以开幕式开始，随后是一系列工作坊和一场主题演讲，最后以讨论环节收尾，参与者可以交流想法。",
    "meta": "commence with 以……开始；be followed by 随后是；a series of 一系列；conclude with 以……结束。",
-   "tips": "100 词里可删 where 从句，只留 discussion session。流程词选三个：opening ceremony / keynote speech / workshop / group discussion / competition / performance / award presentation。"
+   "tips": "流程词见工具区「流程环节 18 个」，按题目选三个；100 词里可删 where 从句。"
   },
   {
    "id": "x-p2-17",
@@ -189,7 +189,7 @@
    "lvl": 1,
    "en": "<span class='tpl'>Located in</span> <span class='blank'>地点</span><span class='tpl'>,</span> <span class='blank'>景点</span> <span class='tpl'>is one of the most popular scenic spots in the world.</span>",
    "zh": "【景点】位于【地点】，是世界上最受欢迎的景点之一。",
-   "meta": "Located in... 过去分词作状语；one of the most popular + 复数名词。"
+   "meta": "Located in... 过去分词作状语；one of the most popular + 复数名词。famous 可替换 popular。"
   },
   {
    "id": "x-p2-22",
@@ -207,9 +207,9 @@
    "grp": "第二段 · 推荐",
    "slot": "句23 · 推荐名人",
    "lvl": 1,
-   "en": "<span class='blank'>人物</span> <span class='tpl'>was an outstanding</span> <span class='blank'>身份</span> <span class='tpl'>during</span> <span class='blank'>时代</span><span class='tpl'>, who made remarkable achievements in many fields.</span>",
-   "zh": "【人物】是【时代】一位杰出的【身份】，在许多领域取得了卓越成就。",
-   "meta": "who 引导非限定定语从句；PDF 原句用沈括（北宋科学家），考场换成题干人物。"
+   "en": "<span class='tpl'>Shen Kuo was an outstanding scientist during the Northern Song Dynasty, who made remarkable achievements in many fields.</span>",
+   "zh": "沈括是北宋时期一位杰出的科学家，在许多领域都取得了卓越成就。",
+   "meta": "who 引导非限定定语从句；这是 PDF 原句（沈括），考场换成题干人物/时代：X was an outstanding ... during ..., who ...。"
   },
   {
    "id": "x-p2-24",
@@ -217,9 +217,9 @@
    "grp": "第二段 · 推荐",
    "slot": "句24 · 推荐活动",
    "lvl": 1,
-   "en": "<span class='tpl'>Planned by</span> <span class='blank'>主办方</span><span class='tpl'>, the activity is one of the most popular events in our university.</span>",
-   "zh": "该活动由【主办方】策划，是我校最受欢迎的活动之一。",
-   "meta": "Planned by 过去分词作状语；one of the most popular + 复数名词。"
+   "en": "<span class='tpl'>Planned by the Student Union, the activity is one of the most popular events in our university.</span>",
+   "zh": "该活动由学生会策划，是我校最受欢迎的活动之一。",
+   "meta": "Planned by 过去分词作状语；Student Union 可换题干主办方。"
   },
   {
    "id": "x-p2-26",
@@ -242,7 +242,7 @@
    "en": "<span class='tpl'>Over the past few years, I have consistently excelled in my role, which is evidenced by the awards and recognition I have received.</span>",
    "zh": "过去几年，我在自己的岗位上一直表现出色，所获得的奖项和认可就是证明。",
    "meta": "have excelled in 在……表现出色；which 引导非限定定语从句；evidenced by 由……证明。",
-   "tips": "注2 高频能力词：self-motivation / resilience / sense of responsibility / teamwork / communication skills / leadership / adaptability / time management / problem-solving / creativity。"
+   "tips": "能力词见工具区「能力词 29 个」；高频 10 个已标 ★。"
   },
   {
    "id": "x-p2-37",
@@ -365,6 +365,46 @@
    "en": "<span class='tpl'>I am confident that the students will not only have the opportunity to learn from you, but also to draw inspiration from your example.</span>",
    "zh": "我相信，学生们不仅有机会向您学习，还能从您的榜样中汲取灵感。",
    "meta": "not only...but also...；draw inspiration from 从……汲取灵感。"
+  },
+  {
+   "id": "x-tool-act",
+   "cat": "tl",
+   "grp": "工具区",
+   "slot": "活动类型 16 个（注1）",
+   "lvl": 3,
+   "en": "<table class='sltab'><colgroup><col style='width:48%'><col style='width:37%'><col style='width:15%'></colgroup><thead><tr><th>英文</th><th>中文</th><th>高频</th></tr></thead><tbody><tr><td class='p'>Activity</td><td>活动</td><td>★</td></tr><tr><td class='p'>Competition</td><td>比赛</td><td>★</td></tr><tr><td class='p'>Exhibition</td><td>展览</td><td>★</td></tr><tr><td class='p'>Performance</td><td>表演</td><td>★</td></tr><tr><td class='p'>Conference</td><td>会议</td><td>★</td></tr><tr><td class='p'>Oral Report</td><td>口头报告</td><td></td></tr><tr><td class='p'>Presentation</td><td>演讲</td><td></td></tr><tr><td class='p'>Research Project</td><td>研究项目</td><td></td></tr><tr><td class='p'>Debate</td><td>辩论赛</td><td></td></tr><tr><td class='p'>Food Festival</td><td>美食节</td><td>★</td></tr><tr><td class='p'>Reading Party</td><td>读书会</td><td></td></tr><tr><td class='p'>Charity Sale</td><td>慈善义卖</td><td>★</td></tr><tr><td class='p'>Summer Camp</td><td>夏令营</td><td></td></tr><tr><td class='p'>Graduation Ceremony</td><td>毕业典礼</td><td>★</td></tr><tr><td class='p'>Visit</td><td>参观</td><td></td></tr><tr><td class='p'>Volunteering Project</td><td>志愿项目</td><td>★</td></tr></tbody></table>",
+   "zh": "活动类型：作文里只换这一个名词。",
+   "meta": "★ 为高频；题干给什么活动就用什么活动，不要硬套。"
+  },
+  {
+   "id": "x-tool-place",
+   "cat": "tl",
+   "grp": "工具区",
+   "slot": "地点 10 个（注2）",
+   "lvl": 3,
+   "en": "<table class='sltab'><colgroup><col style='width:48%'><col style='width:37%'><col style='width:15%'></colgroup><thead><tr><th>英文</th><th>中文</th><th>高频</th></tr></thead><tbody><tr><td class='p'>university</td><td>大学</td><td>★</td></tr><tr><td class='p'>library</td><td>图书馆</td><td>★</td></tr><tr><td class='p'>conference center</td><td>会议中心</td><td>★</td></tr><tr><td class='p'>multimedia room</td><td>多媒体室</td><td></td></tr><tr><td class='p'>gymnasium</td><td>体育馆</td><td></td></tr><tr><td class='p'>dining hall</td><td>食堂</td><td></td></tr><tr><td class='p'>playground</td><td>操场</td><td>★</td></tr><tr><td class='p'>square</td><td>广场</td><td></td></tr><tr><td class='p'>student activity center</td><td>学生活动中心</td><td>★</td></tr><tr><td class='p'>online platform</td><td>线上平台</td><td>★</td></tr></tbody></table>",
+   "zh": "地点：in + 地点。",
+   "meta": "★ 为高频；没有地点就不写，别硬编。"
+  },
+  {
+   "id": "x-tool-process",
+   "cat": "tl",
+   "grp": "工具区",
+   "slot": "流程环节 18 个（注1）",
+   "lvl": 3,
+   "en": "<table class='sltab'><colgroup><col style='width:48%'><col style='width:37%'><col style='width:15%'></colgroup><thead><tr><th>英文</th><th>中文</th><th>高频</th></tr></thead><tbody><tr><td class='p'>opening ceremony</td><td>开幕式</td><td>★</td></tr><tr><td class='p'>welcome address</td><td>欢迎辞</td><td></td></tr><tr><td class='p'>keynote speech</td><td>主题演讲</td><td>★</td></tr><tr><td class='p'>lecture</td><td>讲座</td><td></td></tr><tr><td class='p'>interview</td><td>访谈</td><td></td></tr><tr><td class='p'>workshop</td><td>工作坊</td><td>★</td></tr><tr><td class='p'>group discussion</td><td>分组讨论</td><td>★</td></tr><tr><td class='p'>debate</td><td>辩论</td><td></td></tr><tr><td class='p'>coffee break</td><td>茶歇</td><td></td></tr><tr><td class='p'>networking session</td><td>交流环节</td><td></td></tr><tr><td class='p'>Q&A session</td><td>问答环节</td><td>★</td></tr><tr><td class='p'>presentation</td><td>展示</td><td></td></tr><tr><td class='p'>competition</td><td>比赛</td><td>★</td></tr><tr><td class='p'>performance</td><td>表演</td><td>★</td></tr><tr><td class='p'>Hands-on session</td><td>动手环节</td><td></td></tr><tr><td class='p'>award presentation</td><td>颁奖</td><td>★</td></tr><tr><td class='p'>summary</td><td>总结</td><td></td></tr><tr><td class='p'>celebration dinner</td><td>庆祝晚宴</td><td></td></tr></tbody></table>",
+   "zh": "流程：选三个环节写进第二段。",
+   "meta": "★ 为高频；14/15 两句用这里的三项替换。"
+  },
+  {
+   "id": "x-tool-ability",
+   "cat": "tl",
+   "grp": "工具区",
+   "slot": "能力词 29 个（注2）",
+   "lvl": 3,
+   "en": "<table class='sltab'><colgroup><col style='width:48%'><col style='width:37%'><col style='width:15%'></colgroup><thead><tr><th>英文</th><th>中文</th><th>高频</th></tr></thead><tbody><tr><td class='p'>Self-motivation</td><td>内驱力</td><td>★</td></tr><tr><td class='p'>Initiative</td><td>主动性</td><td></td></tr><tr><td class='p'>Drive and Ambition</td><td>干劲与雄心</td><td></td></tr><tr><td class='p'>Resilience</td><td>韧性</td><td>★</td></tr><tr><td class='p'>Perseverance</td><td>毅力</td><td></td></tr><tr><td class='p'>Reliability</td><td>可靠性</td><td></td></tr><tr><td class='p'>Diligence</td><td>勤奋</td><td></td></tr><tr><td class='p'>Sense of Responsibility</td><td>责任感</td><td>★</td></tr><tr><td class='p'>Accountability</td><td>担当精神</td><td></td></tr><tr><td class='p'>Integrity</td><td>诚信</td><td></td></tr><tr><td class='p'>Professionalism</td><td>职业精神</td><td></td></tr><tr><td class='p'>Positive Attitude</td><td>积极态度</td><td></td></tr><tr><td class='p'>Open-mindedness</td><td>开放心态</td><td></td></tr><tr><td class='p'>Curiosity</td><td>好奇心</td><td></td></tr><tr><td class='p'>Enthusiasm</td><td>热情</td><td></td></tr><tr><td class='p'>Critical Thinking</td><td>批判性思维</td><td></td></tr><tr><td class='p'>Problem-solving</td><td>解决问题</td><td>★</td></tr><tr><td class='p'>Logical Reasoning</td><td>逻辑推理</td><td></td></tr><tr><td class='p'>Creativity</td><td>创造力</td><td>★</td></tr><tr><td class='p'>Communication Skills</td><td>沟通能力</td><td>★</td></tr><tr><td class='p'>Teamwork</td><td>团队合作</td><td>★</td></tr><tr><td class='p'>Collaboration</td><td>协作精神</td><td></td></tr><tr><td class='p'>Interpersonal Skills</td><td>人际交往能力</td><td></td></tr><tr><td class='p'>Leadership</td><td>领导力</td><td>★</td></tr><tr><td class='p'>Execution</td><td>执行力</td><td></td></tr><tr><td class='p'>Efficiency</td><td>效率</td><td></td></tr><tr><td class='p'>Adaptability</td><td>适应性</td><td>★</td></tr><tr><td class='p'>Time Management</td><td>时间管理</td><td>★</td></tr><tr><td class='p'>Stress Management</td><td>抗压能力</td><td></td></tr></tbody></table>",
+   "zh": "能力：自荐、推荐、招聘要求用。",
+   "meta": "★ 为高频 10 个；其余眼熟即可。"
   }
  ]
 }
