@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 10,
+  "version": 11,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "第三段已录入：情感四选一（感谢/歉意/致敬/问好）+ 期待回信一句。"
+  "note": "通知已录入第1句概况、第2句目的；待录入正文3点、报名方式、署名日期。"
  },
  "sents": [
   {
@@ -460,6 +460,28 @@
    "zh": "期待很快收到你的回信。",
    "meta": "look forward to doing 期待做某事；to 是介词，后面接 hearing。",
    "tips": "也可换：I would be grateful if you could reply at your earliest convenience. / Your prompt reply will be highly appreciated."
+  },
+  {
+   "id": "x-nt-1",
+   "cat": "nt",
+   "grp": "通知",
+   "slot": "通知第1句 · 概况",
+   "lvl": 1,
+   "en": "<span class='tpl'>It is a pleasure to inform everyone that a</span> <span class='blank'>活动</span> <span class='tpl'>will be held in our university.</span>",
+   "zh": "很高兴通知大家，我校将举办【活动】。",
+   "meta": "It is a pleasure to inform everyone that... 很高兴通知大家……；a 后面接活动名词。",
+   "tips": "备选：We are pleased to announce that... / Attention all students interested in 【主题】 on campus! / To enrich students' extracurricular life..., our club will host..."
+  },
+  {
+   "id": "x-nt-2",
+   "cat": "nt",
+   "grp": "通知",
+   "slot": "通知第2句 · 目的",
+   "lvl": 1,
+   "en": "<span class='tpl'>The relevant matters are hereby notified as follows.</span>",
+   "zh": "现将相关事宜通知如下。",
+   "meta": "hereby 特此；as follows 如下。正式通知常用。",
+   "tips": "备选：This notice is intended to introduce some details of this contest. / This notice serves the purpose of introducing some of the activities."
   }
  ]
 }
