@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 6,
+  "version": 7,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "已录入：第一段第1句四版、第2句来信意图、第二段第1句过渡（As for）、工具区目的动词15个+名词形式10个。"
+  "note": "已录入：第一段4版+来信意图、第二段过渡+活动8句+推荐5句+能力1句+感谢道歉2句+通用10句、工具区目的动词15个+名词形式10个。"
  },
  "sents": [
   {
@@ -92,6 +92,279 @@
    "en": "<table class='sltab'><colgroup><col style='width:22%'><col style='width:50%'><col style='width:28%'></colgroup><thead><tr><th>中文</th><th>名词形式</th><th>备注</th></tr></thead><tbody><tr><td class='k'>建议</td><td class='p'>suggestion / advice</td><td>advice 不可数</td></tr><tr><td class='k'>投诉</td><td class='p'>complaint</td><td></td></tr><tr><td class='k'>邀请</td><td class='p'>invitation</td><td></td></tr><tr><td class='k'>感谢</td><td class='p'>gratitude</td><td></td></tr><tr><td class='k'>道歉</td><td class='p'>apology</td><td></td></tr><tr><td class='k'>申请</td><td class='p'>application</td><td></td></tr><tr><td class='k'>推荐</td><td class='p'>recommendation</td><td></td></tr><tr><td class='k'>请求</td><td class='p'>request</td><td></td></tr><tr><td class='k'>询问</td><td class='p'>inquiry</td><td></td></tr><tr><td class='k'>辞职</td><td class='p'>resignation</td><td>低频，放弃</td></tr></tbody></table>",
    "zh": "过渡句里 my… 用名词形式；介词搭配见备注。",
    "meta": "必背 10 个：suggestion/advice、complaint、invitation、gratitude、apology、application、recommendation、request、inquiry、resignation（辞职低频，放弃）。眼熟：notification、introduction、congratulation、reply、confirmation、reminder、condolence。"
+  },
+  {
+   "id": "x-p2-3",
+   "cat": "p2",
+   "grp": "第二段 · 活动",
+   "slot": "句3 · 活动信息（时间地点）",
+   "lvl": 1,
+   "en": "<span class='tpl'>The</span> <span class='blank'>活动</span> <span class='tpl'>is scheduled to take place in</span> <span class='blank'>地点</span> <span class='tpl'>on</span> <span class='blank'>日期</span> <span class='tpl'>from</span> <span class='blank'>时间</span> <span class='tpl'>to</span> <span class='blank'>时间</span><span class='tpl'>.</span>",
+   "zh": "【活动】定于【日期】【时间】至【时间】在【地点】举行。",
+   "meta": "be scheduled to take place = 定于举行；in + 地点，on + 日期，from...to... 时间区间。",
+   "tips": "注1 高频活动：exhibition / contest / lecture / workshop / conference / festival / performance / charity sale。注2 高频地点：student activity center / auditorium / playground / library / conference room / online platform。"
+  },
+  {
+   "id": "x-p2-6",
+   "cat": "p2",
+   "grp": "第二段 · 活动",
+   "slot": "句6 · 目的",
+   "lvl": 1,
+   "en": "<span class='tpl'>The purpose of the</span> <span class='blank'>活动</span> <span class='tpl'>is to</span> <span class='blank'>目的</span><span class='tpl'>.</span>",
+   "zh": "【活动】的目的是【目的】。",
+   "meta": "the purpose of + 名词 + is to + 动词原形；目的动词：celebrate / promote / raise awareness of / enrich campus life / encourage。",
+   "tips": "升级：Centered on the theme of 【主题】, the event aims to 【目的】。"
+  },
+  {
+   "id": "x-p2-10",
+   "cat": "p2",
+   "grp": "第二段 · 活动",
+   "slot": "句10 · 参与对象（学生）",
+   "lvl": 1,
+   "en": "<span class='tpl'>Students of all grades are eligible to enter the</span> <span class='blank'>competition</span><span class='tpl'>, including both domestic and international students.</span>",
+   "zh": "所有年级的学生都有资格参加【比赛】，包括国内和国际学生。",
+   "meta": "be eligible to do = 有资格做；including 是介词；enter the competition 可换 participate in the activity。",
+   "tips": "适用：比赛、通知、招募；不适用于会议嘉宾。"
+  },
+  {
+   "id": "x-p2-11",
+   "cat": "p2",
+   "grp": "第二段 · 活动",
+   "slot": "句11 · 参与对象（嘉宾）",
+   "lvl": 2,
+   "en": "<span class='tpl'>We have invited leading figures from various sectors, including</span> <span class='blank'>eminent scholars, renowned entrepreneurs, and senior media representatives</span><span class='tpl'>.</span>",
+   "zh": "我们邀请了来自各行业的领军人物，包括【杰出学者、知名企业家和资深媒体代表】。",
+   "meta": "have invited 现在完成时；leading figures 领军人物；various sectors 各行业；eminent 杰出的；renowned 知名的。",
+   "tips": "100 词作文里偏长，建议 10 为主、11 眼熟；真用时删掉一两个头衔。"
+  },
+  {
+   "id": "x-p2-14",
+   "cat": "p2",
+   "grp": "第二段 · 活动",
+   "slot": "句14 · 流程（团队挑战）",
+   "lvl": 1,
+   "en": "<span class='tpl'>Participants will be divided into teams for a collaborative challenge, designed to foster teamwork and creative problem-solving.</span>",
+   "zh": "参与者将被分成小组，进行团队协作挑战，旨在培养团队精神和创造性解决问题的能力。",
+   "meta": "be divided into = 被分成；collaborative challenge 协作挑战；designed to 旨在；foster teamwork 培养团队合作。",
+   "tips": "注1 流程词选三个：opening ceremony / keynote speech / workshop / group discussion / competition / performance / award presentation。"
+  },
+  {
+   "id": "x-p2-15",
+   "cat": "p2",
+   "grp": "第二段 · 活动",
+   "slot": "句15 · 流程（会议/仪式）",
+   "lvl": 1,
+   "en": "<span class='tpl'>The event will commence with an opening ceremony, followed by a series of workshops and a keynote speech, and will conclude with a discussion session where participants can exchange ideas.</span>",
+   "zh": "活动将以开幕式开始，随后是一系列工作坊和一场主题演讲，最后以讨论环节收尾，参与者可以交流想法。",
+   "meta": "commence with 以……开始；be followed by 随后是；a series of 一系列；conclude with 以……结束。",
+   "tips": "100 词里可删 where 从句，只留 discussion session。流程词选三个：opening ceremony / keynote speech / workshop / group discussion / competition / performance / award presentation。"
+  },
+  {
+   "id": "x-p2-17",
+   "cat": "p2",
+   "grp": "第二段 · 活动",
+   "slot": "句17 · 奖励（比赛）",
+   "lvl": 1,
+   "en": "<span class='tpl'>This will be a memorable and rewarding experience and the prizes and souvenirs will be very valuable.</span>",
+   "zh": "这将是一次难忘且有收获的经历，奖品和纪念品也将非常有价值。",
+   "meta": "memorable and rewarding 难忘且有收获；souvenirs 纪念品；放第二段最后一句。",
+   "tips": "升级：This activity offers a precious opportunity to broaden your horizons and enrich your campus life."
+  },
+  {
+   "id": "x-p2-19",
+   "cat": "p2",
+   "grp": "第二段 · 活动",
+   "slot": "句19 · 收获（活动）",
+   "lvl": 1,
+   "en": "<span class='tpl'>During the event, you will have the opportunity to meet like-minded individuals, engage in interesting activities, and enjoy a great time together.</span>",
+   "zh": "活动期间，你将有机会结识志同道合的人，参与有趣的活动，共度美好时光。",
+   "meta": "have the opportunity to 有机会；like-minded individuals 志同道合的人；engage in 参与；三个并列不定式。",
+   "tips": "适用：社交、联谊、文化活动；比赛类用 17 更稳。"
+  },
+  {
+   "id": "x-p2-21",
+   "cat": "p2",
+   "grp": "第二段 · 推荐",
+   "slot": "句21 · 推荐景点",
+   "lvl": 1,
+   "en": "<span class='tpl'>Located in</span> <span class='blank'>地点</span><span class='tpl'>,</span> <span class='blank'>景点</span> <span class='tpl'>is one of the most popular scenic spots in the world.</span>",
+   "zh": "【景点】位于【地点】，是世界上最受欢迎的景点之一。",
+   "meta": "Located in... 过去分词作状语；one of the most popular + 复数名词。"
+  },
+  {
+   "id": "x-p2-22",
+   "cat": "p2",
+   "grp": "第二段 · 推荐",
+   "slot": "句22 · 推荐书/电影",
+   "lvl": 1,
+   "en": "<span class='tpl'>Written by</span> <span class='blank'>作者</span><span class='tpl'>,</span> <span class='blank'>书名</span> <span class='tpl'>is one of the most popular books in the world.</span>",
+   "zh": "《【书名】》由【作者】所著，是世界上最受欢迎的书之一。",
+   "meta": "Written by 过去分词作状语；电影换 Directed by，books 换 movies。"
+  },
+  {
+   "id": "x-p2-23",
+   "cat": "p2",
+   "grp": "第二段 · 推荐",
+   "slot": "句23 · 推荐名人",
+   "lvl": 1,
+   "en": "<span class='blank'>人物</span> <span class='tpl'>was an outstanding</span> <span class='blank'>身份</span> <span class='tpl'>during</span> <span class='blank'>时代</span><span class='tpl'>, who made remarkable achievements in many fields.</span>",
+   "zh": "【人物】是【时代】一位杰出的【身份】，在许多领域取得了卓越成就。",
+   "meta": "who 引导非限定定语从句；PDF 原句用沈括（北宋科学家），考场换成题干人物。"
+  },
+  {
+   "id": "x-p2-24",
+   "cat": "p2",
+   "grp": "第二段 · 推荐",
+   "slot": "句24 · 推荐活动",
+   "lvl": 1,
+   "en": "<span class='tpl'>Planned by</span> <span class='blank'>主办方</span><span class='tpl'>, the activity is one of the most popular events in our university.</span>",
+   "zh": "该活动由【主办方】策划，是我校最受欢迎的活动之一。",
+   "meta": "Planned by 过去分词作状语；one of the most popular + 复数名词。"
+  },
+  {
+   "id": "x-p2-26",
+   "cat": "p2",
+   "grp": "第二段 · 推荐",
+   "slot": "句26 · 推荐理由（+例句）",
+   "lvl": 1,
+   "en": "<span class='tpl'>I would highly recommend</span> <span class='blank'>推荐对象</span> <span class='tpl'>for its exceptional</span> <span class='blank'>特点1</span> <span class='tpl'>and remarkable</span> <span class='blank'>特点2</span><span class='tpl'>.</span>",
+   "zh": "我强烈推荐【对象】，因为它拥有卓越的【特点1】和非凡的【特点2】。",
+   "meta": "recommend sth for its... 因为……推荐；exceptional 卓越的；remarkable 非凡的。",
+   "ex": "I would highly recommend the book The Old Man and the Sea for its thought-provoking ideas and inspiring story. It offers you a good chance to learn about courage and perseverance, and it will also help you relieve stress after a long day of study.",
+   "exz": "我强烈推荐《老人与海》，因为它思想深刻、故事鼓舞人心。它让你有机会了解勇气与坚持，还能帮你在长时间学习后放松身心。"
+  },
+  {
+   "id": "x-p2-28",
+   "cat": "p2",
+   "grp": "第二段 · 能力",
+   "slot": "句28 · 能力展示",
+   "lvl": 2,
+   "en": "<span class='tpl'>Over the past few years, I have consistently excelled in my role, which is evidenced by the awards and recognition I have received.</span>",
+   "zh": "过去几年，我在自己的岗位上一直表现出色，所获得的奖项和认可就是证明。",
+   "meta": "have excelled in 在……表现出色；which 引导非限定定语从句；evidenced by 由……证明。",
+   "tips": "注2 高频能力词：self-motivation / resilience / sense of responsibility / teamwork / communication skills / leadership / adaptability / time management / problem-solving / creativity。"
+  },
+  {
+   "id": "x-p2-37",
+   "cat": "p2",
+   "grp": "第二段 · 感谢/道歉",
+   "slot": "句37 · 感谢",
+   "lvl": 1,
+   "en": "<span class='tpl'>Without your generous help, I would not have had such a wonderful experience.</span>",
+   "zh": "如果没有你的慷慨帮助，我就不会有如此美妙的经历。",
+   "meta": "虚拟语气：Without + 名词, would not have done；generous 慷慨的。",
+   "tips": "感谢信/回复信用；也可换 Without your timely help, the consequences would have been serious."
+  },
+  {
+   "id": "x-p2-40",
+   "cat": "p2",
+   "grp": "第二段 · 感谢/道歉",
+   "slot": "句40 · 道歉保证",
+   "lvl": 2,
+   "en": "<span class='tpl'>I assure you that I have learned a valuable lesson from this and will take concrete steps to ensure it does not happen again.</span>",
+   "zh": "我向你保证，我已从中吸取了宝贵教训，并将采取具体措施确保此类事情不再发生。",
+   "meta": "assure sb that 向某人保证；take concrete steps 采取具体措施；ensure 确保。",
+   "tips": "道歉信第二段/第三段用；比单纯 sorry 更具体。"
+  },
+  {
+   "id": "x-p2-41",
+   "cat": "p2",
+   "grp": "第二段 · 通用",
+   "slot": "句41 · 需要",
+   "lvl": 1,
+   "en": "<span class='tpl'>We are badly in need of</span> <span class='blank'>某物</span><span class='tpl'>, which can help us</span> <span class='blank'>做某事</span><span class='tpl'>.</span>",
+   "zh": "我们急需【某物】，它能帮我们【做某事】。",
+   "meta": "badly in need of 急需；which 引导定语从句。"
+  },
+  {
+   "id": "x-p2-42",
+   "cat": "p2",
+   "grp": "第二段 · 通用",
+   "slot": "句42 · 原因",
+   "lvl": 1,
+   "en": "<span class='tpl'>Due to</span> <span class='blank'>某物</span><span class='tpl'>, it is</span> <span class='blank'>convenient/inconvenient/possible/impossible</span> <span class='tpl'>for us to</span> <span class='blank'>做某事</span><span class='tpl'>.</span>",
+   "zh": "由于【某物】，我们【做某事】是方便/不方便/可能/不可能的。",
+   "meta": "Due to + 名词；it is + adj. + for sb to do。"
+  },
+  {
+   "id": "x-p2-43",
+   "cat": "p2",
+   "grp": "第二段 · 通用",
+   "slot": "句43 · 请求",
+   "lvl": 1,
+   "en": "<span class='tpl'>I wonder if you can</span> <span class='blank'>做某事</span> <span class='tpl'>so that I can</span> <span class='blank'>做某事</span><span class='tpl'>.</span>",
+   "zh": "不知您能否【做某事】，以便我能【做某事】。",
+   "meta": "I wonder if 礼貌请求；so that 引导目的状语从句。"
+  },
+  {
+   "id": "x-p2-44",
+   "cat": "p2",
+   "grp": "第二段 · 通用",
+   "slot": "句44 · 更多机会",
+   "lvl": 1,
+   "en": "<span class='tpl'>We could have more opportunities to</span> <span class='blank'>做某事</span> <span class='tpl'>if you improve</span> <span class='blank'>某物</span><span class='tpl'>.</span>",
+   "zh": "如果你改进【某物】，我们就有更多机会【做某事】。",
+   "meta": "could 虚拟/委婉；if 条件句。"
+  },
+  {
+   "id": "x-p2-45",
+   "cat": "p2",
+   "grp": "第二段 · 通用",
+   "slot": "句45 · 建议",
+   "lvl": 1,
+   "en": "<span class='tpl'>It is advisable to</span> <span class='blank'>做某事</span><span class='tpl'>, which can really help you</span> <span class='blank'>做某事</span><span class='tpl'>.</span>",
+   "zh": "做【某事】是明智的，它能真正帮你【做某事】。",
+   "meta": "It is advisable to do 做……是明智的；which 非限定定语从句。"
+  },
+  {
+   "id": "x-p2-46",
+   "cat": "p2",
+   "grp": "第二段 · 通用",
+   "slot": "句46 · 假设建议",
+   "lvl": 1,
+   "en": "<span class='tpl'>Given the fact that</span> <span class='blank'>某事实</span><span class='tpl'>, it would be wise for us to</span> <span class='blank'>做某事</span><span class='tpl'>.</span>",
+   "zh": "鉴于【某事实】，我们做【某事】才是明智的。",
+   "meta": "Given the fact that 鉴于；it would be wise for us to do。"
+  },
+  {
+   "id": "x-p2-47",
+   "cat": "p2",
+   "grp": "第二段 · 通用",
+   "slot": "句47 · 独特机会",
+   "lvl": 1,
+   "en": "<span class='blank'>某物</span> <span class='tpl'>provides a unique opportunity to let you explore your creativity.</span>",
+   "zh": "【某物】提供了一个独特的机会，让你探索创造力。",
+   "meta": "provide an opportunity to do；let sb do。"
+  },
+  {
+   "id": "x-p2-48",
+   "cat": "p2",
+   "grp": "第二段 · 通用",
+   "slot": "句48 · 关键",
+   "lvl": 1,
+   "en": "<span class='tpl'>Everyone agrees that your</span> <span class='blank'>某物</span> <span class='tpl'>is the key to the satisfactory outcome.</span>",
+   "zh": "大家都认为你的【某物】是取得满意结果的关键。",
+   "meta": "the key to + 名词；satisfactory 满意的。"
+  },
+  {
+   "id": "x-p2-49",
+   "cat": "p2",
+   "grp": "第二段 · 通用",
+   "slot": "句49 · 文化体验",
+   "lvl": 1,
+   "en": "<span class='blank'>某物</span> <span class='tpl'>allows you to experience different cultures and social customs.</span>",
+   "zh": "【某物】让你体验不同的文化和社会习俗。",
+   "meta": "allow sb to do；cultures and social customs。"
+  },
+  {
+   "id": "x-p2-50",
+   "cat": "p2",
+   "grp": "第二段 · 通用",
+   "slot": "句50 · 信心",
+   "lvl": 1,
+   "en": "<span class='tpl'>I am confident that the students will not only have the opportunity to learn from you, but also to draw inspiration from your example.</span>",
+   "zh": "我相信，学生们不仅有机会向您学习，还能从您的榜样中汲取灵感。",
+   "meta": "not only...but also...；draw inspiration from 从……汲取灵感。"
   }
  ]
 }
