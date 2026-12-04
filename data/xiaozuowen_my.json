@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 9,
+  "version": 10,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "按 PDF 原句和注整理：21-24 原句、23 沈括、24 学生会；注1/注2 全文进工具区（活动16、地点10、流程18、能力29）；3/14/15/28 的 tips 指向工具区。"
+  "note": "第三段已录入：情感四选一（感谢/歉意/致敬/问好）+ 期待回信一句。"
  },
  "sents": [
   {
@@ -405,6 +405,61 @@
    "en": "<table class='sltab'><colgroup><col style='width:48%'><col style='width:37%'><col style='width:15%'></colgroup><thead><tr><th>英文</th><th>中文</th><th>高频</th></tr></thead><tbody><tr><td class='p'>Self-motivation</td><td>内驱力</td><td>★</td></tr><tr><td class='p'>Initiative</td><td>主动性</td><td></td></tr><tr><td class='p'>Drive and Ambition</td><td>干劲与雄心</td><td></td></tr><tr><td class='p'>Resilience</td><td>韧性</td><td>★</td></tr><tr><td class='p'>Perseverance</td><td>毅力</td><td></td></tr><tr><td class='p'>Reliability</td><td>可靠性</td><td></td></tr><tr><td class='p'>Diligence</td><td>勤奋</td><td></td></tr><tr><td class='p'>Sense of Responsibility</td><td>责任感</td><td>★</td></tr><tr><td class='p'>Accountability</td><td>担当精神</td><td></td></tr><tr><td class='p'>Integrity</td><td>诚信</td><td></td></tr><tr><td class='p'>Professionalism</td><td>职业精神</td><td></td></tr><tr><td class='p'>Positive Attitude</td><td>积极态度</td><td></td></tr><tr><td class='p'>Open-mindedness</td><td>开放心态</td><td></td></tr><tr><td class='p'>Curiosity</td><td>好奇心</td><td></td></tr><tr><td class='p'>Enthusiasm</td><td>热情</td><td></td></tr><tr><td class='p'>Critical Thinking</td><td>批判性思维</td><td></td></tr><tr><td class='p'>Problem-solving</td><td>解决问题</td><td>★</td></tr><tr><td class='p'>Logical Reasoning</td><td>逻辑推理</td><td></td></tr><tr><td class='p'>Creativity</td><td>创造力</td><td>★</td></tr><tr><td class='p'>Communication Skills</td><td>沟通能力</td><td>★</td></tr><tr><td class='p'>Teamwork</td><td>团队合作</td><td>★</td></tr><tr><td class='p'>Collaboration</td><td>协作精神</td><td></td></tr><tr><td class='p'>Interpersonal Skills</td><td>人际交往能力</td><td></td></tr><tr><td class='p'>Leadership</td><td>领导力</td><td>★</td></tr><tr><td class='p'>Execution</td><td>执行力</td><td></td></tr><tr><td class='p'>Efficiency</td><td>效率</td><td></td></tr><tr><td class='p'>Adaptability</td><td>适应性</td><td>★</td></tr><tr><td class='p'>Time Management</td><td>时间管理</td><td>★</td></tr><tr><td class='p'>Stress Management</td><td>抗压能力</td><td></td></tr></tbody></table>",
    "zh": "能力：自荐、推荐、招聘要求用。",
    "meta": "★ 为高频 10 个；其余眼熟即可。"
+  },
+  {
+   "id": "x-p3-1a",
+   "cat": "p3",
+   "grp": "第三段",
+   "slot": "第三段第1句 · 情感（感谢）",
+   "lvl": 1,
+   "en": "<span class='tpl'>I would like to express my gratitude for your kind consideration of my</span> <span class='blank'>建议/申请</span><span class='tpl'>.</span>",
+   "zh": "我想感谢您对【我的建议/申请】的善意考虑。",
+   "meta": "gratitude 感谢；kind consideration 善意考虑；建议 suggestion，申请 application。",
+   "tips": "适用：建议信、申请信、回复信。"
+  },
+  {
+   "id": "x-p3-1b",
+   "cat": "p3",
+   "grp": "第三段",
+   "slot": "第三段第1句 · 情感（歉意）",
+   "lvl": 1,
+   "en": "<span class='tpl'>Please accept my sincere apology for any inconvenience that I have caused.</span>",
+   "zh": "对于我造成的任何不便，请接受我诚挚的歉意。",
+   "meta": "accept my sincere apology 接受我诚挚的道歉；inconvenience 不便。",
+   "tips": "适用：道歉信、回复信；比 I am sorry 正式。"
+  },
+  {
+   "id": "x-p3-1c",
+   "cat": "p3",
+   "grp": "第三段",
+   "slot": "第三段第1句 · 情感（致敬）",
+   "lvl": 1,
+   "en": "<span class='tpl'>It would be our great honor if you could grace the occasion with your presence.</span>",
+   "zh": "如果您能莅临，我们将倍感荣幸。",
+   "meta": "It would be our great honor if... 如果……我们将倍感荣幸；grace the occasion with your presence 莅临。",
+   "tips": "适用：邀请信（邀请教授/嘉宾）；比 invite 更正式。"
+  },
+  {
+   "id": "x-p3-1d",
+   "cat": "p3",
+   "grp": "第三段",
+   "slot": "第三段第1句 · 情感（问好）",
+   "lvl": 1,
+   "en": "<span class='tpl'>Please give my best regards to your family.</span>",
+   "zh": "请代我向你的家人问好。",
+   "meta": "give my best regards to 代我向……问好；regards 问候。",
+   "tips": "适用：写给朋友/熟人的信；正式信可删。"
+  },
+  {
+   "id": "x-p3-2",
+   "cat": "p3",
+   "grp": "第三段",
+   "slot": "第三段第2句 · 期待回信",
+   "lvl": 1,
+   "en": "<span class='tpl'>I am looking forward to hearing from you soon.</span>",
+   "zh": "期待很快收到你的回信。",
+   "meta": "look forward to doing 期待做某事；to 是介词，后面接 hearing。",
+   "tips": "也可换：I would be grateful if you could reply at your earliest convenience. / Your prompt reply will be highly appreciated."
   }
  ]
 }
