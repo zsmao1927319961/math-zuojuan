@@ -99,6 +99,12 @@
   .pill.gold b{color:var(--gold)}
   .progress{flex:1;min-width:120px;height:7px;background:#eadfd6;border-radius:999px;overflow:hidden;margin-left:2px}
   .progress > i{display:block;height:100%;width:0;background:linear-gradient(90deg,#9f1d2c,#d08a4e);border-radius:999px;transition:width .25s}
+  .jumpbar{width:100%;max-width:980px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:-4px 0 14px;color:var(--muted);font-size:12px}
+  .jumpbar input{width:74px;border:1px solid var(--line);border-radius:9px;background:#fffdfa;color:var(--ink);padding:7px 8px;font-size:12.5px;text-align:center;outline:none;font-variant-numeric:tabular-nums}
+  .jumpbar input:focus{border-color:#d8a9a4;background:#fff}
+  .jumpbar .btn{padding:7px 11px;font-size:12px}
+  .jumpbar .jump-note{color:#b3a59c;font-size:11px}
+  .jumpbar .jump-err{color:var(--red);font-size:11px}
 
   .card{
     width:100%;max-width:980px;background:var(--card);border:1px solid var(--line);
@@ -206,7 +212,7 @@
       <div style="margin-top:4px">答案与解析来自配套题库，仅供个人复习。</div>
       <details class="help">
         <summary>使用说明 / 快捷键</summary>
-        <p>← → 上一题 / 下一题；1–4 或 A–D 选择；多选题选完按 Enter 提交；空格显示/收起解析。作答记录只保存在本机浏览器。</p>
+        <p>← → 上一题 / 下一题；1–4 或 A–D 选择；多选题选完按 Enter 提交；空格显示/收起解析。顶部可输入题号直接跳转，重新进入会自动回到上次位置。作答记录只保存在本机浏览器。</p>
       </details>
       <div style="margin-top:8px"><a href="index.html">← 返回组题网门户</a></div>
     </div>
@@ -229,6 +235,14 @@
       <span class="pill red">错题 <b id="statWrong">0</b></span>
       <span class="pill gold">多选 <b id="statMulti">0</b></span>
       <div class="progress"><i id="progressBar"></i></div>
+    </div>
+
+    <div class="jumpbar">
+      <span>跳到第</span>
+      <input id="jumpInput" type="number" min="1" step="1" inputmode="numeric" placeholder="题号" aria-label="输入题号">
+      <span>题</span>
+      <button class="btn" id="jumpBtn">跳转</button>
+      <span class="jump-note" id="jumpNote">共 0 题 · 自动记住上次位置</span>
     </div>
 
     <section class="card" id="card"></section>
@@ -269,12 +283,14 @@
   state.selected = state.selected || {};
   state.submitted = state.submitted || {};
   state.reveal = state.reveal || {};
+  state.lastQid = state.lastQid || "";
 
   const all = DATA.questions.slice();
   const sections = DATA.sections.slice();
   let filter = { section:"all", sub:"all", type:"all", kp:"all", q:"", todoOnly:false, wrongOnly:false };
   let list = [];
   let idx = 0;
+  let didRestore = false;
 
   function esc(s){
     return String(s == null ? "" : s)
@@ -310,6 +326,13 @@
   function applyFilter(reset=true){
     list = all.filter(matches);
     if(reset) idx = 0;
+    if(!didRestore){
+      didRestore = true;
+      if(state.lastQid){
+        const pos = list.findIndex(q=>q.id===state.lastQid);
+        if(pos >= 0) idx = pos;
+      }
+    }
     if(idx >= list.length) idx = 0;
     renderAll();
   }
@@ -380,6 +403,12 @@
     $("statMulti").textContent = multi;
     $("progressBar").style.width = (list.length ? (done/list.length*100) : 0) + "%";
     $("rangeTitle").textContent = filter.section==="all" ? "全部题目" : sectionName(filter.section);
+    const ji = $("jumpInput");
+    if(ji){
+      ji.max = String(list.length);
+      ji.placeholder = list.length ? ("1–" + list.length) : "题号";
+    }
+    $("jumpNote").textContent = `共 ${list.length} 题 · 自动记住上次位置`;
     const bits = [];
     if(filter.sub !== "all") bits.push(filter.sub);
     if(filter.type !== "all") bits.push(filter.type);
@@ -402,6 +431,7 @@
     card.hidden = false; empty.hidden = true;
     $("prevBtn").disabled = false; $("nextBtn").disabled = false;
     const q = list[idx];
+    if(state.lastQid !== q.id){ state.lastQid = q.id; saveState(); }
     const selected = selectedArray(q);
     const submitted = !!state.submitted[q.id];
     const ok = submitted && isCorrect(q, selected);
@@ -521,6 +551,22 @@
     window.scrollTo({top:0, behavior:"smooth"});
   }
 
+  function jumpTo(value){
+    if(!list.length){ toast("当前没有题目"); return; }
+    const n = Number(value);
+    if(!Number.isFinite(n) || !Number.isInteger(n)){
+      toast("请输入整数题号");
+      return;
+    }
+    if(n < 1 || n > list.length){
+      toast(`题号范围是 1–${list.length}`);
+      return;
+    }
+    idx = n - 1;
+    renderCard();
+    window.scrollTo({top:0, behavior:"smooth"});
+  }
+
   function toast(msg){
     const t=$("toast"); t.textContent=msg; t.classList.add("show");
     clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove("show"),1600);
@@ -530,6 +576,17 @@
   $("overlay").addEventListener("click", ()=>document.body.classList.remove("side-open"));
   $("prevBtn").addEventListener("click", ()=>move(-1));
   $("nextBtn").addEventListener("click", ()=>move(1));
+  $("jumpBtn").addEventListener("click", ()=>{
+    jumpTo($("jumpInput").value);
+    $("jumpInput").value = "";
+  });
+  $("jumpInput").addEventListener("keydown", e=>{
+    if(e.key === "Enter"){
+      e.preventDefault();
+      jumpTo(e.target.value);
+      e.target.value = "";
+    }
+  });
   $("randomBtn").addEventListener("click", ()=>{
     if(!list.length) return;
     let n=idx; if(list.length>1){ while(n===idx) n=Math.floor(Math.random()*list.length); }
