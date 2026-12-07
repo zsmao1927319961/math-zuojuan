@@ -28,6 +28,8 @@ main{max-width:720px;margin:0 auto;padding:12px 12px 40px}
 .rowhead{display:flex;align-items:center;gap:8px;padding:11px 12px;cursor:pointer}
 .chip{min-width:38px;text-align:center;background:#f3ead9;color:#7a5c2e;border-radius:6px;font-size:11.5px;padding:2px 4px;font-weight:700;flex-shrink:0}
 .rtitle{flex:1;min-width:0;font-weight:700;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qlink{flex:none;font-size:11px;color:var(--accent);background:var(--accent-2);border:1px solid #efc9c7;border-radius:999px;padding:3px 8px;text-decoration:none;font-weight:700;line-height:1.4}
+.qlink:hover{background:#f7dfe0}
 .rflags{font-size:11px;white-space:nowrap;display:flex;gap:4px;align-items:center}
 .badge{border-radius:5px;padding:1px 5px;font-size:11px}
 .b-new{background:#e8f0ff;color:#275bd1}.b-due{background:#fff3e0;color:#d16056}
@@ -176,7 +178,7 @@ footer{max-width:720px;margin:0 auto;padding:0 12px 30px;color:#b0a79a;font-size
   <section id="tab-today">
     <div class="hero">
       <div class="ht">🏛 政治一页纸 <span class="hsub">知识点背诵站</span></div>
-      <div class="hd">澄潇宇《这就是一页纸》知识点手册 · 2027 考研 · <b>130</b> 单元原色还原 · <b>10</b> 天一轮 · 掌握链 <b>1/3/7</b> · 三种自测模式</div>
+      <div class="hd">澄潇宇《这就是一页纸》知识点手册 · 2027 考研 · <b>130</b> 单元原色还原 · <b>10</b> 天一轮 · 掌握链 <b>1/3/7</b> · 三种自测模式 · 每卡右上角<b>「对应题」</b>直达该考点题库</div>
     </div>
     <div class="rulebar">铁律：<b>先复测 → 再新卡 → 会议加餐收尾</b>，每晚清空今日队列。<b>三种模式独立打卡</b>：一个模式完成后，切到其他模式还能加练同一批卡（当天首个评分计入巩固链，加练不重复推进）。</div>
     <div class="modebar" id="modebar">
@@ -438,9 +440,13 @@ function rowHTML(id, norate, planBadge, plain) {
   let flags = "";
   if (planBadge) flags += '<span class="badge b-plan">D' + PLAN_DAY[id] + "</span>";
   flags += flagsHTML(id);
+  const kpNo = Number(u.label);
+  const qlink = (kpNo >= 1 && kpNo <= 100)
+    ? '<a class="qlink" href="zhengzhi_tiku.html?kp=' + encodeURIComponent(u.label) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="做考点 ' + u.label + ' 的对应题">对应题</a>'
+    : "";
   return '<div class="row' + (norate ? " norate" : "") + '" data-id="' + id + '">' +
     '<div class="rowhead"><span class="chip">' + u.label + '</span><span class="rtitle">' + esc(u.title) +
-    '</span><span class="rflags">' + flags + "</span></div>" +
+    '</span>' + qlink + '<span class="rflags">' + flags + "</span></div>" +
     '<div class="cardbody">' + (plain ? bodyHTML(u) : modeBody(id)) +
     (MODE === "quiz" && u.qa && u.qa.length ? "" : '<div class="ratebar"><button class="rb0" data-r="0">😵 不会</button><button class="rb1" data-r="1">🤔 模糊</button><button class="rb2" data-r="2">😎 掌握</button></div>') +
     "</div></div>";
