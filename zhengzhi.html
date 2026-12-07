@@ -440,9 +440,11 @@ function rowHTML(id, norate, planBadge, plain) {
   let flags = "";
   if (planBadge) flags += '<span class="badge b-plan">D' + PLAN_DAY[id] + "</span>";
   flags += flagsHTML(id);
-  const kpNo = Number(u.label);
+  const meetLabel = /^(\d{2})-\d+$/.exec(u.label);
+  const kpKey = meetLabel ? ("0" + meetLabel[1]) : u.label;
+  const kpNo = Number(kpKey);
   const qlink = (kpNo >= 1 && kpNo <= 100)
-    ? '<a class="qlink" href="zhengzhi_tiku.html?kp=' + encodeURIComponent(u.label) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="做考点 ' + u.label + ' 的对应题">对应题</a>'
+    ? '<a class="qlink" href="zhengzhi_tiku.html?kp=' + encodeURIComponent(kpKey) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="做考点 ' + kpKey + ' 的对应题">对应题</a>'
     : "";
   return '<div class="row' + (norate ? " norate" : "") + '" data-id="' + id + '">' +
     '<div class="rowhead"><span class="chip">' + u.label + '</span><span class="rtitle">' + esc(u.title) +
@@ -651,6 +653,13 @@ function buildBrowse(filter) {
     h += '<div class="grp" id="g' + gi + '"><h3>' + esc(g.name) + " · " + ids.length + "</h3>" +
       ids.map(id => rowHTML(id, true, true, true)).join("") + "</div>";
   });
+  const meetOverview = Object.keys(U).filter(id => /^09[1-4]$/.test(U[id].label)).sort((a,b) => U[a].label.localeCompare(U[b].label));
+  const mov = meetOverview.filter(id => !f || PLAIN[id].includes(f) || id.includes(f));
+  if (mov.length) {
+    h += '<div class="grp" id="g-meet-overview"><h3>会议大观 · 总览 · ' + mov.length + "</h3>" +
+      mov.map(id => rowHTML(id, true, true, true)).join("") + "</div>";
+  }
+
   document.getElementById("browsebody").innerHTML = h || '<div class="muted" style="padding:20px;text-align:center">没有匹配的卡片</div>';
 }
 document.getElementById("search").addEventListener("input", e => buildBrowse(e.target.value));
