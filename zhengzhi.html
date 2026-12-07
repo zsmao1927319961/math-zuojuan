@@ -146,6 +146,12 @@ main{max-width:720px;margin:0 auto;padding:12px 12px 40px}
 .idchips span{background:#f3ead9;color:#7a5c2e;border-radius:6px;padding:2px 8px;font-size:12px;cursor:pointer}
 .idchips span i{font-style:normal;color:#b09a72;margin-left:3px;font-size:10.5px}
 #app2 nav button.on{background:#fff;color:#1f3a5c}
+#app3{width:100%;min-height:calc(100vh - 37px);background:#f6f2ee}
+#app3 iframe{display:block;width:100%;height:calc(100vh - 37px);border:0;background:#f6f2ee}
+@media(max-width:600px){
+  #bookbar button{font-size:12px;padding:7px 2px}
+  #bookbar .bb{font-size:10px;padding:1px 4px;margin-left:3px}
+}
 @media print{
   #bookbar{display:none !important}
   #app1,#app2{display:block !important}
@@ -161,7 +167,7 @@ footer{max-width:720px;margin:0 auto;padding:0 12px 30px;color:#b0a79a;font-size
 <script src="gate.js"></script>
 </head>
 <body>
-<div id="bookbar"><button data-book="1" class="on">📖 知识手册<span class="bb" id="bb1"></span></button><button data-book="2">🧠 解题手册<span class="bb" id="bb2"></span></button></div>
+<div id="bookbar"><button data-book="1" class="on">📖 知识手册<span class="bb" id="bb1"></span></button><button data-book="2">🧠 解题手册<span class="bb" id="bb2"></span></button><button data-book="3">🧭 题库<span class="bb">400</span></button></div>
 <div id="app1">
 <header>
   <div class="hrow">
@@ -248,6 +254,7 @@ footer{max-width:720px;margin:0 auto;padding:0 12px 30px;color:#b0a79a;font-size
   <section id="btab-stats" class="hidden"><div id="bstatsbody"></div></section>
 </main>
 </div>
+<div id="app3" class="hidden"><iframe id="bankFrame" data-src="zhengzhi_tiku.html" title="政治一页纸 400 题题库" loading="lazy"></iframe></div>
 <footer>内容来源：澄潇宇《这就是一页纸》知识手册+解题方法手册（上下两册） · B 站有免费配套课，请支持正版 · 数据只存本机浏览器 · 一轮10天 · 掌握链1/3/7 · 距初试约 <span id="dday"></span> 天</footer>
 <script>
 (()=>{
@@ -1328,12 +1335,25 @@ const bb=document.getElementById("bookbar");
 function setBook(b){
   document.getElementById("app1").classList.toggle("hidden",b!=="1");
   document.getElementById("app2").classList.toggle("hidden",b!=="2");
+  document.getElementById("app3").classList.toggle("hidden",b!=="3");
+  const f=document.getElementById("bankFrame");
+  if(b==="3"&&f&&!f.getAttribute("src"))f.src=f.dataset.src;
   bb.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.book===b));
   try{localStorage.setItem("zzbs_book",b);}catch(e){}
 }
 bb.addEventListener("click",e=>{const b=e.target.closest("button");if(b)setBook(b.dataset.book);});
+document.addEventListener("click",e=>{
+  const a=e.target.closest('a.qlink[href*="zhengzhi_tiku.html"]');
+  if(!a)return;
+  e.preventDefault();e.stopPropagation();
+  const f=document.getElementById("bankFrame");
+  if(f)f.src=a.getAttribute("href");
+  const b=document.querySelector('#bookbar button[data-book="3"]');
+  if(b)b.click();
+},true);
 let book="1";try{book=localStorage.getItem("zzbs_book")||"1";}catch(e){}
 if(location.search.indexOf("book=2")>=0)book="2";
+if(location.search.indexOf("book=3")>=0)book="3";
 setBook(book);
 function dueCount(key){
   try{
