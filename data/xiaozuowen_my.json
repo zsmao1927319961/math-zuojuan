@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": 17,
-  "updated": "2026-12-04",
+  "version": 18,
+  "updated": "2026-12-07",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
   "note": "工具区表格已并入对应分区：目的动词配第2句、名词配过渡、活动/地点配句3、流程配句14/15、能力配句28。句14/15已改成句6同款：红槽=考场填的内容，🧩=槽位词组升级。"
@@ -460,6 +460,17 @@
    "zh": "非常感谢您的及时回复。",
    "meta": "prompt 及时的；highly appreciated 非常感谢。",
    "tips": "备选：I would be grateful if you could reply at your earliest convenience. / I am looking forward to hearing from you soon."
+  },
+  {
+   "id": "x-p3-3-suggestion",
+   "cat": "p3",
+   "grp": "第三段",
+   "slot": "第三段第3句 · 建议信通用结尾",
+   "lvl": 1,
+   "en": "I hope my advice is helpful. If you need any further advice, please feel free to let me know. I am looking forward to your reply.",
+   "zh": "希望我的建议对你有帮助。如果你还需要进一步建议，请随时告诉我。期待你的回复。",
+   "meta": "建议信通用结尾：希望建议有用 + 愿意继续帮忙 + 期待回复。一条建议用 advice，多条建议用 suggestions。",
+   "tips": "可替换：I hope my suggestions are helpful. / If there is anything else I can do for you, please let me know. / I am looking forward to hearing from you."
   },
   {
    "id": "x-nt-1",
