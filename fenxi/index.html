@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="27考研政治分析题必背素材整理版：30 个考点，触发词 + 必背骨架 + 原文红色标记还原。">
+<meta name="theme-color" content="#faf8f4">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="马原必背">
+<title>政治分析题 · 必背素材 | 组题网</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  /* 组题网内嵌专用：返回入口 */
+  .backlink{display:inline-flex;align-items:center;gap:6px;margin:0 0 18px;padding:6px 14px;
+    font-size:13px;color:#5b6478;background:#fff;border:1px solid #e3e0d8;border-radius:999px;
+    text-decoration:none;transition:border-color .15s,color .15s}
+  .backlink:hover{border-color:#c9c3b6;color:#2b3a67}
+  .brand-title a{color:inherit}
+  @media (max-width:1000px){ .backlink{margin-top:6px} }
+</style>
+<script src="../gate.js"></script>
+</head>
+<body data-mode="normal">
+
+<div class="topbar-progress"><div id="progressBar"></div></div>
+
+<button id="menuBtn" class="menu-btn" aria-label="打开目录" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+
+<aside class="sidebar" id="sidebar">
+  <div class="brand">
+    <div class="brand-title">27考研政治</div>
+    <div class="brand-sub">分析题必背素材 · 30 考点</div>
+  </div>
+
+  <div class="search-wrap">
+    <input id="search" type="search" placeholder="搜索原理 / 材料词 / 关键词" autocomplete="off">
+    <div class="search-info" id="searchInfo"></div>
+  </div>
+
+  <nav class="nav" id="nav" aria-label="目录"></nav>
+
+  <div class="side-foot">
+    <div class="mode-label">显示模式</div>
+    <div class="modes" id="modes">
+      <button data-mode="normal" class="on">标准</button>
+      <button data-mode="recite">背诵</button>
+      <button data-mode="blank">挖空</button>
+    </div>
+    <button id="bulkBtn" class="bulk">全部遮住</button>
+    <div class="progress-text"><b id="doneCount">0</b> / <span id="totalCount">0</span> 已背</div>
+    <button id="resetBtn" class="link-btn">清除进度</button>
+  </div>
+</aside>
+
+<div class="overlay" id="overlay"></div>
+
+<main class="main">
+  <header class="hero">
+    <a class="backlink" href="../index.html">← 返回组题网</a>
+    <h1>27考研政治 · 分析题必背素材</h1>
+    <p class="sub">大李子《分析题思维觉醒必背原理素材》整理版 —— 原文全文保留，红色标记按原 PDF 逐字还原</p>
+
+    <div class="legend">
+      <span><i class="dot red"></i>红色 ＝ 原 PDF 重点标记，作者划的</span>
+      <span><i class="dot green"></i>绿色 ＝ 一句话速记（非原文，可忽略）</span>
+      <span><i class="dot gray"></i>灰色 ＝ 触发词（看到它就调这条原理）</span>
+    </div>
+
+    <details class="howto" open>
+      <summary>怎么用（点开／收起）</summary>
+      <ol>
+        <li><b>先背触发词，再背素材。</b>考场上决定分数的是“看到材料里的词能秒反应出写哪条”，原理句是第二层功夫。</li>
+        <li><b>三种模式：</b>「标准」通读；「背诵」把正文糊住，点卡片显示答案；「挖空」把红字变空白，点空白处显示。</li>
+        <li><b>右侧（手机为左侧抽屉）导航</b>可以直接跳考点，顶部搜索框支持搜材料词。</li>
+        <li><b>每张卡片右上角有「已背」勾选</b>，进度存在本机浏览器里，关掉再开还在。</li>
+        <li>书末有<b>自测清单</b>，遮住右栏，只看材料词说原理，15 分钟过一轮。</li>
+      </ol>
+    </details>
+  </header>
+
+  <div id="content"></div>
+
+  <footer class="foot">
+    <p>整理自大李子《27 考研分析题思维觉醒必背原理素材》PDF｜原文全文保留，红标按原位置还原</p>
+    <p class="dim">本页为纯静态站点，可离线打开，也可直接部署到任意静态托管。</p>
+  </footer>
+</main>
+
+<div class="hint" id="hint"></div>
+
+<div class="mobile-bar" id="mobileBar" aria-label="显示模式">
+  <button data-mode="normal" class="on">标准</button>
+  <button data-mode="recite">背诵</button>
+  <button data-mode="blank">挖空</button>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

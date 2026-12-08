@@ -1,5 +1,5 @@
 /* Service Worker：网络优先 + 静态壳缓存。支持 iPad PWA 主屏打开，断网时仍能显示界面壳。 */
-const CACHE = 'shuxue-zuojuan-v171';
+const CACHE = 'shuxue-zuojuan-v172';
 const SHELL = [
   './',
   './index.html',
@@ -9,6 +9,10 @@ const SHELL = [
   './ditu.html',
   './beifen.html',
   './beisheng/index.html',
+  './fenxi/index.html',
+  './fenxi/assets/style.css',
+  './fenxi/assets/app.js',
+  './fenxi/assets/data.js',
   './zuowen.html',
   './pjx.html',
   './txbs.html',
