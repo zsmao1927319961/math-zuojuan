@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>通信原理 · 背诵卡</title>
+<link rel="stylesheet" href="../katex/katex.min.css">
+<style>
+:root{
+  --bg:#f4f3ef; --card:#fffdfa; --ink:#1d2530; --sub:#5f6773; --line:#e6e2d8;
+  --accent:#0e6b5c; --accent-2:#0a5147; --soft:#e9f3f0;
+  --ok:#1c7a4a; --ok-soft:#e6f6ec; --ok-line:#bfe3cb;
+  --bad:#b52f34; --bad-soft:#fbecec;
+  --amber:#b45309; --amber-soft:#fdf3e3;
+  --shadow:0 1px 2px rgba(20,25,30,.04), 0 10px 28px rgba(20,25,30,.05);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased}
+header{position:sticky;top:0;z-index:20;background:rgba(244,243,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{max-width:860px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.back{color:var(--accent);text-decoration:none;font-size:13.5px;border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 12px;white-space:nowrap}
+.back:hover{border-color:var(--accent)}
+.title{font-weight:800;font-size:16px}
+.score{margin-left:auto;font-size:13px;color:var(--sub)}
+.score b{color:var(--accent-2)}
+main{max-width:860px;margin:0 auto;padding:16px 16px 90px}
+
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
+select,input[type=search]{border:1px solid var(--line);border-radius:10px;padding:8px 11px;font-size:13.5px;font-family:inherit;background:#fff;color:var(--ink);outline:none}
+input[type=search]{flex:1;min-width:150px}
+button{font-family:inherit;font-size:13.5px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:8px 13px;cursor:pointer;transition:.15s}
+button:hover{border-color:var(--accent);color:var(--accent)}
+button.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.spacer{flex:1}
+.progress{height:6px;background:#e7e4da;border-radius:99px;overflow:hidden;margin:4px 0 14px}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),#2f9c86);border-radius:99px;transition:width .25s}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px 14px;box-shadow:var(--shadow)}
+.meta{display:flex;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);margin-bottom:9px}
+.tag{background:var(--soft);color:var(--accent-2);border:1px solid #cfe6e0;border-radius:99px;padding:1px 9px}
+.tag.grey{background:#f0eee7;color:var(--sub);border-color:#e4e0d4}
+.kp{font-size:13px;color:#4b5563;background:#f7f5ee;border-left:3px solid #e0d6b8;border-radius:7px;padding:6px 10px;line-height:1.7;margin-bottom:10px}
+.kp:empty{display:none}
+.stem{font-size:17px;font-weight:600;line-height:1.7;margin:2px 0 14px}
+.stem .katex{font-size:1.05em}
+.reveal{width:100%;padding:11px 0;font-size:14.5px;border-radius:10px;border:1px dashed #c9d8d3;background:#fbfefd;color:var(--accent)}
+.reveal:hover{background:var(--soft)}
+.ansbox{margin-top:12px}
+.ans{font-size:16px;font-weight:700;color:var(--ok);background:var(--ok-soft);border-left:3px solid #6bbf92;border-radius:8px;padding:9px 13px;white-space:pre-wrap}
+.sol{margin-top:9px;font-size:13.5px;color:#4b5563;line-height:1.8;white-space:pre-wrap;background:#faf9f5;border-radius:9px;padding:9px 12px}
+.ans .katex,.sol .katex{font-size:1.02em}
+.rate{display:flex;gap:9px;margin-top:14px}
+.rate button{flex:1;padding:10px 0;font-size:14px;border-radius:10px}
+.rate .r0{border-color:#f0c9c9;color:var(--bad);background:#fff}
+.rate .r1{border-color:#ecd9a8;color:#a16207;background:#fff}
+.rate .r2{border-color:var(--ok-line);color:var(--ok);background:#fff}
+.rate .r0:hover{background:var(--bad-soft)}
+.rate .r1:hover{background:#fdf6e3}
+.rate .r2:hover{background:var(--ok-soft)}
+.nav{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:13px;color:var(--sub)}
+.nav .spacer{flex:1}
+.empty{padding:40px 10px;text-align:center;color:var(--sub);font-size:14px}
+.hidden{display:none!important}
+@media (max-width:560px){
+  .stem{font-size:15.5px}
+  .ans{font-size:15px}
+  .card{padding:14px 14px 12px}
+  .rate button{font-size:13px;padding:9px 0}
+}
+@media print{
+  header,.filters,.rate,.nav,.reveal{display:none!important}
+  .ansbox{display:block!important}
+  .card{box-shadow:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="back" href="index.html">← 公式清单</a>
+    <a class="back" href="quiz.html">刷题 →</a>
+    <div class="title">背诵卡</div>
+    <div class="score">已会 <b id="doneN">0</b> / <span id="allN">0</span></div>
+  </div>
+</header>
+
+<main>
+  <div class="filters">
+    <select id="grpSel"><option value="0">全部分组</option></select>
+    <button id="shuffleBtn" class="on">随机</button>
+    <button id="unseenBtn">只看没背过</button>
+    <input id="q" type="search" placeholder="搜索题干 / 答案 / 考点">
+  </div>
+
+  <div class="progress"><i id="pbar"></i></div>
+
+  <section class="card" id="cardBox">
+    <div class="meta">
+      <span class="tag" id="mGrp"></span>
+      <span class="tag grey" id="mType"></span>
+      <span class="tag grey" id="mIdx"></span>
+    </div>
+    <div class="kp" id="mKp"></div>
+    <div class="stem" id="stem"></div>
+    <button class="reveal" id="revealBtn">👀 显示答案（空格）</button>
+    <div class="ansbox hidden" id="ansBox">
+      <div class="ans" id="ans"></div>
+      <div class="sol" id="sol"></div>
+    </div>
+    <div class="rate hidden" id="rateBox">
+      <button class="r0" data-s="0">😵 不会 (1)</button>
+      <button class="r1" data-s="1">🤔 模糊 (2)</button>
+      <button class="r2" data-s="2">😎 会 (3)</button>
+    </div>
+    <div class="nav">
+      <button id="prevBtn" class="back">← 上一张</button>
+      <div class="spacer"></div>
+      <span id="posInfo"></span>
+      <div class="spacer"></div>
+      <button id="nextBtn" class="back">下一张 →</button>
+    </div>
+  </section>
+
+  <div class="empty hidden" id="emptyBox">没有符合条件的卡片</div>
+</main>
+
+<script src="cards_data.js"></script>
+<script>
+(function(){
+  var ALL = window.CARDS || [];
+  var GROUPS = window.CARD_GROUPS || [];
+  var LS = 'txbs-cards-v2';
+  var S = {};
+  try { S = JSON.parse(localStorage.getItem(LS)) || {}; } catch(e){ S = {}; }
+  function save(){ try{ localStorage.setItem(LS, JSON.stringify(S)); }catch(e){} }
+
+  var $ = function(id){ return document.getElementById(id); };
+  var grpSel = $('grpSel'), shuffleBtn = $('shuffleBtn'), unseenBtn = $('unseenBtn'), search = $('q');
+  var order = [], pos = 0, shuffle = true, onlyUnseen = false, shown = false;
+
+  // 分组下拉
+  GROUPS.forEach(function(g){
+    var o = document.createElement('option');
+    o.value = g.name;
+    o.textContent = g.name + '（' + g.ids.length + '）';
+    grpSel.appendChild(o);
+  });
+
+  // 纯文本缓存（搜索用）
+  var PLAIN = {};
+  (function(){
+    var d = document.createElement('div');
+    ALL.forEach(function(c){
+      d.innerHTML = c.stem + ' ' + c.ans + ' ' + c.sol + ' ' + c.kp;
+      PLAIN[c.id] = (d.textContent || '').toLowerCase();
+    });
+  })();
+
+  function doneCount(){ var n = 0; for (var k in S) if (S[k] === 2) n++; return n; }
+  function paintStats(){ $('doneN').textContent = doneCount(); $('allN').textContent = ALL.length; }
+
+  function shuf(a){ for (var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
+
+  function build(){
+    var g = grpSel.value === '0' ? '' : grpSel.value;
+    var kw = search.value.trim().toLowerCase();
+    var arr = [];
+    ALL.forEach(function(c){
+      if (g && c.group !== g) return;
+      if (onlyUnseen && S[c.id] === 2) return;
+      if (kw && PLAIN[c.id].indexOf(kw) < 0) return;
+      arr.push(c);
+    });
+    if (shuffle) shuf(arr);
+    return arr;
+  }
+
+  function start(keep){
+    order = build();
+    if (!keep) pos = 0;
+    if (pos >= order.length) pos = 0;
+    render();
+  }
+
+  function render(){
+    paintStats();
+    var empty = !order.length;
+    $('cardBox').classList.toggle('hidden', empty);
+    $('emptyBox').classList.toggle('hidden', !empty);
+    if (empty) { $('pbar').style.width = '0%'; $('pbar').style.opacity = 0; $('posInfo').textContent = ''; return; }
+
+    var c = order[pos];
+    shown = false;
+    $('mGrp').textContent = c.group;
+    $('mType').textContent = c.type || '';
+    $('mType').classList.toggle('hidden', !c.type);
+    $('mIdx').textContent = c.label + ' · 第 ' + (pos + 1) + ' / ' + order.length + ' 张';
+    $('mKp').innerHTML = c.kp ? ('📍 ' + c.kp) : '';
+    $('stem').innerHTML = c.stem;
+    $('ans').innerHTML = c.ans;
+    $('sol').innerHTML = c.sol;
+    $('sol').classList.toggle('hidden', !c.sol);
+    $('ansBox').classList.add('hidden');
+    $('revealBtn').classList.remove('hidden');
+    $('rateBox').classList.add('hidden');
+    $('posInfo').textContent = S[c.id] === 0 ? '上次：不会' : S[c.id] === 1 ? '上次：模糊' : S[c.id] === 2 ? '上次：会' : '';
+    $('pbar').style.width = ((pos + 1) / order.length * 100) + '%';
+    $('pbar').style.opacity = 1;
+  }
+
+  function reveal(){
+    if (shown) return;
+    shown = true;
+    $('ansBox').classList.remove('hidden');
+    $('revealBtn').classList.add('hidden');
+    $('rateBox').classList.remove('hidden');
+  }
+
+  function rate(s){
+    if (!shown) { reveal(); return; }
+    var c = order[pos];
+    S[c.id] = s; save();
+    if (onlyUnseen && s === 2) {
+      order.splice(pos, 1);
+      if (pos >= order.length) pos = 0;
+      render();
+      return;
+    }
+    next();
+  }
+
+  function next(){ if (!order.length) return; pos = (pos + 1) % order.length; render(); }
+  function prev(){ if (!order.length) return; pos = (pos - 1 + order.length) % order.length; render(); }
+
+  $('revealBtn').addEventListener('click', reveal);
+  $('nextBtn').addEventListener('click', next);
+  $('prevBtn').addEventListener('click', prev);
+  Array.prototype.forEach.call(document.querySelectorAll('.rate button'), function(b){
+    b.addEventListener('click', function(){ rate(parseInt(b.getAttribute('data-s'), 10)); });
+  });
+
+  grpSel.addEventListener('change', function(){ start(); });
+  search.addEventListener('input', function(){ start(); });
+  unseenBtn.addEventListener('click', function(){
+    onlyUnseen = !onlyUnseen; unseenBtn.classList.toggle('on', onlyUnseen); start();
+  });
+  shuffleBtn.addEventListener('click', function(){
+    shuffle = !shuffle; shuffleBtn.classList.toggle('on', shuffle); start();
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.target && e.target.tagName === 'INPUT') return;
+    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); shown ? next() : reveal(); return; }
+    if (e.key === '1') rate(0);
+    else if (e.key === '2') rate(1);
+    else if (e.key === '3') rate(2);
+    else if (e.key === 'ArrowRight') { e.preventDefault(); next(); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); prev(); }
+  });
+
+  start();
+})();
+</script>
+</body>
+</html>
