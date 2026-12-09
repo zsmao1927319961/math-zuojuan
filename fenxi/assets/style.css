@@ -687,3 +687,13 @@ body[data-mode="recite"] .quiz-table td:last-child.revealed {
   body[data-mode="recite"] .body { filter: none !important; }
   body[data-mode="blank"] .r { color: var(--red) !important; background: none !important; }
 }
+
+
+/* —— 关键词 / 考什么 行 —— */
+.keyline { display: flex; gap: 10px; margin: 7px 0; font-size: 15px; line-height: 1.9; }
+.keyline .kk { flex: none; color: #c2410c; font-weight: 700; letter-spacing: .3px; }
+.keyline .kt { flex: 1; color: #2b2f36; }
+.lab.orange { color: #c2410c; background: #fdf1e7; }
+@media (max-width: 520px) {
+  .keyline { font-size: 14.5px; gap: 8px; }
+}

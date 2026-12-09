@@ -38,7 +38,8 @@
     (item.blocks || []).forEach(function (b) {
       if (b.type === 'trigger') { trigger = b.text; return; }
       if (b.type === 'memo') { memo = b.text; return; }
-      if (b.type === 'label') { body += '<div class="lab">' + esc(b.text) + '</div>'; return; }
+      if (b.type === 'label') { body += '<div class="lab' + (b.tone === 'orange' ? ' orange' : '') + '">' + esc(b.text) + '</div>'; return; }
+      if (b.type === 'key') { body += '<div class="keyline"><span class="kk">' + esc(b.k) + '</span><span class="kt">' + esc(b.text) + '</span></div>'; return; }
       body += '<p class="pt">' + segsHtml(b.segs) + '</p>';
     });
 
