@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 7,
+  "version": 8,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的独有模板（2026-12-04 按英二 200 词版逐句优化：第二段三句改写、第三段编号重排）",
@@ -13,7 +13,7 @@
    "grp": "第一段",
    "slot": "开头词链（先背）",
    "lvl": 3,
-   "en": "<span class='tpl'>The chart above → Specifically → Taken together → In everyday life → As society develops → What is more → In light of → To begin with → In addition → More importantly → As long as</span>",
+   "en": "<span class='tpl'>The chart above → Specifically → Taken together → In everyday life → As society develops → Moreover → In light of → To begin with → In addition → More importantly → As long as</span>",
    "zh": "考场上按这个顺序一句一句往外掏，不会漏句。先背会这条链。"
   },
   {
@@ -165,9 +165,9 @@
    "grp": "第二段 · 苦瓜经济类(动/静通用)",
    "slot": "第6句 · 原因② 意识加深（槽B）",
    "lvl": 1,
-   "en": "<span class='tpl'>What is more, as public awareness of the importance of</span> <span class='blank'>槽B</span> <span class='tpl'>grows, this phenomenon has drawn increasing attention.</span>",
-   "zh": "此外，随着公众对……重要性的认识不断加深，这一现象也越来越受到关注。",
-   "meta": "主语是 this phenomenon，用 has；空前有 the importance of。",
+   "en": "<span class='tpl'>Moreover, growing public awareness of the importance of</span> <span class='blank'>槽B</span> <span class='tpl'>has drawn increasing attention to this phenomenon.</span>",
+   "zh": "此外，公众对……重要性的认识不断加深，使这一现象越来越受到关注。",
+   "meta": "主语是 awareness，用 has；draw attention to 是固定搭配；比 as...grows 更紧凑。",
    "tips": "槽B 填“公众越来越重视的那件事”，抽象名词，与槽A 同一行配对；对不上就填主题词。"
   },
   {
