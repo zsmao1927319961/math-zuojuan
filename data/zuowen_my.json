@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 12,
+  "version": 13,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的独有模板（2026-12-04 按英二 200 词版逐句优化：第二段三句改写、第三段编号重排）",
@@ -327,7 +327,7 @@
    "lvl": 1,
    "en": "<span class='tpl'>As long as we act together, a brighter future is within our reach.</span>",
    "zh": "只要我们共同努力，更美好的未来就触手可及。",
-   "meta": "brighter 有双写的 tt。"
+   "meta": "brighter = bright + er，只有一个 t；a brighter future 更美好的未来。"
   },
   {
    "id": "my-rl-6",
