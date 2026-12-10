@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 18,
+  "version": 16,
   "updated": "2026-12-07",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
@@ -445,9 +445,9 @@
    "grp": "第三段",
    "slot": "第三段第1句 · 情感（问好）",
    "lvl": 1,
-   "en": "<span class='tpl'>Please give my best regards to your family.</span>",
-   "zh": "请代我向你的家人问好。",
-   "meta": "give my best regards to 代我向……问好；regards 问候。",
+   "en": "<span class='tpl'>Please convey my warmest regards to your family.</span>",
+   "zh": "请代我向你的家人致以最诚挚的问候。",
+   "meta": "convey 传达；warmest regards 最诚挚的问候；比 give 更正式。",
    "tips": "适用：写给朋友/熟人的信；正式信可删。"
   },
   {
