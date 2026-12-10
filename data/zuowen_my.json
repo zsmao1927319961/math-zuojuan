@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 9,
+  "version": 10,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的独有模板（2026-12-04 按英二 200 词版逐句优化：第二段三句改写、第三段编号重排）",
-  "note": "工具表已并入各段：词链/填空规则/补丁在第一段，槽A槽B/六大方面/坏现象图在第二段，删句顺序/拼写在第三段。"
+  "note": "按 40/85/60 重排：第一段短句、第二段加第7句例子+具体行为表、第三段编号顺延到第8-12句。"
  },
  "sents": [
   {
@@ -13,7 +13,7 @@
    "grp": "第一段",
    "slot": "开头词链（先背）",
    "lvl": 3,
-   "en": "<span class='tpl'>The chart above → Specifically → Taken together → In everyday life → As society develops → Moreover → In light of → To begin with → In addition → More importantly → As long as</span>",
+   "en": "<span class='tpl'>The chart above → Specifically → Taken together → In everyday life → As society develops → Moreover → For example → In light of → To begin with → In addition → More importantly → As long as</span>",
    "zh": "考场上按这个顺序一句一句往外掏，不会漏句。先背会这条链。"
   },
   {
@@ -124,7 +124,7 @@
    "grp": "第一段",
    "slot": "填空规则 · 收获/好处图怎么填",
    "lvl": 3,
-   "en": "① 第一段主题词用 the benefits of …；② 第一段第 2 句把图例翻成 -ing 开头；③ 第二段过渡句用 the popularity of，槽A、槽B 选最接近的那一类（劳动课、实习这类选 personal growth / practical skills）；④ 第二段解释的是“这件事为什么受重视”，解释不了哪一项占比最低，所以第 7 句的“仍有改进余地”要接占比最低的那一项，后面第 8–10 句措施冲着它写。",
+   "en": "① 第一段主题词用 the benefits of …；② 第一段第 2 句把图例翻成 -ing 开头；③ 第二段过渡句用 the popularity of，槽A、槽B 选最接近的那一类（劳动课、实习这类选 personal growth / practical skills）；④ 第二段解释的是“这件事为什么受重视”，解释不了哪一项占比最低，所以第 8 句的“仍有改进余地”要接占比最低的那一项，后面第 9–11 句措施冲着它写。",
    "zh": "图例本身就是收获、好处时，各句怎么填？"
   },
   {
@@ -133,9 +133,9 @@
    "grp": "第一段",
    "slot": "补丁尾巴 A/B",
    "lvl": 3,
-   "en": "<table class='sltab'><colgroup><col style='width:9%'><col style='width:18%'><col style='width:45%'><col style='width:28%'></colgroup><thead><tr><th>补丁</th><th>加在哪</th><th>怎么写</th><th>作用</th></tr></thead><tbody><tr><td class='k'>A</td><td class='k'>第一段第3句尾</td><td class='p'>, with ____ lagging far behind（静态图）<br>, with the sharpest rise in ____（动态图）</td><td class='k'>带上图里最突出的一项</td></tr><tr><td class='k'>B</td><td class='k'>第7句尾</td><td class='p'>, especially in ____</td><td class='k'>点出最弱的一项，三句措施冲着它写</td></tr></tbody></table>",
+   "en": "<table class='sltab'><colgroup><col style='width:9%'><col style='width:18%'><col style='width:45%'><col style='width:28%'></colgroup><thead><tr><th>补丁</th><th>加在哪</th><th>怎么写</th><th>作用</th></tr></thead><tbody><tr><td class='k'>A</td><td class='k'>第一段第3句尾</td><td class='p'>, with ____ lagging far behind（静态图）<br>, with the sharpest rise in ____（动态图）</td><td class='k'>带上图里最突出的一项</td></tr><tr><td class='k'>B</td><td class='k'>第8句尾</td><td class='p'>, especially in ____</td><td class='k'>点出最弱的一项，三句措施冲着它写</td></tr></tbody></table>",
    "zh": "两个补丁尾巴：想更切题时加在句尾（原来的句号去掉）。",
-   "meta": "A 的空填名词短语：静态图填占比最低的那项（差距明显才用）；动态图填涨得最猛的那项（多项都在变的图才用，单线图不用）。第2句已用 In contrast 点过最小的那项，第3句就别再加补丁A——二选一。B 的空填最弱的那个方面＝第8–10句措施要解决的那件事（收获类图的标准用法）。两个都加全文约200词。"
+   "meta": "A 的空填名词短语：静态图填占比最低的那项（差距明显才用）；动态图填涨得最猛的那项（多项都在变的图才用，单线图不用）。第2句已用 In contrast 点过最小的那项，第3句就别再加补丁A——二选一。B 的空填最弱的那个方面＝第9–11句措施要解决的那件事（收获类图的标准用法）。两个都加全文约200词。"
   },
   {
    "id": "my-p2-1",
@@ -154,9 +154,9 @@
    "grp": "第二段 · 苦瓜经济类(动/静通用)",
    "slot": "第5句 · 原因① 现实升级（槽A）",
    "lvl": 1,
-   "en": "<span class='tpl'>As society develops, people attach greater importance to</span> <span class='blank'>槽A</span><span class='tpl'>, which has laid a solid foundation for it.</span>",
-   "zh": "随着社会发展，人们越来越重视……，这为它奠定了坚实的基础。",
-   "meta": "结尾用 for it 指代第 4 句的 trend / phenomenon，不要再抄主题词。",
+   "en": "<span class='tpl'>As society develops, people attach greater importance to</span> <span class='blank'>槽A</span><span class='tpl'>, which has laid a solid foundation for it and made it increasingly common.</span>",
+   "zh": "随着社会发展，人们越来越重视……，这为它奠定了坚实基础，也使它越来越普遍。",
+   "meta": "which 指前面整件事；make it + adj. 使……变得……",
    "tips": "槽A 填“人们更重视的生活领域”，用领域名词：material life / physical health / children's education / daily convenience / cultural life / mental health / living environment / personal growth；不要带 a better / their。"
   },
   {
@@ -165,10 +165,41 @@
    "grp": "第二段 · 苦瓜经济类(动/静通用)",
    "slot": "第6句 · 原因② 意识加深（槽B）",
    "lvl": 1,
-   "en": "<span class='tpl'>Moreover, growing public attention to</span> <span class='blank'>槽B</span> <span class='tpl'>has contributed to this trend.</span>",
-   "zh": "此外，公众对……的日益关注也助推了这一趋势。",
-   "meta": "attention to + 名词；contribute to 助推；比 awareness of the importance of 更简洁。",
+   "en": "<span class='tpl'>Moreover, growing public attention to</span> <span class='blank'>槽B</span> <span class='tpl'>has contributed to this trend, as more people are willing to try it.</span>",
+   "zh": "此外，公众对……的日益关注助推了这一趋势，因为更多人愿意尝试它。",
+   "meta": "as 引导原因；be willing to do 愿意做；it 指主题词。",
    "tips": "槽B 填抽象名词；静态图把 this trend 换成 this situation。"
+  },
+  {
+   "id": "my-p2-5",
+   "cat": "p2",
+   "grp": "第二段 · 苦瓜经济类(动/静通用)",
+   "slot": "第7句 · 举例（补长度）",
+   "lvl": 1,
+   "en": "<span class='tpl'>For example, more and more people now choose to</span> <span class='blank'>具体行为</span><span class='tpl'>, which has further pushed this trend forward.</span>",
+   "zh": "例如，现在越来越多的人选择【具体行为】，这进一步推动了这一趋势。",
+   "meta": "choose to + 动词原形；which 指前面整件事；这句专门补第二段长度。",
+   "tips": "具体行为从下面的「具体行为 12 个」表里选一个，只写一个动作，不要列三个。"
+  },
+  {
+   "id": "my-p2-behavior",
+   "cat": "tl",
+   "grp": "第二段 · 苦瓜经济类(动/静通用)",
+   "slot": "具体行为 12 个",
+   "lvl": 3,
+   "en": "<table class='sltab'><colgroup><col style='width:22%'><col style='width:46%'><col style='width:32%'></colgroup><thead><tr><th>图表主题</th><th>具体行为</th><th>中文</th></tr></thead><tbody><tr><td class='k'>健康/运动</td><td class='p'>exercise regularly / eat a balanced diet</td><td>规律锻炼 / 均衡饮食</td></tr><tr><td class='k'>环保/新能源</td><td class='p'>buy new energy vehicles / take public transport</td><td>买新能源车 / 乘公共交通</td></tr><tr><td class='k'>科技/手机/网络</td><td class='p'>shop online / pay by phone</td><td>网购 / 手机支付</td></tr><tr><td class='k'>教育/学习</td><td class='p'>take online courses / read e-books</td><td>上网课 / 读电子书</td></tr><tr><td class='k'>文化/传统</td><td class='p'>visit museums / learn calligraphy</td><td>参观博物馆 / 学书法</td></tr><tr><td class='k'>消费/旅游</td><td class='p'>travel during holidays / buy local products</td><td>假期旅游 / 买本地特产</td></tr><tr><td class='k'>老年/养老</td><td class='p'>join community activities / use smart devices</td><td>参加社区活动 / 用智能设备</td></tr><tr><td class='k'>工作/职业</td><td class='p'>work remotely / attend job fairs</td><td>远程办公 / 参加招聘会</td></tr><tr><td class='k'>快递/网购</td><td class='p'>send and receive parcels / shop online</td><td>寄收快递 / 网购</td></tr><tr><td class='k'>儿童/户外</td><td class='p'>play outdoors / go hiking with parents</td><td>户外玩耍 / 亲子徒步</td></tr><tr><td class='k'>阅读/手机</td><td class='p'>read e-books / listen to audiobooks</td><td>读电子书 / 听有声书</td></tr><tr><td class='k'>劳动/实践</td><td class='p'>take labor practice courses / do volunteer work</td><td>上劳动课 / 做志愿</td></tr></tbody></table>",
+   "zh": "第7句 choose to 后面填一个动作，从这张表里选。",
+   "meta": "只写一个动作，不要列三个；动作要和图表主题直接相关。"
+  },
+  {
+   "id": "my-p2-4",
+   "cat": "p2",
+   "grp": "第二段 · 苦瓜经济类(动/静通用)",
+   "slot": "备用 · 第三点原因（一般不写）",
+   "lvl": 3,
+   "en": "<span class='tpl'>Equally important, people today are more inclined to pursue</span> <span class='blank'>追求对象</span><span class='tpl'>, which has gradually made</span> <span class='blank'>主题词</span> <span class='tpl'>part of everyday life.</span>",
+   "zh": "同样重要的是，当今的人们更倾向于追求……，这让……逐渐成为日常生活的一部分。",
+   "meta": "200 词版不写；要写第三点原因时用它（约 20 词），全文约 205 词。"
   },
   {
    "id": "my-sl-1",
@@ -197,7 +228,7 @@
    "lvl": 3,
    "en": "<table class='sltab'><colgroup><col style='width:64%'><col style='width:36%'></colgroup><tbody><tr><td class='p'>improve their physical and mental health</td><td class='k'>增进身心健康</td></tr><tr><td class='p'>increase their knowledge and skills</td><td class='k'>增长知识和技能</td></tr><tr><td class='p'>widen their horizons</td><td class='k'>开阔眼界</td></tr></tbody></table>",
    "zh": "个人方面的三个好处短语",
-   "meta": "现在用在第三段第 10 句 to 的后面，有 their 的改成 our（如 widen our horizons）；短语要一字不差地背。"
+   "meta": "现在用在第三段第 11 句 to 的后面，有 their 的改成 our（如 widen our horizons）；短语要一字不差地背。"
   },
   {
    "id": "my-lc-2",
@@ -207,7 +238,7 @@
    "lvl": 3,
    "en": "<table class='sltab'><colgroup><col style='width:64%'><col style='width:36%'></colgroup><tbody><tr><td class='p'>promote economic growth<span class='tag t'>它</span></td><td class='k'>促进经济增长</td></tr><tr><td class='p'>enjoy a better quality of life<span class='tag h'>人</span></td><td class='k'>享受更好的生活质量</td></tr><tr><td class='p'>contribute to social progress</td><td class='k'>促进社会进步</td></tr></tbody></table>",
    "zh": "社会方面的三个好处短语",
-   "meta": "标【它】的主语是事物，不能填在第 10 句（主语是我们）；标【人】的只能用在“人”做主语的地方。"
+   "meta": "标【它】的主语是事物，不能填在第 11 句（主语是我们）；标【人】的只能用在“人”做主语的地方。"
   },
   {
    "id": "my-lc-3",
@@ -246,16 +277,6 @@
    "zh": "文化方面的三个好处短语"
   },
   {
-   "id": "my-p2-4",
-   "cat": "p2",
-   "grp": "第二段 · 苦瓜经济类(动/静通用)",
-   "slot": "备用 · 第三点原因（一般不写）",
-   "lvl": 3,
-   "en": "<span class='tpl'>Equally important, people today are more inclined to pursue</span> <span class='blank'>追求对象</span><span class='tpl'>, which has gradually made</span> <span class='blank'>主题词</span> <span class='tpl'>part of everyday life.</span>",
-   "zh": "同样重要的是，当今的人们更倾向于追求……，这让……逐渐成为日常生活的一部分。",
-   "meta": "200 词版不写；要写第三点原因时用它（约 20 词），全文约 205 词。"
-  },
-  {
    "id": "my-rl-5",
    "cat": "tl",
    "grp": "第二段",
@@ -269,7 +290,7 @@
    "id": "my-p3-1",
    "cat": "p3",
    "grp": "第三段 · 总结句",
-   "slot": "第7句 · 总结",
+   "slot": "第8句 · 总结",
    "lvl": 1,
    "en": "<span class='tpl'>In light of the above, however, there is still room for improvement.</span>",
    "zh": "鉴于以上分析，情况仍有改进的余地。",
@@ -279,7 +300,7 @@
    "id": "my-p3-2",
    "cat": "p3",
    "grp": "第三段 · 措施三连",
-   "slot": "第8句 · 措施① 政府",
+   "slot": "第9句 · 措施① 政府",
    "lvl": 1,
    "en": "<span class='tpl'>To begin with, the government should take the lead by investing more in</span> <span class='blank'>要投入的东西</span><span class='tpl'>.</span>",
    "zh": "首先，政府应当带头，加大对……的投入。",
@@ -290,7 +311,7 @@
    "id": "my-p3-3",
    "cat": "p3",
    "grp": "第三段 · 措施三连",
-   "slot": "第9句 · 措施② 学校·社区·公司＋媒体",
+   "slot": "第10句 · 措施② 学校·社区·公司＋媒体",
    "lvl": 1,
    "en": "<span class='tpl'>In addition,</span> <span class='blank'>主语三选一</span> <span class='tpl'>and the media should play their part by providing the public with more information about</span> <span class='blank'>那件事</span><span class='tpl'>.</span>",
    "zh": "此外，……和媒体也应当发挥作用，向公众提供更多关于……的信息。",
@@ -301,7 +322,7 @@
    "id": "my-p3-4",
    "cat": "p3",
    "grp": "第三段 · 措施三连",
-   "slot": "第10句 · 措施③ 每个人",
+   "slot": "第11句 · 措施③ 每个人",
    "lvl": 1,
    "en": "<span class='tpl'>More importantly, every one of us should spare no effort to</span> <span class='blank'>自己要做的事</span><span class='tpl'>.</span>",
    "zh": "更重要的是，我们每个人都应当不遗余力地去……。",
@@ -312,7 +333,7 @@
    "id": "my-p3-5",
    "cat": "p3",
    "grp": "第三段 · 收尾句",
-   "slot": "第11句 · 收尾",
+   "slot": "第12句 · 收尾",
    "lvl": 1,
    "en": "<span class='tpl'>As long as we act together, a brighter future is within our reach.</span>",
    "zh": "只要我们共同努力，更美好的未来就触手可及。",
