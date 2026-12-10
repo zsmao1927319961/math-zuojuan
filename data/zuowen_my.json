@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 10,
+  "version": 11,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的独有模板（2026-12-04 按英二 200 词版逐句优化：第二段三句改写、第三段编号重排）",
@@ -282,9 +282,9 @@
    "grp": "第二段",
    "slot": "坏现象图的第二段",
    "lvl": 3,
-   "en": "苦瓜这段只适合“越来越好”的图。图里是不好的事在变多时，第二段换成这四句：<br><span class='tpl'>Several factors lie behind this phenomenon.</span><br><span class='tpl'>First and foremost, the rapid development of</span> <span class='blank'>大环境</span><span class='tpl'>, especially</span> <span class='blank'>和图里最显眼一项有关的东西</span><span class='tpl'>, has laid a solid foundation for it.</span><br><span class='tpl'>Moreover,</span> <span class='tpl'>people's</span> <span class='tpl'>growing awareness of</span> <span class='blank'>人们越来越着迷的别的东西</span> <span class='tpl'>has encouraged many of them to</span> <span class='blank'>做的事</span><span class='tpl'>.</span><br><span class='tpl'>Last but not least, no one can deny that it brings them a number of problems, such as</span> <span class='blank'>坏处一</span> <span class='tpl'>and</span> <span class='blank'>坏处二</span><span class='tpl'>.</span>",
-   "zh": "图里是不好的现象时，第二段怎么写？",
-   "meta": "这四句是 11-25 版的第二段，看熟即可，不用打卡。"
+   "en": "苦瓜这段只适合“越来越好”的图。图里是不好的事在变多时，第二段换成这四句：<br><span class='tpl'>Several factors lie behind this worrying trend.</span><br><span class='tpl'>First and foremost, the rapid development of</span> <span class='blank'>大环境</span><span class='tpl'>, especially</span> <span class='blank'>具体表现</span><span class='tpl'>, has laid a solid foundation for it.</span><br><span class='tpl'>Moreover, people's growing desire for</span> <span class='blank'>便利/低价/即时满足</span> <span class='tpl'>has encouraged many of them to</span> <span class='blank'>坏行为</span><span class='tpl'>.</span><br><span class='tpl'>As a result, it has brought about a number of problems, such as</span> <span class='blank'>坏处一</span> <span class='tpl'>and</span> <span class='blank'>坏处二</span><span class='tpl'>.</span>",
+   "zh": "图里是不好的现象时，第二段用这四句：过渡 → 大环境原因 → 个人欲望原因 → 后果。",
+   "meta": "坏现象专用：不要用苦瓜经济类的好处句；第三段措施冲着“原因”和“后果”写。"
   },
   {
    "id": "my-p3-1",
