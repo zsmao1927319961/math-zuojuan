@@ -693,6 +693,55 @@ body[data-mode="recite"] .quiz-table td:last-child.revealed {
 .keyline { display: flex; gap: 10px; margin: 7px 0; font-size: 15px; line-height: 1.9; }
 .keyline .kk { flex: none; color: #c2410c; font-weight: 700; letter-spacing: .3px; }
 .keyline .kt { flex: 1; color: #2b2f36; }
+
+/* ---------- 手写批注 + 答题模板 ---------- */
+.dot.gold { background: #e0bf5a; }
+.guide { margin-bottom: 34px; }
+.guide-sub { margin: -8px 0 14px; font-size: 13px; color: var(--muted); }
+.guide-pre {
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  background: #f6f4ef;
+  border-left: 3px solid #d9d2c6;
+  border-radius: 0 8px 8px 0;
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: #5f5a52;
+}
+.guide-list {
+  margin: 0;
+  padding: 18px 22px 18px 42px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-size: 15px;
+  line-height: 1.9;
+}
+.guide-list li { margin: 6px 0; padding-left: 4px; }
+.guide-list li::marker { color: var(--red); font-weight: 700; }
+
+.note {
+  margin-top: 12px;
+  padding: 10px 14px 10px 12px;
+  background: #fffbf0;
+  border: 1px solid #f2e6c4;
+  border-left: 3px solid #e0bf5a;
+  border-radius: 0 8px 8px 0;
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: #6b5a1e;
+}
+.note-h {
+  font-weight: 700;
+  font-size: 12.5px;
+  color: #a8862a;
+  letter-spacing: .4px;
+  margin-bottom: 3px;
+}
+.note ul { margin: 0; padding-left: 18px; }
+.note li { margin: 2px 0; }
+.note b { color: #8a5a00; }
 .lab.orange { color: #c2410c; background: #fdf1e7; }
 @media (max-width: 520px) {
   .keyline { font-size: 14.5px; gap: 8px; }
