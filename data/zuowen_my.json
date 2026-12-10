@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 8,
+  "version": 9,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的独有模板（2026-12-04 按英二 200 词版逐句优化：第二段三句改写、第三段编号重排）",
@@ -165,10 +165,10 @@
    "grp": "第二段 · 苦瓜经济类(动/静通用)",
    "slot": "第6句 · 原因② 意识加深（槽B）",
    "lvl": 1,
-   "en": "<span class='tpl'>Moreover, growing public awareness of the importance of</span> <span class='blank'>槽B</span> <span class='tpl'>has drawn increasing attention to this phenomenon.</span>",
-   "zh": "此外，公众对……重要性的认识不断加深，使这一现象越来越受到关注。",
-   "meta": "主语是 awareness，用 has；draw attention to 是固定搭配；比 as...grows 更紧凑。",
-   "tips": "槽B 填“公众越来越重视的那件事”，抽象名词，与槽A 同一行配对；对不上就填主题词。"
+   "en": "<span class='tpl'>Moreover, growing public attention to</span> <span class='blank'>槽B</span> <span class='tpl'>has contributed to this trend.</span>",
+   "zh": "此外，公众对……的日益关注也助推了这一趋势。",
+   "meta": "attention to + 名词；contribute to 助推；比 awareness of the importance of 更简洁。",
+   "tips": "槽B 填抽象名词；静态图把 this trend 换成 this situation。"
   },
   {
    "id": "my-sl-1",
