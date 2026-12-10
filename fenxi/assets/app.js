@@ -46,13 +46,6 @@
     var isDone = !!done[id];
     var tag = item.tag ? '<span class="badge">' + esc(item.tag) + '</span>' : '';
 
-    var noteHtml = '';
-    if (item.notes && item.notes.length) {
-      noteHtml = '<div class="note"><div class="note-h">✍ 手写批注</div><ul>' +
-        item.notes.map(function (n) { return '<li>' + n + '</li>'; }).join('') +
-        '</ul></div>';
-    }
-
     return '<article class="card' + (isDone ? ' is-done' : '') + '" id="' + id + '" data-id="' + id + '">' +
       '<header class="card-head">' +
         '<span class="num">' + esc(item.no) + '</span>' +
@@ -62,7 +55,6 @@
       (trigger ? '<div class="trigger"><span class="tk">触发</span><span class="tv">' + esc(trigger) + '</span></div>' : '') +
       '<div class="body">' + body + '</div>' +
       (memo ? '<div class="memo"><span class="mk">▸ 速记</span>' + esc(memo) + '</div>' : '') +
-      noteHtml +
       '</article>';
   }
 
