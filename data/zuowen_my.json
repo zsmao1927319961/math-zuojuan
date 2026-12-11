@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 13,
+  "version": 14,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的独有模板（2026-12-04 按英二 200 词版逐句优化：第二段三句改写、第三段编号重排）",
@@ -190,6 +190,26 @@
    "en": "<table class='sltab'><colgroup><col style='width:22%'><col style='width:46%'><col style='width:32%'></colgroup><thead><tr><th>图表主题</th><th>具体行为</th><th>中文</th></tr></thead><tbody><tr><td class='k'>健康/运动</td><td class='p'>exercise regularly / eat a balanced diet</td><td>规律锻炼 / 均衡饮食</td></tr><tr><td class='k'>环保/新能源</td><td class='p'>buy new energy vehicles / take public transport</td><td>买新能源车 / 乘公共交通</td></tr><tr><td class='k'>科技/手机/网络</td><td class='p'>shop online / pay by phone</td><td>网购 / 手机支付</td></tr><tr><td class='k'>教育/学习</td><td class='p'>take online courses / read e-books</td><td>上网课 / 读电子书</td></tr><tr><td class='k'>文化/传统</td><td class='p'>visit museums / learn calligraphy</td><td>参观博物馆 / 学书法</td></tr><tr><td class='k'>消费/旅游</td><td class='p'>travel during holidays / buy local products</td><td>假期旅游 / 买本地特产</td></tr><tr><td class='k'>老年/养老</td><td class='p'>join community activities / use smart devices</td><td>参加社区活动 / 用智能设备</td></tr><tr><td class='k'>工作/职业</td><td class='p'>work remotely / attend job fairs</td><td>远程办公 / 参加招聘会</td></tr><tr><td class='k'>快递/网购</td><td class='p'>send and receive parcels / shop online</td><td>寄收快递 / 网购</td></tr><tr><td class='k'>儿童/户外</td><td class='p'>play outdoors / go hiking with parents</td><td>户外玩耍 / 亲子徒步</td></tr><tr><td class='k'>阅读/手机</td><td class='p'>read e-books / listen to audiobooks</td><td>读电子书 / 听有声书</td></tr><tr><td class='k'>劳动/实践</td><td class='p'>take labor practice courses / do volunteer work</td><td>上劳动课 / 做志愿</td></tr></tbody></table>",
    "zh": "第7句 choose to 后面填一个动作，从这张表里选。",
    "meta": "只写一个动作，不要列三个；动作要和图表主题直接相关。"
+  },
+  {
+   "id": "my-vb-up",
+   "cat": "tl",
+   "grp": "第二段 · 替换词",
+   "slot": "提高/提升 10 个（替换 improve）",
+   "lvl": 3,
+   "en": "<table class='sltab'><colgroup><col style='width:20%'><col style='width:50%'><col style='width:30%'></colgroup><thead><tr><th>动词</th><th>常接宾语</th><th>中文</th></tr></thead><tbody><tr><td class='p'>improve</td><td class='k'>skills, quality, efficiency, health, living standards</td><td>提高/改善</td></tr><tr><td class='p'>enhance</td><td class='k'>competitiveness, awareness, understanding, reputation</td><td>提升/增强</td></tr><tr><td class='p'>boost</td><td class='k'>confidence, economy, sales, productivity</td><td>提振/提升</td></tr><tr><td class='p'>raise</td><td class='k'>awareness, standards, funds</td><td>提高</td></tr><tr><td class='p'>strengthen</td><td class='k'>cooperation, ties, management, protection</td><td>加强</td></tr><tr><td class='p'>develop</td><td class='k'>skills, ability, interest, economy</td><td>发展/培养</td></tr><tr><td class='p'>cultivate</td><td class='k'>habits, interest, values, awareness</td><td>培养</td></tr><tr><td class='p'>sharpen</td><td class='k'>skills, focus, competitive edge</td><td>提高/磨炼</td></tr><tr><td class='p'>optimize</td><td class='k'>structure, allocation, efficiency</td><td>优化</td></tr><tr><td class='p'>elevate</td><td class='k'>quality, status, level</td><td>提升</td></tr></tbody></table>",
+   "zh": "写第二段、第三段时，用这些词替换 improve，注意后面接的宾语。",
+   "meta": "具体技能用 improve / develop，抽象质量用 enhance，信心/经济用 boost；每个词记 2 个搭配。"
+  },
+  {
+   "id": "my-vb-pro",
+   "cat": "tl",
+   "grp": "第二段 · 替换词",
+   "slot": "促进/推动 10 个（替换 promote）",
+   "lvl": 3,
+   "en": "<table class='sltab'><colgroup><col style='width:20%'><col style='width:50%'><col style='width:30%'></colgroup><thead><tr><th>动词</th><th>常接宾语</th><th>中文</th></tr></thead><tbody><tr><td class='p'>promote</td><td class='k'>development, growth, cooperation, exchange</td><td>促进</td></tr><tr><td class='p'>facilitate</td><td class='k'>communication, cooperation, learning, trade</td><td>促进/便利</td></tr><tr><td class='p'>foster</td><td class='k'>creativity, teamwork, innovation, responsibility</td><td>培养/促进</td></tr><tr><td class='p'>drive</td><td class='k'>growth, development, change</td><td>推动</td></tr><tr><td class='p'>spur</td><td class='k'>growth, innovation, demand</td><td>刺激/推动</td></tr><tr><td class='p'>stimulate</td><td class='k'>demand, growth, interest</td><td>刺激/激发</td></tr><tr><td class='p'>accelerate</td><td class='k'>transformation, development</td><td>加速</td></tr><tr><td class='p'>advance</td><td class='k'>reform, development, cooperation</td><td>推进</td></tr><tr><td class='p'>contribute to</td><td class='k'>progress, growth, success</td><td>促进/有助于</td></tr><tr><td class='p'>give impetus to</td><td class='k'>growth, reform</td><td>推动</td></tr></tbody></table>",
+   "zh": "写措施、原因时，用这些词替换 promote，注意后面接的宾语。",
+   "meta": "发展/合作用 promote / facilitate，团队/创新用 foster，增长/转型用 drive / accelerate。"
   },
   {
    "id": "my-p2-4",
