@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 17,
+  "version": 18,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的独有模板（2026-12-04 按英二 200 词版逐句优化：第二段三句改写、第三段编号重排）",
@@ -40,10 +40,10 @@
    "grp": "第一段 · 动态图",
    "slot": "第1句 · 首句",
    "lvl": 1,
-   "en": "<span class='tpl'>The</span> <span class='blank'>line / bar</span> <span class='tpl'>chart above shows the changes in</span> <span class='blank'>主题词</span> <span class='tpl'>from</span> <span class='blank'>起始年</span> <span class='tpl'>to</span> <span class='blank'>结束年</span><span class='tpl'>.</span>",
-   "zh": "上图展示了【主题词】从【起始年】到【结束年】的变化。",
-   "meta": "动态图：changes in + 名词；from...to... 时间。",
-   "tips": "如果是表格，chart 换 table。"
+   "en": "<span class='tpl'>This</span> <span class='blank'>line / bar</span> <span class='tpl'>chart presents the temporal changes of</span> <span class='blank'>主题词</span> <span class='tpl'>from</span> <span class='blank'>起始年</span> <span class='tpl'>to</span> <span class='blank'>结束年</span><span class='tpl'>.</span>",
+   "zh": "上图展示了【主题词】从【起始年】到【结束年】的时间变化。",
+   "meta": "temporal changes 时间上的变化；presents 呈现；from...to... 时间。",
+   "tips": "如果是表格，chart 换 table；单线图也可用 this line chart。"
   },
   {
    "id": "my-p1d-2a",
@@ -116,7 +116,7 @@
    "grp": "第一段",
    "slot": "填空规则 · 两版差在哪",
    "lvl": 3,
-   "en": "① 第1句：静态 distribution ... across categories；动态 changes ... from … to …；② 第2句：静态 accounts for the largest share；动态 rose from … to …；③ 第3句：静态 important role；动态 growing importance。",
+   "en": "① 第1句：静态 distribution ... across categories；动态 temporal changes ... from … to …；② 第2句：静态 accounts for the largest share；动态 rose from … to …；③ 第3句：静态 important role；动态 growing importance。",
    "zh": "静态图和动态图只差哪三处？"
   },
   {
