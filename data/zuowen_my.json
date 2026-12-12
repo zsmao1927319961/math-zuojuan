@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 15,
+  "version": 16,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的独有模板（2026-12-04 按英二 200 词版逐句优化：第二段三句改写、第三段编号重排）",
@@ -316,7 +316,7 @@
    "en": "<span class='tpl'>To begin with, the government should take the lead by investing more in</span> <span class='blank'>要投入的东西</span><span class='tpl'>.</span>",
    "zh": "首先，政府应当带头，加大对……的投入。",
    "meta": "in 后面接名词。",
-   "tips": "名词短语，写需要投入的具体东西"
+   "tips": "名词短语。例：自我提升→adult education and vocational training；环保→charging stations / public transport；养老→elderly care services。"
   },
   {
    "id": "my-p3-3",
@@ -327,7 +327,7 @@
    "en": "<span class='tpl'>In addition,</span> <span class='blank'>主语三选一</span> <span class='tpl'>and the media should play their part by providing the public with more information about</span> <span class='blank'>那件事</span><span class='tpl'>.</span>",
    "zh": "此外，……和媒体也应当发挥作用，向公众提供更多关于……的信息。",
    "meta": "about 后面接名词；communities 有双写的 mm。",
-   "tips": "主语三选一：学生话题 schools，社区居民话题 communities，职场话题 companies；第二个空是名词，照抄主题词或写图里涉及的那件事"
+   "tips": "主语三选一：学生话题 schools，社区居民话题 communities，职场话题 companies。那件事填名词或 how to do：how to improve themselves / healthy lifestyles / environmental protection。"
   },
   {
    "id": "my-p3-4",
@@ -338,7 +338,7 @@
    "en": "<span class='tpl'>More importantly, every one of us should spare no effort to</span> <span class='blank'>自己要做的事</span><span class='tpl'>.</span>",
    "zh": "更重要的是，我们每个人都应当不遗余力地去……。",
    "meta": "to 后面接动词原形；every one 分开写。",
-   "tips": "动词原形开头，写我们自己能做的一件具体的事；也可以填六大方面的短语，有 their 的改成 our"
+   "tips": "动词原形。例：keep learning new skills / exercise regularly / take public transport / care for the elderly。"
   },
   {
    "id": "my-p3-5",
