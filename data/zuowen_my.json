@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 16,
+  "version": 17,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的独有模板（2026-12-04 按英二 200 词版逐句优化：第二段三句改写、第三段编号重排）",
@@ -339,6 +339,16 @@
    "zh": "更重要的是，我们每个人都应当不遗余力地去……。",
    "meta": "to 后面接动词原形；every one 分开写。",
    "tips": "动词原形。例：keep learning new skills / exercise regularly / take public transport / care for the elderly。"
+  },
+  {
+   "id": "my-p3-table",
+   "cat": "tl",
+   "grp": "第三段",
+   "slot": "第三段按话题填表",
+   "lvl": 3,
+   "en": "<table class='sltab'><colgroup><col style='width:16%'><col style='width:28%'><col style='width:13%'><col style='width:21%'><col style='width:22%'></colgroup><thead><tr><th>主题</th><th>政府投入</th><th>主语</th><th>那件事</th><th>个人行动</th></tr></thead><tbody><tr><td class='k'>自我提升/职场</td><td class='p'>adult education and vocational training</td><td class='k'>companies</td><td class='p'>how to improve themselves</td><td class='p'>keep learning new skills</td></tr><tr><td class='k'>健康</td><td class='p'>public health education / community sports facilities</td><td class='k'>communities</td><td class='p'>healthy lifestyles</td><td class='p'>exercise regularly</td></tr><tr><td class='k'>环保/新能源</td><td class='p'>charging stations / public transport</td><td class='k'>communities</td><td class='p'>environmental protection</td><td class='p'>take public transport</td></tr><tr><td class='k'>科技/数字</td><td class='p'>digital infrastructure / R&D</td><td class='k'>companies</td><td class='p'>digital literacy / online safety</td><td class='p'>use digital tools wisely</td></tr><tr><td class='k'>文化</td><td class='p'>cultural heritage protection / museums</td><td class='k'>schools</td><td class='p'>traditional culture</td><td class='p'>visit museums</td></tr><tr><td class='k'>养老</td><td class='p'>elderly care services / community centers</td><td class='k'>communities</td><td class='p'>elderly care</td><td class='p'>care for the elderly</td></tr><tr><td class='k'>教育</td><td class='p'>public education resources / teacher training</td><td class='k'>schools</td><td class='p'>quality education</td><td class='p'>read more books</td></tr></tbody></table>",
+   "zh": "第三段三个措施的红字，按话题从这张表里选。",
+   "meta": "政府投入=名词；那件事=名词或 how to do；个人行动=动词原形。"
   },
   {
    "id": "my-p3-5",
