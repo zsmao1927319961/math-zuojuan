@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 14,
+  "version": 15,
   "updated": "2026-12-04",
   "exam": "2026-12-19",
   "source": "我的独有模板（2026-12-04 按英二 200 词版逐句优化：第二段三句改写、第三段编号重排）",
@@ -40,10 +40,10 @@
    "grp": "第一段 · 动态图",
    "slot": "第1句 · 首句",
    "lvl": 1,
-   "en": "<span class='tpl'>The chart above offers a clear picture of</span> <span class='blank'>主题词</span> <span class='tpl'>from</span> <span class='blank'>起始年</span> <span class='tpl'>to</span> <span class='blank'>结束年</span><span class='tpl'>.</span>",
-   "zh": "上图清晰地呈现了……从……年到……年的情况。",
-   "meta": "of 后面必须接名词；picture 的结尾是 -ture。",
-   "tips": "主题词写成名词短语：数量用 the number of …，比例用 the percentage of …，其他用 …'s 名词"
+   "en": "<span class='tpl'>The</span> <span class='blank'>line / bar</span> <span class='tpl'>chart above shows the changes in</span> <span class='blank'>主题词</span> <span class='tpl'>from</span> <span class='blank'>起始年</span> <span class='tpl'>to</span> <span class='blank'>结束年</span><span class='tpl'>.</span>",
+   "zh": "上图展示了【主题词】从【起始年】到【结束年】的变化。",
+   "meta": "动态图：changes in + 名词；from...to... 时间。",
+   "tips": "如果是表格，chart 换 table。"
   },
   {
    "id": "my-p1d-2a",
@@ -51,10 +51,10 @@
    "grp": "第一段 · 动态图",
    "slot": "第2句 · 细节（两项，一升一降）",
    "lvl": 1,
-   "en": "<span class='tpl'>Specifically,</span> <span class='blank'>升的那项</span> <span class='tpl'>rose from</span> <span class='blank'>起始数</span> <span class='tpl'>to</span> <span class='blank'>结束数</span><span class='tpl'>, an increase of</span> <span class='blank'>增加量</span><span class='tpl'>, whereas</span> <span class='blank'>降的那项</span> <span class='tpl'>declined from</span> <span class='blank'>起始数</span> <span class='tpl'>to</span> <span class='blank'>结束数</span><span class='tpl'>, a drop of</span> <span class='blank'>减少量</span><span class='tpl'>.</span>",
-   "zh": "具体来说，……从……增长到……，增加了……，而……则从……下降到……，减少了……。",
-   "meta": "两项同升或同降：whereas 换成 while，第二项的动词跟着换，前面加 also；三项以上只写最明显的两项；whereas 不放在句首。",
-   "tips": "数字照图抄；增加量、减少量＝后数减前数；数量图照抄图上的单位（million），百分比图写 percentage points，不能写 %"
+   "en": "<span class='tpl'>It is immediately apparent that</span> <span class='blank'>主题词</span> <span class='tpl'>rose from</span> <span class='blank'>起始数</span> <span class='tpl'>in</span> <span class='blank'>起始年</span> <span class='tpl'>to</span> <span class='blank'>结束数</span> <span class='tpl'>in</span> <span class='blank'>结束年</span><span class='tpl'>, while</span> <span class='blank'>对比项</span> <span class='tpl'>fell from</span> <span class='blank'>起始数</span> <span class='tpl'>to</span> <span class='blank'>结束数</span><span class='tpl'>.</span>",
+   "zh": "很明显，【主题词】从【起始年】的【起始数】上升到【结束年】的【结束数】，而【对比项】则从【起始数】下降到【结束数】。",
+   "meta": "动态图极值句；两项同向时 while 换 and，第二项动词跟着换。",
+   "tips": "只有一条线时用下面的单线备选。"
   },
   {
    "id": "my-p1d-2b",
@@ -72,9 +72,9 @@
    "grp": "第一段 · 动态图",
    "slot": "第3句 · 小结",
    "lvl": 1,
-   "en": "<span class='tpl'>Taken together, these figures reflect a marked change in</span> <span class='blank'>主题词</span><span class='tpl'>.</span>",
-   "zh": "总之，这些数字反映了……的显著变化。",
-   "meta": "全句只有 reflect 一个动词，后面别再加动词。",
+   "en": "<span class='tpl'>Taken together, these figures reflect the growing importance of</span> <span class='blank'>主题词</span> <span class='tpl'>in modern life.</span>",
+   "zh": "总之，这些数字反映了【主题词】在现代生活中日益重要。",
+   "meta": "动态图用 growing importance；静态图用 important role。",
    "tips": "主题词照抄第 1 句，一个字不换"
   },
   {
@@ -83,9 +83,10 @@
    "grp": "第一段 · 静态图",
    "slot": "第1句 · 首句",
    "lvl": 1,
-   "en": "<span class='tpl'>The chart above offers a clear picture of</span> <span class='blank'>主题词</span> <span class='blank'>年份或范围</span><span class='tpl'>.</span>",
-   "zh": "上图清晰地呈现了……的情况。",
-   "tips": "年份或范围：有年份写 in 加年份；没有就不写，或写 in a certain community"
+   "en": "<span class='tpl'>The</span> <span class='blank'>pie / bar</span> <span class='tpl'>chart above shows the distribution of</span> <span class='blank'>主题词</span> <span class='tpl'>across various categories.</span>",
+   "zh": "上图展示了【主题词】在不同类别中的分布。",
+   "tips": "只有 3 个类别时，可写 across three categories。",
+   "meta": "静态图：饼图/柱状图；distribution 分布；across various categories 在不同类别中。"
   },
   {
    "id": "my-p1s-2",
@@ -93,10 +94,10 @@
    "grp": "第一段 · 静态图",
    "slot": "第2句 · 细节",
    "lvl": 1,
-   "en": "<span class='tpl'>Specifically,</span> <span class='blank'>第一项</span> <span class='tpl'>accounted for the largest share, at</span> <span class='blank'>百分比</span><span class='tpl'>, followed by</span> <span class='blank'>第二项</span> <span class='tpl'>at</span> <span class='blank'>百分比</span> <span class='tpl'>and</span> <span class='blank'>第三项</span> <span class='tpl'>at</span> <span class='blank'>百分比</span><span class='tpl'>. In contrast,</span> <span class='blank'>最小的那项</span> <span class='tpl'>accounted for only</span> <span class='blank'>百分比</span><span class='tpl'>.</span>",
-   "zh": "具体来说，……占最大份额，为……，其次是……（……）和……（……）。相比之下，……仅占……。",
-   "meta": "followed 后面的 by 别漏；Specifically 是 specific 后面加 ally；不足三项就删掉第三项。",
-   "tips": "图例直接翻译；动作类的项用 -ing 开头；百分比带 %"
+   "en": "<span class='tpl'>It is immediately apparent that</span> <span class='blank'>事物1</span> <span class='tpl'>accounts for the largest share, at</span> <span class='blank'>百分比1</span><span class='tpl'>, followed by</span> <span class='blank'>事物2</span> <span class='tpl'>at</span> <span class='blank'>百分比2</span><span class='tpl'>, while the remaining categories make up a much smaller proportion.</span>",
+   "zh": "很明显，【事物1】占比最大，为【百分比1】，其次是【事物2】，占【百分比2】，其余类别占比小得多。",
+   "meta": "accounts for + 百分比；followed by；while 对比；remaining categories 其余类别。",
+   "tips": "只有前两项明显领先时才用 much smaller；差距不大就改 while the other categories account for a smaller share。"
   },
   {
    "id": "my-p1s-3",
@@ -104,9 +105,9 @@
    "grp": "第一段 · 静态图",
    "slot": "第3句 · 小结",
    "lvl": 1,
-   "en": "<span class='tpl'>Taken together, these figures reflect the main features of</span> <span class='blank'>主题词</span><span class='tpl'>.</span>",
-   "zh": "总之，这些数字反映了……的主要特点。",
-   "meta": "features 的结尾是 -ture；和动态图第 3 句只差最后那个短语。",
+   "en": "<span class='tpl'>Taken together, these figures reflect the important role of</span> <span class='blank'>主题词</span> <span class='tpl'>in modern life.</span>",
+   "zh": "总之，这些数字反映了【主题词】在现代生活中的重要作用。",
+   "meta": "reflect the important role of + 名词；静态图用 important，不用 growing。",
    "tips": "主题词照抄第 1 句"
   },
   {
@@ -115,8 +116,8 @@
    "grp": "第一段",
    "slot": "填空规则 · 两版差在哪",
    "lvl": 3,
-   "en": "① 第 1 句的时间：动态 from … to …，静态 in 加年份或不写；② 第 2 句：动态 rose from …，静态 accounted for the largest share …；③ 第 3 句：动态 a marked change in，静态 the main features of。",
-   "zh": "动态图和静态图两版只差哪三处？"
+   "en": "① 第1句：静态 distribution ... across categories；动态 changes ... from … to …；② 第2句：静态 accounts for the largest share；动态 rose from … to …；③ 第3句：静态 important role；动态 growing importance。",
+   "zh": "静态图和动态图只差哪三处？"
   },
   {
    "id": "my-rl-7",
