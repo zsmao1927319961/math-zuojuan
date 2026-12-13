@@ -90,7 +90,7 @@
   <div class="wrap">
     <div class="brand">南邮 801 · 通信原理</div>
     <h1>真题考点分类 · 高频榜</h1>
-    <div class="sub">1998–2025 共 28 年真题，按「考点出现的次数」从高到低排序；点开任一条，可按年份看原题与精解。</div>
+    <div class="sub">1998–2025 共 28 年真题，<b>只统计填空与计算题</b>（选择、判断、简答不计），按考点出现次数从高到低排序；点开任一条可按年份看原题与精解。</div>
     <div class="stats" id="stats"></div>
   </div>
 </header>
@@ -110,7 +110,7 @@
   <main id="list"></main>
 </div>
 
-<footer>数据来源：本机 801 真题逐题精解（251 大题 / 722 小题）＋ 知识点标注｜一空或一问计 1 次</footer>
+<footer>数据来源：本机 801 真题逐题精解｜只统计填空与计算题（210 大题 / 337 小题）｜一空或一问计 1 次</footer>
 
 <script src="data/ztfl_data.js"></script>
 <script src="katex/katex.min.js"></script>
@@ -130,7 +130,7 @@
   ].join('');
 
   // ---------- 题型 chips ----------
-  const types = ['全部','计算','填空','选择','判断','简答'];
+  const types = ['全部','计算','填空'];
   const tc = document.getElementById('typeChips');
   tc.innerHTML = types.map(t=>`<span class="chip${t===state.type?' on':''}" data-type="${t}">${t}${t==='全部'?'':' '+countByType(t)}</span>`).join('');
   function countByType(t){ return D.kps.reduce((s,k)=>s+k.items.filter(i=>i.type===t).length,0); }
