@@ -7,9 +7,9 @@
 <link rel="stylesheet" href="katex/katex.min.css">
 <style>
   :root{
-    --blue:#1c5bd8; --blue-d:#1546a8; --ink:#1f2a3a; --muted:#6b7a90;
-    --bg:#f4f7fc; --card:#fff; --line:#e3eaf5; --soft:#eef4ff;
-    --warm:#b45309; --green:#0e7a5f;
+    --blue:#1c5bd8; --ink:#1f2a3a; --muted:#6b7a90; --line:#e3eaf5;
+    --bg:#f4f7fc; --card:#fff; --soft:#eef4ff;
+    --green:#0e7a5f; --orange:#c2740a; --red:#b3261e; --warm:#b45309;
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);
@@ -19,13 +19,13 @@
   header{background:linear-gradient(135deg,#1c5bd8,#2f7be8 60%,#41a0f2);color:#fff;padding:26px 0 22px}
   .brand{font-size:13px;letter-spacing:.14em;opacity:.9}
   h1{margin:6px 0 10px;font-size:26px;letter-spacing:.02em}
-  .sub{font-size:13.5px;opacity:.92}
+  .sub{font-size:13.5px;opacity:.94}
   .stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
   .stat{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
         border-radius:999px;padding:4px 12px;font-size:12.5px}
   .stat b{font-size:14px}
   .toolbar{background:var(--card);border:1px solid var(--line);border-radius:14px;
-           padding:14px;margin:-18px 0 18px;box-shadow:0 10px 26px rgba(28,91,216,.08);position:relative}
+           padding:14px;margin:-18px 0 16px;box-shadow:0 10px 26px rgba(28,91,216,.08);position:relative}
   .search{display:flex;gap:8px}
   .search input{flex:1;border:1px solid var(--line);background:#fbfdff;border-radius:10px;
                 padding:10px 12px;font-size:14px;outline:none}
@@ -35,14 +35,16 @@
         padding:4px 11px;font-size:12.5px;cursor:pointer;user-select:none}
   .chip:hover{border-color:#bcd3f7;color:var(--blue)}
   .chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
-  .sortbar{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12.5px;color:var(--muted)}
+  .chip.on.bad{background:var(--red);border-color:var(--red)}
+  .chip.on.half{background:var(--orange);border-color:var(--orange)}
+  .chip.on.ok{background:var(--green);border-color:var(--green)}
+  .sortbar{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
   .sortbar button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:4px 10px;
                   cursor:pointer;color:var(--muted);font-size:12.5px}
   .sortbar button.on{background:var(--soft);border-color:#c7dcff;color:var(--blue);font-weight:600}
   .hit{margin-left:auto}
-  main{padding-bottom:60px}
-  .row{background:var(--card);border:1px solid var(--line);border-radius:13px;margin-bottom:10px;
-       overflow:hidden;transition:box-shadow .15s}
+  main{padding-bottom:50px}
+  .row{background:var(--card);border:1px solid var(--line);border-radius:13px;margin-bottom:10px;overflow:hidden}
   .row:hover{box-shadow:0 6px 18px rgba(28,91,216,.07)}
   .head{display:flex;align-items:center;gap:12px;padding:13px 15px;cursor:pointer}
   .rank{width:30px;text-align:right;color:#9fb0c8;font-size:13px;font-variant-numeric:tabular-nums}
@@ -50,36 +52,49 @@
   .rank.top2{color:#b45309}
   .rank.top3{color:#a16207}
   .name{font-weight:600;font-size:15px}
+  .ln1{display:flex;gap:7px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted)}
   .tag{font-size:11px;color:var(--blue);background:var(--soft);border-radius:6px;padding:2px 7px;white-space:nowrap}
   .tag.gray{color:var(--muted);background:#f3f6fb}
+  .tag.bad{color:var(--red);background:#fdeceb}
+  .tag.ok{color:var(--green);background:#e8f7ee}
+  .tag.half{color:var(--orange);background:#fdf3e3}
   .meta{margin-left:auto;display:flex;align-items:center;gap:10px;color:var(--muted);font-size:12.5px;white-space:nowrap}
-  .bar{width:110px;height:7px;border-radius:4px;background:#eef2f9;overflow:hidden}
+  .bar{width:96px;height:7px;border-radius:4px;background:#eef2f9;overflow:hidden}
   .bar i{display:block;height:100%;background:linear-gradient(90deg,#4c8df5,#1c5bd8);border-radius:4px}
-  .cnt{font-weight:700;color:var(--blue);font-size:14px;min-width:34px;text-align:right}
+  .cnt{font-weight:700;color:var(--blue);font-size:14px;min-width:30px;text-align:right}
   .body{display:none;border-top:1px dashed var(--line);padding:6px 15px 14px;background:#fcfdff}
   .row.open .body{display:block}
   .ygroup{margin-top:12px}
   .ygroup h4{margin:0 0 6px;font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:.04em}
-  .item{border-left:3px solid #d6e4fb;padding:6px 0 6px 11px;margin:6px 0}
-  .item .ln1{font-size:12px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .item{border-left:3px solid #d6e4fb;padding:7px 0 8px 11px;margin:8px 0}
+  .item.s-bad{border-left-color:#f0b7b3}
+  .item.s-half{border-left-color:#f3d39a}
+  .item.s-ok{border-left-color:#a9d9c6}
   .type{font-size:11px;border-radius:5px;padding:1px 6px;border:1px solid var(--line);color:var(--muted)}
   .type.计算{border-color:#d9c6f5;color:#7c3aed}
   .type.填空{border-color:#bfe0d3;color:#0e7a5f}
-  .type.选择{border-color:#c7d8f7;color:#1c5bd8}
-  .type.判断{border-color:#f3d9b5;color:#b45309}
-  .type.简答{border-color:#f0c9c9;color:#b91c1c}
   .stem{font-size:14px;margin:4px 0 2px;color:#26313f}
-  .ansbtn{font-size:12px;color:var(--blue);cursor:pointer;background:none;border:0;padding:2px 0}
-  .ansbtn:hover{text-decoration:underline}
-  .ans{display:none;margin-top:8px;background:#f4f8ff;border:1px solid #dce9ff;border-radius:10px;
+  .btns{display:flex;gap:7px;flex-wrap:wrap;margin-top:7px;align-items:center}
+  .btns button{border:1.4px solid var(--line);background:#fff;border-radius:8px;padding:3px 12px;
+               font-size:12.5px;color:var(--muted);cursor:pointer}
+  .btns button:hover{border-color:#bcd3f7;color:var(--blue)}
+  .btns button.on-ok{background:var(--green);border-color:var(--green);color:#fff}
+  .btns button.on-half{background:var(--orange);border-color:var(--orange);color:#fff}
+  .btns button.on-bad{background:var(--red);border-color:var(--red);color:#fff}
+  .btns .keybtn{margin-left:auto;border-color:#c9d6f2;background:#f8faff;color:var(--blue)}
+  .reasons{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+  .reasons button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:2px 10px;
+                  font-size:11.5px;color:var(--muted);cursor:pointer}
+  .reasons button.on{background:#fdeaea;border-color:#f2c4c0;color:var(--red);font-weight:600}
+  .ans{display:none;margin-top:9px;background:#f4f8ff;border:1px solid #dce9ff;border-radius:10px;
        padding:10px 12px;font-size:13.5px;white-space:pre-wrap;color:#1f2a3a}
   .ans.show{display:block}
   .empty{text-align:center;color:var(--muted);padding:46px 0;font-size:14px}
-  footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;text-align:center;padding:18px 0 30px}
+  footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;text-align:center;padding:16px 0 28px}
+  footer button{border:0;background:none;color:#9aa8bb;text-decoration:underline;cursor:pointer;font-size:12px}
   @media (max-width:640px){
     h1{font-size:21px}
     .bar{display:none}
-    .meta{gap:6px}
     .head{padding:11px 12px;gap:8px}
   }
 </style>
@@ -90,7 +105,7 @@
   <div class="wrap">
     <div class="brand">南邮 801 · 通信原理</div>
     <h1>真题考点分类 · 高频榜</h1>
-    <div class="sub">1998–2025 共 28 年真题，<b>只统计填空与计算题</b>（选择、判断、简答不计），按考点出现次数从高到低排序；点开任一条可按年份看原题与精解。</div>
+    <div class="sub">1998–2025 共 28 年真题，<b>只统计填空与计算题</b>；按考点出现次数排序，可像数学错题本一样逐题标「会 / 半 / 错」。</div>
     <div class="stats" id="stats"></div>
   </div>
 </header>
@@ -98,19 +113,23 @@
 <div class="wrap">
   <div class="toolbar">
     <div class="search"><input id="q" placeholder="搜考点或题干，如：匹配滤波、量化、MSK、编码"></div>
+    <div class="chips" id="stChips"></div>
     <div class="chips" id="typeChips"></div>
     <div class="chips" id="chChips"></div>
     <div class="sortbar">
       <span>排序：</span>
       <button data-sort="count" class="on">出现次数</button>
       <button data-sort="years">覆盖年数</button>
+      <button data-sort="left">未掌握最多</button>
       <span class="hit" id="hit"></span>
     </div>
   </div>
   <main id="list"></main>
 </div>
 
-<footer>数据来源：本机 801 真题逐题精解｜只统计填空与计算题（210 大题 / 337 小题）｜一空或一问计 1 次</footer>
+<footer>数据来源：本机 801 真题逐题精解｜只统计填空与计算题（210 大题 / 337 小题）｜状态存在本机浏览器 ·
+  <button id="clearState">清空我的练习记录</button>
+</footer>
 
 <script src="data/ztfl_data.js"></script>
 <script src="katex/katex.min.js"></script>
@@ -118,22 +137,48 @@
 <script>
 (function(){
   const D = window.ZTFL_DATA;
-  const state = { type:"全部", ch:"全部", sort:"count", q:"", open:new Set() };
+  const LS_KEY = 'ztfl_state_v1';
+  const REASONS = ['概念不清','公式记错','计算失误','思路错误','审题失误','没时间'];
+  const state = { type:"全部", ch:"全部", st:"全部", sort:"count", q:"", open:new Set() };
+  let S = {};
+  try { S = JSON.parse(localStorage.getItem(LS_KEY)) || {}; } catch(e){ S = {}; }
+  const save = () => { try { localStorage.setItem(LS_KEY, JSON.stringify(S)); } catch(e){} };
+  const get = (id) => S[id] || {};
+  const setS = (id, patch) => { S[id] = Object.assign({}, S[id] || {}, patch); save(); };
+
+  const ALL = [];
+  D.kps.forEach(k => k.items.forEach(it => ALL.push(it)));
 
   // ---------- 顶部统计 ----------
-  const st = document.getElementById('stats');
-  st.innerHTML = [
-    `<span class="stat"><b>${D.meta.years}</b> 年</span>`,
-    `<span class="stat"><b>${D.meta.nq}</b> 道大题</span>`,
-    `<span class="stat"><b>${D.meta.nsub}</b> 个小问/空</span>`,
-    `<span class="stat"><b>${D.meta.nkp}</b> 类考点</span>`,
-  ].join('');
+  function stats(){
+    let ok=0, half=0, bad=0;
+    ALL.forEach(it => { const s=get(it.id).s; if(s==='ok')ok++; else if(s==='half')half++; else if(s==='bad')bad++; });
+    const done = ok+half+bad, total = ALL.length;
+    const rate = done ? Math.round(ok/done*100) : 0;
+    return `<span class="stat">已练 <b>${done}</b>/${total}</span>
+      <span class="stat">不会 <b>${bad}</b></span>
+      <span class="stat">半会 <b>${half}</b></span>
+      <span class="stat">会 <b>${ok}</b></span>
+      <span class="stat">掌握率 <b>${rate}%</b></span>`;
+  }
+  function paintStats(){ document.getElementById('stats').innerHTML = stats(); }
+
+  // ---------- 状态 chips ----------
+  const ST = [['全部','全部',''],['未做','todo',''],['不会','bad','bad'],['半会','half','half'],['已会','ok','ok']];
+  const sc = document.getElementById('stChips');
+  sc.innerHTML = ST.map(([label,val,cls])=>`<span class="chip ${cls}${state.st===val?' on':''}" data-st="${val}">${label}</span>`).join('');
+  sc.addEventListener('click', e=>{
+    const el = e.target.closest('[data-st]'); if(!el) return;
+    state.st = el.dataset.st;
+    [...sc.children].forEach(c=>c.classList.toggle('on', c===el));
+    render();
+  });
 
   // ---------- 题型 chips ----------
   const types = ['全部','计算','填空'];
   const tc = document.getElementById('typeChips');
-  tc.innerHTML = types.map(t=>`<span class="chip${t===state.type?' on':''}" data-type="${t}">${t}${t==='全部'?'':' '+countByType(t)}</span>`).join('');
-  function countByType(t){ return D.kps.reduce((s,k)=>s+k.items.filter(i=>i.type===t).length,0); }
+  tc.innerHTML = types.map(t=>`<span class="chip${t===state.type?' on':''}" data-type="${t}">${t}${t==='全部'?'':' '+countType(t)}</span>`).join('');
+  function countType(t){ return ALL.filter(i=>i.type===t).length; }
   tc.addEventListener('click', e=>{
     const el = e.target.closest('[data-type]'); if(!el) return;
     state.type = el.dataset.type;
@@ -142,10 +187,9 @@
   });
 
   // ---------- 章节 chips ----------
-  const chapters = D.meta.chapters;
   const cc = document.getElementById('chChips');
   cc.innerHTML = [`<span class="chip on" data-ch="全部">全部章节</span>`]
-    .concat(chapters.map(c=>`<span class="chip" data-ch="${c.name}">${c.name}（${c.count}）</span>`)).join('');
+    .concat(D.meta.chapters.map(c=>`<span class="chip" data-ch="${c.name}">${c.name}（${c.count}）</span>`)).join('');
   cc.addEventListener('click', e=>{
     const el = e.target.closest('[data-ch]'); if(!el) return;
     state.ch = el.dataset.ch;
@@ -153,65 +197,91 @@
     render();
   });
 
-  // ---------- 搜索 ----------
-  document.getElementById('q').addEventListener('input', e=>{
-    state.q = e.target.value.trim().toLowerCase();
-    render();
-  });
-
-  // ---------- 排序 ----------
+  document.getElementById('q').addEventListener('input', e=>{ state.q = e.target.value.trim().toLowerCase(); render(); });
   document.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{
     state.sort = b.dataset.sort;
     document.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('on', x===b));
     render();
   }));
 
+  document.getElementById('clearState').addEventListener('click', ()=>{
+    if(!confirm('确定清空全部练习记录？此操作不可恢复。')) return;
+    S = {}; save(); paintStats(); render();
+  });
+
   // ---------- 过滤 ----------
+  function matchSt(it){
+    const s = get(it.id).s;
+    if(state.st==='全部') return true;
+    if(state.st==='todo') return !s;
+    return s === state.st;
+  }
   function view(){
     const out = [];
     for(const k of D.kps){
       if(state.ch!=='全部' && k.ch!==state.ch) continue;
-      let items = k.items;
-      if(state.type!=='全部') items = items.filter(i=>i.type===state.type);
+      let items = k.items.filter(it => (state.type==='全部'||it.type===state.type) && matchSt(it));
       if(!items.length) continue;
       if(state.q){
-        const hay = (k.name + ' ' + k.ch + ' ' + items.map(i=>i.stem+' '+i.ans+' '+i.t).join(' ')).toLowerCase();
+        const hay = (k.name+' '+k.ch+' '+items.map(i=>i.stem+' '+i.ans+' '+i.t).join(' ')).toLowerCase();
         if(!hay.includes(state.q)) continue;
       }
-      out.push({...k, items, count:items.length, nyears:new Set(items.map(i=>i.y)).size,
+      const ok = items.filter(i=>get(i.id).s==='ok').length;
+      const bad = items.filter(i=>get(i.id).s==='bad').length;
+      out.push({...k, items, count:items.length, ok, bad,
+                nyears:new Set(items.map(i=>i.y)).size,
                 years:[...new Set(items.map(i=>i.y))].sort((a,b)=>a-b)});
     }
-    out.sort((a,b)=> state.sort==='count' ? (b.count-a.count || b.nyears-a.nyears)
-                                          : (b.nyears-a.nyears || b.count-a.count));
+    out.sort((a,b)=>{
+      if(state.sort==='count') return b.count-a.count || b.nyears-a.nyears;
+      if(state.sort==='years') return b.nyears-a.nyears || b.count-a.count;
+      return (b.bad-a.bad) || (b.count-b.ok)-(a.count-a.ok) || b.count-a.count;
+    });
     return out;
   }
 
   // ---------- 渲染 ----------
   const list = document.getElementById('list');
   const hit = document.getElementById('hit');
+  const esc = s => String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+
+  function itemHTML(it, kidx){
+    const st = get(it.id);
+    const cls = st.s ? ' s-'+st.s : '';
+    const key = `ans-${it.id}`;
+    return `<div class="item${cls}" data-id="${esc(it.id)}">
+      <div class="ln1">
+        <span class="type ${it.type}">${it.type}</span>
+        <span>${it.y} 年</span>
+        <span class="tag gray">${esc(it.no.split('（')[0])}</span>
+        ${it.t?`<span>${esc(it.t)}</span>`:''}
+      </div>
+      <div class="stem">${esc(it.stem)}</div>
+      <div class="btns">
+        <button data-set="ok" class="${st.s==='ok'?'on-ok':''}">会</button>
+        <button data-set="half" class="${st.s==='half'?'on-half':''}">半</button>
+        <button data-set="bad" class="${st.s==='bad'?'on-bad':''}">错</button>
+        <button class="keybtn" data-key="${esc(it.id)}">看答案 ▾</button>
+      </div>
+      <div class="reasons" ${st.s==='bad'?'':'hidden'}>
+        ${REASONS.map(r=>`<button data-reason="${r}" class="${st.reason===r?'on':''}">${r}</button>`).join('')}
+      </div>
+      <div class="ans" id="${key}">${esc(it.ans||'（无精解）')}</div>
+    </div>`;
+  }
+
   function render(){
     const rows = view();
     const max = Math.max(...rows.map(r=>r.count), 1);
-    hit.textContent = `共 ${rows.length} 类考点`;
-    if(!rows.length){ list.innerHTML = '<div class="empty">没有匹配的考点，换个关键词试试</div>'; return; }
+    hit.textContent = `共 ${rows.length} 类考点 · ${rows.reduce((s,r)=>s+r.count,0)} 题`;
+    paintStats();
+    if(!rows.length){ list.innerHTML = '<div class="empty">没有匹配的题目，换个筛选条件试试</div>'; return; }
 
     list.innerHTML = rows.map((k,idx)=>{
       const open = state.open.has(k.name);
-      const yearsTxt = k.years.join(' · ');
-      const items = k.items.map(it=>`
-        <div class="item">
-          <div class="ln1">
-            <span class="type ${it.type}">${it.type}</span>
-            <span>${it.y} 年</span>
-            <span class="tag gray">${it.no.split('（')[0]}</span>
-            ${it.t?`<span>${esc(it.t)}</span>`:''}
-          </div>
-          <div class="stem">${esc(it.stem)}</div>
-          <button class="ansbtn" data-ans="${idx}-${it.id}">看答案 ▾</button>
-          <div class="ans" id="ans-${idx}-${it.id}">${esc(it.ans || '（无精解）')}</div>
-        </div>`).join('');
-
-      return `<div class="row ${open?'open':''}" data-row="${esc(k.name)}">
+      const done = k.ok + k.bad;
+      const items = k.items.map((it,i)=>itemHTML(it, i)).join('');
+      return `<div class="row ${open?'open':''}">
         <div class="head" data-toggle="${esc(k.name)}">
           <div class="rank ${idx<3?'top'+(idx+1):''}">${idx+1}</div>
           <div>
@@ -219,17 +289,18 @@
             <div class="ln1" style="margin-top:3px">
               <span class="tag">${esc(k.ch)}</span>
               <span class="tag gray">覆盖 ${k.nyears} 年</span>
+              ${k.bad?`<span class="tag bad">不会 ${k.bad}</span>`:''}
+              ${k.ok?`<span class="tag ok">已会 ${k.ok}</span>`:''}
             </div>
           </div>
           <div class="meta">
             <div class="bar"><i style="width:${Math.round(k.count/max*100)}%"></i></div>
-            <div class="cnt">${k.count}</div>
-            <div style="font-size:12px">次</div>
+            <div class="cnt">${k.count}</div><div style="font-size:12px">题</div>
           </div>
         </div>
         <div class="body">
-          <div class="ygroup"><h4>出现年份</h4><div style="font-size:12.5px;color:#5b6b80">${yearsTxt}</div></div>
-          <div class="ygroup"><h4>原题与精解（${k.items.length}）</h4>${items}</div>
+          <div class="ygroup"><h4>出现年份</h4><div style="font-size:12.5px;color:#5b6b80">${k.years.join(' · ')}</div></div>
+          <div class="ygroup"><h4>原题（${k.items.length}）</h4>${items}</div>
         </div>
       </div>`;
     }).join('');
@@ -242,28 +313,57 @@
     }
   }
 
-  function esc(s){
-    return String(s==null?'':s)
-      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
-      .replace(/"/g,'&quot;');
-  }
-
   // ---------- 交互 ----------
   list.addEventListener('click', e=>{
     const t = e.target.closest('[data-toggle]');
     if(t){
       const name = t.dataset.toggle;
       state.open.has(name) ? state.open.delete(name) : state.open.add(name);
-      const row = t.closest('.row');
-      row.classList.toggle('open');
+      t.closest('.row').classList.toggle('open');
       return;
     }
-    const a = e.target.closest('[data-ans]');
-    if(a){
-      const box = document.getElementById('ans-'+a.dataset.ans);
+    const setBtn = e.target.closest('[data-set]');
+    if(setBtn){
+      const item = setBtn.closest('.item');
+      const id = item.dataset.id;
+      const val = setBtn.dataset.set;
+      const cur = get(id);
+      const next = cur.s === val ? undefined : val;
+      setS(id, {s: next});
+      if(!next) delete S[id].s;
+      // 刷新本题 UI
+      item.className = 'item' + (next ? ' s-'+next : '');
+      item.querySelectorAll('[data-set]').forEach(b=>{
+        b.classList.remove('on-ok','on-half','on-bad');
+        if(b.dataset.set===next) b.classList.add('on-'+next);
+      });
+      const rs = item.querySelector('.reasons');
+      if(rs) rs.hidden = next!=='bad';
+      const y = window.scrollY;
+      paintStats();
+      render();
+      window.scrollTo(0, y);
+      return;
+    }
+    const rBtn = e.target.closest('[data-reason]');
+    if(rBtn){
+      const item = rBtn.closest('.item');
+      const id = item.dataset.id;
+      const cur = get(id);
+      const r = rBtn.dataset.reason;
+      setS(id, {reason: cur.reason === r ? '' : r});
+      item.querySelectorAll('[data-reason]').forEach(b=>b.classList.toggle('on', b.dataset.reason !== cur.reason && b===rBtn));
+      return;
+    }
+    const kBtn = e.target.closest('[data-key]');
+    if(kBtn){
+      const box = document.getElementById('ans-'+kBtn.dataset.key);
       if(!box) return;
       box.classList.toggle('show');
-      a.textContent = box.classList.contains('show') ? '收起 ▴' : '看答案 ▾';
+      kBtn.textContent = box.classList.contains('show') ? '收起 ▴' : '看答案 ▾';
+      if(box.classList.contains('show') && window.renderMathInElement){
+        renderMathInElement(box, {delimiters:[{left:'$',right:'$',display:false},{left:'$$',right:'$$',display:true}], throwOnError:false});
+      }
     }
   });
 
