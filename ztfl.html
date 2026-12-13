@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>南邮 801 真题考点分类 · 高频榜（1998–2025）</title>
+<link rel="stylesheet" href="katex/katex.min.css">
+<style>
+  :root{
+    --blue:#1c5bd8; --blue-d:#1546a8; --ink:#1f2a3a; --muted:#6b7a90;
+    --bg:#f4f7fc; --card:#fff; --line:#e3eaf5; --soft:#eef4ff;
+    --warm:#b45309; --green:#0e7a5f;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:-apple-system,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+       line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+  header{background:linear-gradient(135deg,#1c5bd8,#2f7be8 60%,#41a0f2);color:#fff;padding:26px 0 22px}
+  .brand{font-size:13px;letter-spacing:.14em;opacity:.9}
+  h1{margin:6px 0 10px;font-size:26px;letter-spacing:.02em}
+  .sub{font-size:13.5px;opacity:.92}
+  .stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .stat{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+        border-radius:999px;padding:4px 12px;font-size:12.5px}
+  .stat b{font-size:14px}
+  .toolbar{background:var(--card);border:1px solid var(--line);border-radius:14px;
+           padding:14px;margin:-18px 0 18px;box-shadow:0 10px 26px rgba(28,91,216,.08);position:relative}
+  .search{display:flex;gap:8px}
+  .search input{flex:1;border:1px solid var(--line);background:#fbfdff;border-radius:10px;
+                padding:10px 12px;font-size:14px;outline:none}
+  .search input:focus{border-color:#a9c6f5;box-shadow:0 0 0 3px #e8f1ff}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .chip{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+        padding:4px 11px;font-size:12.5px;cursor:pointer;user-select:none}
+  .chip:hover{border-color:#bcd3f7;color:var(--blue)}
+  .chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+  .sortbar{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12.5px;color:var(--muted)}
+  .sortbar button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:4px 10px;
+                  cursor:pointer;color:var(--muted);font-size:12.5px}
+  .sortbar button.on{background:var(--soft);border-color:#c7dcff;color:var(--blue);font-weight:600}
+  .hit{margin-left:auto}
+  main{padding-bottom:60px}
+  .row{background:var(--card);border:1px solid var(--line);border-radius:13px;margin-bottom:10px;
+       overflow:hidden;transition:box-shadow .15s}
+  .row:hover{box-shadow:0 6px 18px rgba(28,91,216,.07)}
+  .head{display:flex;align-items:center;gap:12px;padding:13px 15px;cursor:pointer}
+  .rank{width:30px;text-align:right;color:#9fb0c8;font-size:13px;font-variant-numeric:tabular-nums}
+  .rank.top1{color:#d97706;font-weight:700}
+  .rank.top2{color:#b45309}
+  .rank.top3{color:#a16207}
+  .name{font-weight:600;font-size:15px}
+  .tag{font-size:11px;color:var(--blue);background:var(--soft);border-radius:6px;padding:2px 7px;white-space:nowrap}
+  .tag.gray{color:var(--muted);background:#f3f6fb}
+  .meta{margin-left:auto;display:flex;align-items:center;gap:10px;color:var(--muted);font-size:12.5px;white-space:nowrap}
+  .bar{width:110px;height:7px;border-radius:4px;background:#eef2f9;overflow:hidden}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,#4c8df5,#1c5bd8);border-radius:4px}
+  .cnt{font-weight:700;color:var(--blue);font-size:14px;min-width:34px;text-align:right}
+  .body{display:none;border-top:1px dashed var(--line);padding:6px 15px 14px;background:#fcfdff}
+  .row.open .body{display:block}
+  .ygroup{margin-top:12px}
+  .ygroup h4{margin:0 0 6px;font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:.04em}
+  .item{border-left:3px solid #d6e4fb;padding:6px 0 6px 11px;margin:6px 0}
+  .item .ln1{font-size:12px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .type{font-size:11px;border-radius:5px;padding:1px 6px;border:1px solid var(--line);color:var(--muted)}
+  .type.计算{border-color:#d9c6f5;color:#7c3aed}
+  .type.填空{border-color:#bfe0d3;color:#0e7a5f}
+  .type.选择{border-color:#c7d8f7;color:#1c5bd8}
+  .type.判断{border-color:#f3d9b5;color:#b45309}
+  .type.简答{border-color:#f0c9c9;color:#b91c1c}
+  .stem{font-size:14px;margin:4px 0 2px;color:#26313f}
+  .ansbtn{font-size:12px;color:var(--blue);cursor:pointer;background:none;border:0;padding:2px 0}
+  .ansbtn:hover{text-decoration:underline}
+  .ans{display:none;margin-top:8px;background:#f4f8ff;border:1px solid #dce9ff;border-radius:10px;
+       padding:10px 12px;font-size:13.5px;white-space:pre-wrap;color:#1f2a3a}
+  .ans.show{display:block}
+  .empty{text-align:center;color:var(--muted);padding:46px 0;font-size:14px}
+  footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;text-align:center;padding:18px 0 30px}
+  @media (max-width:640px){
+    h1{font-size:21px}
+    .bar{display:none}
+    .meta{gap:6px}
+    .head{padding:11px 12px;gap:8px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">南邮 801 · 通信原理</div>
+    <h1>真题考点分类 · 高频榜</h1>
+    <div class="sub">1998–2025 共 28 年真题，按「考点出现的次数」从高到低排序；点开任一条，可按年份看原题与精解。</div>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="toolbar">
+    <div class="search"><input id="q" placeholder="搜考点或题干，如：匹配滤波、量化、MSK、编码"></div>
+    <div class="chips" id="typeChips"></div>
+    <div class="chips" id="chChips"></div>
+    <div class="sortbar">
+      <span>排序：</span>
+      <button data-sort="count" class="on">出现次数</button>
+      <button data-sort="years">覆盖年数</button>
+      <span class="hit" id="hit"></span>
+    </div>
+  </div>
+  <main id="list"></main>
+</div>
+
+<footer>数据来源：本机 801 真题逐题精解（251 大题 / 722 小题）＋ 知识点标注｜一空或一问计 1 次</footer>
+
+<script src="data/ztfl_data.js"></script>
+<script src="katex/katex.min.js"></script>
+<script src="katex/auto-render.min.js"></script>
+<script>
+(function(){
+  const D = window.ZTFL_DATA;
+  const state = { type:"全部", ch:"全部", sort:"count", q:"", open:new Set() };
+
+  // ---------- 顶部统计 ----------
+  const st = document.getElementById('stats');
+  st.innerHTML = [
+    `<span class="stat"><b>${D.meta.years}</b> 年</span>`,
+    `<span class="stat"><b>${D.meta.nq}</b> 道大题</span>`,
+    `<span class="stat"><b>${D.meta.nsub}</b> 个小问/空</span>`,
+    `<span class="stat"><b>${D.meta.nkp}</b> 类考点</span>`,
+  ].join('');
+
+  // ---------- 题型 chips ----------
+  const types = ['全部','计算','填空','选择','判断','简答'];
+  const tc = document.getElementById('typeChips');
+  tc.innerHTML = types.map(t=>`<span class="chip${t===state.type?' on':''}" data-type="${t}">${t}${t==='全部'?'':' '+countByType(t)}</span>`).join('');
+  function countByType(t){ return D.kps.reduce((s,k)=>s+k.items.filter(i=>i.type===t).length,0); }
+  tc.addEventListener('click', e=>{
+    const el = e.target.closest('[data-type]'); if(!el) return;
+    state.type = el.dataset.type;
+    [...tc.children].forEach(c=>c.classList.toggle('on', c===el));
+    render();
+  });
+
+  // ---------- 章节 chips ----------
+  const chapters = D.meta.chapters;
+  const cc = document.getElementById('chChips');
+  cc.innerHTML = [`<span class="chip on" data-ch="全部">全部章节</span>`]
+    .concat(chapters.map(c=>`<span class="chip" data-ch="${c.name}">${c.name}（${c.count}）</span>`)).join('');
+  cc.addEventListener('click', e=>{
+    const el = e.target.closest('[data-ch]'); if(!el) return;
+    state.ch = el.dataset.ch;
+    [...cc.children].forEach(c=>c.classList.toggle('on', c===el));
+    render();
+  });
+
+  // ---------- 搜索 ----------
+  document.getElementById('q').addEventListener('input', e=>{
+    state.q = e.target.value.trim().toLowerCase();
+    render();
+  });
+
+  // ---------- 排序 ----------
+  document.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{
+    state.sort = b.dataset.sort;
+    document.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('on', x===b));
+    render();
+  }));
+
+  // ---------- 过滤 ----------
+  function view(){
+    const out = [];
+    for(const k of D.kps){
+      if(state.ch!=='全部' && k.ch!==state.ch) continue;
+      let items = k.items;
+      if(state.type!=='全部') items = items.filter(i=>i.type===state.type);
+      if(!items.length) continue;
+      if(state.q){
+        const hay = (k.name + ' ' + k.ch + ' ' + items.map(i=>i.stem+' '+i.ans+' '+i.t).join(' ')).toLowerCase();
+        if(!hay.includes(state.q)) continue;
+      }
+      out.push({...k, items, count:items.length, nyears:new Set(items.map(i=>i.y)).size,
+                years:[...new Set(items.map(i=>i.y))].sort((a,b)=>a-b)});
+    }
+    out.sort((a,b)=> state.sort==='count' ? (b.count-a.count || b.nyears-a.nyears)
+                                          : (b.nyears-a.nyears || b.count-a.count));
+    return out;
+  }
+
+  // ---------- 渲染 ----------
+  const list = document.getElementById('list');
+  const hit = document.getElementById('hit');
+  function render(){
+    const rows = view();
+    const max = Math.max(...rows.map(r=>r.count), 1);
+    hit.textContent = `共 ${rows.length} 类考点`;
+    if(!rows.length){ list.innerHTML = '<div class="empty">没有匹配的考点，换个关键词试试</div>'; return; }
+
+    list.innerHTML = rows.map((k,idx)=>{
+      const open = state.open.has(k.name);
+      const yearsTxt = k.years.join(' · ');
+      const items = k.items.map(it=>`
+        <div class="item">
+          <div class="ln1">
+            <span class="type ${it.type}">${it.type}</span>
+            <span>${it.y} 年</span>
+            <span class="tag gray">${it.no.split('（')[0]}</span>
+            ${it.t?`<span>${esc(it.t)}</span>`:''}
+          </div>
+          <div class="stem">${esc(it.stem)}</div>
+          <button class="ansbtn" data-ans="${idx}-${it.id}">看答案 ▾</button>
+          <div class="ans" id="ans-${idx}-${it.id}">${esc(it.ans || '（无精解）')}</div>
+        </div>`).join('');
+
+      return `<div class="row ${open?'open':''}" data-row="${esc(k.name)}">
+        <div class="head" data-toggle="${esc(k.name)}">
+          <div class="rank ${idx<3?'top'+(idx+1):''}">${idx+1}</div>
+          <div>
+            <div class="name">${esc(k.name)}</div>
+            <div class="ln1" style="margin-top:3px">
+              <span class="tag">${esc(k.ch)}</span>
+              <span class="tag gray">覆盖 ${k.nyears} 年</span>
+            </div>
+          </div>
+          <div class="meta">
+            <div class="bar"><i style="width:${Math.round(k.count/max*100)}%"></i></div>
+            <div class="cnt">${k.count}</div>
+            <div style="font-size:12px">次</div>
+          </div>
+        </div>
+        <div class="body">
+          <div class="ygroup"><h4>出现年份</h4><div style="font-size:12.5px;color:#5b6b80">${yearsTxt}</div></div>
+          <div class="ygroup"><h4>原题与精解（${k.items.length}）</h4>${items}</div>
+        </div>
+      </div>`;
+    }).join('');
+
+    if(window.renderMathInElement){
+      renderMathInElement(list, {delimiters:[
+        {left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false},
+        {left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}
+      ], throwOnError:false});
+    }
+  }
+
+  function esc(s){
+    return String(s==null?'':s)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+      .replace(/"/g,'&quot;');
+  }
+
+  // ---------- 交互 ----------
+  list.addEventListener('click', e=>{
+    const t = e.target.closest('[data-toggle]');
+    if(t){
+      const name = t.dataset.toggle;
+      state.open.has(name) ? state.open.delete(name) : state.open.add(name);
+      const row = t.closest('.row');
+      row.classList.toggle('open');
+      return;
+    }
+    const a = e.target.closest('[data-ans]');
+    if(a){
+      const box = document.getElementById('ans-'+a.dataset.ans);
+      if(!box) return;
+      box.classList.toggle('show');
+      a.textContent = box.classList.contains('show') ? '收起 ▴' : '看答案 ▾';
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
