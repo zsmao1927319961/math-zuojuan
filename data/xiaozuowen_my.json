@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 19,
+  "version": 20,
   "updated": "2026-12-07",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "网站只保留南山精简模板5张（第一段、第二段三分法、第三段）；旧49张已存档到 workspace/xiaozuowen_old_cards_archive.json，不在网站显示。"
+  "note": "南山第二段讲观点细分为推荐/建议/申请三张卡；小作文共7张。"
  },
  "sents": [
   {
@@ -30,15 +30,37 @@
    "tips": "【核心信息】a campus lecture on Chinese culture / a charity sale / an online meeting；【时间】on Sunday, Dec 20th / at 3 p.m. next Friday；【地点】in the student activity center / online；【环节一】an opening ceremony / a keynote speech / a brief introduction；【环节二】a group discussion / a Q&A session / a workshop；【直接收获】learn about Chinese culture / improve communication skills / meet like-minded people."
   },
   {
-   "id": "ns-p2-view",
+   "id": "ns-p2-view-rec",
    "cat": "ns",
    "grp": "第二段 · 南山三分法",
-   "slot": "南山 · 第二段 讲观点（推荐/建议/申请）",
+   "slot": "南山 · 第二段 讲观点 · 推荐",
    "lvl": 1,
-   "en": "<span class='tpl'>Among the available options,</span> <span class='blank'>对象</span> <span class='tpl'>would be particularly suitable for</span> <span class='blank'>对象或目的</span><span class='tpl'>. It closely matches the need for</span> <span class='blank'>需求</span><span class='tpl'>. More importantly,</span> <span class='blank'>独特优势</span><span class='tpl'>, which will help</span> <span class='blank'>受益者</span> <span class='blank'>实际结果</span><span class='tpl'>.</span>",
-   "zh": "在现有选择中，【对象】特别适合【对象或目的】。它非常契合对【需求】的需要。更重要的是，【独特优势】将帮助【受益者】【实际结果】。",
-   "meta": "推荐/建议/申请通用。推荐首句用 Among the available options；建议用 A practical approach would be to...；申请用 I believe my experience in...。后两句按主语微调。",
-   "tips": "推荐首句：Among the available options, 【对象】 would be particularly suitable for 【对象或目的】. 建议首句：A practical approach would be to 【具体建议】. 申请首句：I believe my experience in 【领域】 makes me well suited to 【职位或任务】. 第二句：It / This / My experience closely matches your need for 【需求】. 第三句：More importantly, 【优势】, which will help 【受益者】 【实际结果】."
+   "en": "<span class='tpl'>Among the available options,</span> <span class='blank'>对象</span> <span class='tpl'>would be particularly suitable for</span> <span class='blank'>对象或目的</span><span class='tpl'>. It closely matches your need for</span> <span class='blank'>需求</span><span class='tpl'>. More importantly,</span> <span class='blank'>独特优势</span><span class='tpl'>, which will help</span> <span class='blank'>受益者</span> <span class='blank'>实际结果</span><span class='tpl'>.</span>",
+   "zh": "在现有选择中，【对象】特别适合【对象或目的】。它非常契合你对【需求】的需要。更重要的是，【独特优势】将帮助【受益者】【实际结果】。",
+   "meta": "讲观点·推荐：适合推荐书、电影、课程、活动、景点。",
+   "tips": "【对象】this book / the art exhibition / the online course / the lecture；【对象或目的】your Chinese class / your presentation / your research；【需求】practical knowledge / cultural experience / reliable information；【独特优势】its clear structure / rich cultural content / hands-on design；【受益者】you / students / beginners；【实际结果】broaden your horizons / improve efficiency / understand Chinese culture."
+  },
+  {
+   "id": "ns-p2-view-sug",
+   "cat": "ns",
+   "grp": "第二段 · 南山三分法",
+   "slot": "南山 · 第二段 讲观点 · 建议",
+   "lvl": 1,
+   "en": "<span class='tpl'>A practical approach would be to</span> <span class='blank'>具体建议</span><span class='tpl'>. This closely matches your need for</span> <span class='blank'>需求</span><span class='tpl'>. More importantly,</span> <span class='blank'>优势</span><span class='tpl'>, which will help</span> <span class='blank'>受益者</span> <span class='blank'>实际结果</span><span class='tpl'>.</span>",
+   "zh": "一种切实可行的办法是【具体建议】。这非常契合你对【需求】的需要。更重要的是，【优势】将帮助【受益者】【实际结果】。",
+   "meta": "讲观点·建议：适合给朋友/机构提建议；首句不写 Among the available options。",
+   "tips": "【具体建议】join the campus English club / take online courses / read one chapter a day；【需求】regular speaking practice / reliable information / time management；【优势】easy to carry out / low cost / flexible schedule；【受益者】you / students / beginners；【实际结果】improve fluency / save time / build confidence."
+  },
+  {
+   "id": "ns-p2-view-app",
+   "cat": "ns",
+   "grp": "第二段 · 南山三分法",
+   "slot": "南山 · 第二段 讲观点 · 申请",
+   "lvl": 1,
+   "en": "<span class='tpl'>I believe my experience in</span> <span class='blank'>领域</span> <span class='tpl'>makes me well suited to</span> <span class='blank'>职位或任务</span><span class='tpl'>. My experience closely matches your need for</span> <span class='blank'>需求</span><span class='tpl'>. More importantly,</span> <span class='blank'>优势</span><span class='tpl'>, which will help</span> <span class='blank'>机构/受益者</span> <span class='blank'>实际结果</span><span class='tpl'>.</span>",
+   "zh": "我相信我在【领域】的经历使我非常适合【职位或任务】。我的经历非常契合你对【需求】的需要。更重要的是，【优势】将帮助【机构/受益者】【实际结果】。",
+   "meta": "讲观点·申请：适合申请职位、志愿者、项目、奖学金；第二句用 My experience。",
+   "tips": "【领域】teaching / event planning / volunteering / research；【职位或任务】the volunteer teacher position / the coordinator role / the exchange program；【需求】someone with organizational skills / a responsible team player；【优势】my patience / my communication skills / my sense of responsibility；【机构/受益者】your team / the program / the students；【实际结果】run smoothly / organize activities efficiently / contribute to the project. 具体经历：I have worked as a teaching assistant / organized three campus charity sales."
   },
   {
    "id": "ns-p2-problem",
