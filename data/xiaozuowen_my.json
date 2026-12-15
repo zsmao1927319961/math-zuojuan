@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 18,
+  "version": 19,
   "updated": "2026-12-07",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
@@ -33,12 +33,12 @@
    "id": "ns-p2-view",
    "cat": "ns",
    "grp": "第二段 · 南山三分法",
-   "slot": "南山 · 第二段 讲观点",
+   "slot": "南山 · 第二段 讲观点（推荐/建议/申请）",
    "lvl": 1,
    "en": "<span class='tpl'>Among the available options,</span> <span class='blank'>对象</span> <span class='tpl'>would be particularly suitable for</span> <span class='blank'>对象或目的</span><span class='tpl'>. It closely matches the need for</span> <span class='blank'>需求</span><span class='tpl'>. More importantly,</span> <span class='blank'>独特优势</span><span class='tpl'>, which will help</span> <span class='blank'>受益者</span> <span class='blank'>实际结果</span><span class='tpl'>.</span>",
    "zh": "在现有选择中，【对象】特别适合【对象或目的】。它非常契合对【需求】的需要。更重要的是，【独特优势】将帮助【受益者】【实际结果】。",
-   "meta": "讲观点：适用于推荐、建议、申请、选择说明；投诉/道歉不用。",
-   "tips": "【对象】this book / the art exhibition / the online course / the lecture；【对象或目的】your Chinese class / your presentation / your research；【需求】practical knowledge / cultural experience / reliable information；【独特优势】its clear structure / rich cultural content / hands-on design；【受益者】you / students / beginners；【实际结果】broaden your horizons / improve efficiency / understand Chinese culture."
+   "meta": "推荐/建议/申请通用。推荐首句用 Among the available options；建议用 A practical approach would be to...；申请用 I believe my experience in...。后两句按主语微调。",
+   "tips": "推荐首句：Among the available options, 【对象】 would be particularly suitable for 【对象或目的】. 建议首句：A practical approach would be to 【具体建议】. 申请首句：I believe my experience in 【领域】 makes me well suited to 【职位或任务】. 第二句：It / This / My experience closely matches your need for 【需求】. 第三句：More importantly, 【优势】, which will help 【受益者】 【实际结果】."
   },
   {
    "id": "ns-p2-problem",
