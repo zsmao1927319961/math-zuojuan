@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 16,
+  "version": 17,
   "updated": "2026-12-07",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "工具区表格已并入对应分区：目的动词配第2句、名词配过渡、活动/地点配句3、流程配句14/15、能力配句28。句14/15已改成句6同款：红槽=考场填的内容，🧩=槽位词组升级。"
+  "note": "已接入南山精简模板：第一段背景+目的、第二段讲事情/讲观点/解决问题三支、第三段收尾；槽位词表写在每张卡 tips。"
  },
  "sents": [
   {
@@ -71,6 +71,17 @@
    "en": "<table class='sltab'><colgroup><col style='width:18%'><col style='width:52%'><col style='width:30%'></colgroup><thead><tr><th>场景</th><th>动词短语</th><th>中文</th></tr></thead><tbody><tr><td class='k'>感谢</td><td class='p'>express my gratitude for / thank you for</td><td>感谢</td></tr><tr><td class='k'>道歉</td><td class='p'>apologize for</td><td>道歉</td></tr><tr><td class='k'>建议</td><td class='p'>suggest / make suggestions about</td><td>建议</td></tr><tr><td class='k'>投诉</td><td class='p'>complain about / express my dissatisfaction with</td><td>投诉</td></tr><tr><td class='k'>邀请</td><td class='p'>invite you to</td><td>邀请</td></tr><tr><td class='k'>通知</td><td class='p'>inform you that / notify you of</td><td>通知</td></tr><tr><td class='k'>询问</td><td class='p'>inquire about</td><td>询问</td></tr><tr><td class='k'>回复</td><td class='p'>reply to your email / answer your questions</td><td>回复</td></tr><tr><td class='k'>介绍/分享</td><td class='p'>tell you more about / share my thoughts about</td><td>介绍/分享</td></tr><tr><td class='k'>推荐</td><td class='p'>recommend ... to you</td><td>推荐</td></tr><tr><td class='k'>计划/安排</td><td class='p'>provide further details about the plan</td><td>计划/安排</td></tr><tr><td class='k'>申请</td><td class='p'>apply for</td><td>申请</td></tr><tr><td class='k'>请求</td><td class='p'>request your assistance</td><td>请求</td></tr><tr><td class='k'>提醒</td><td class='p'>remind you that</td><td>提醒</td></tr><tr><td class='k'>呼吁</td><td class='p'>call on everyone to / appeal to the public to</td><td>呼吁</td></tr></tbody></table>",
    "zh": "第2句只换这一列动词；介词别错。",
    "meta": "眼熟 8 个：congratulate you on / praise / seek your advice on / accept or decline your invitation / confirm our appointment / summarize the main points / highlight the importance / offer my support。放弃 3 个：condolence 慰问、resign 辞职、scholarship 申奖（apply for 已覆盖）。"
+  },
+  {
+   "id": "ns-p1",
+   "cat": "ns",
+   "grp": "第一段 · 南山模板",
+   "slot": "南山 · 第一段 背景+目的",
+   "lvl": 1,
+   "en": "<span class='tpl'>I am writing with regard to</span> <span class='blank'>事项</span><span class='tpl'>. The purpose of this letter is to</span> <span class='blank'>核心任务</span><span class='tpl'>.</span>",
+   "zh": "我就【事项】写信。本信的目的是【核心任务】。",
+   "meta": "南山模板第一段：背景 + 目的。回复信可在句首加 Thanks for your email.",
+   "tips": "【事项】a campus lecture / a book recommendation / a delayed delivery / an invitation；【核心任务】accept an invitation / recommend a book / make a suggestion / complain about a product / apologize for the delay / apply for a position."
   },
   {
    "id": "x-p2-1",
@@ -407,6 +418,39 @@
    "meta": "not only...but also...；draw inspiration from 从……汲取灵感。"
   },
   {
+   "id": "ns-p2-story",
+   "cat": "ns",
+   "grp": "第二段 · 南山三分法",
+   "slot": "南山 · 第二段 讲事情",
+   "lvl": 1,
+   "en": "<span class='tpl'>To be specific,</span> <span class='blank'>核心信息</span><span class='tpl'>.</span> <span class='blank'>事项</span> <span class='tpl'>is scheduled for</span> <span class='blank'>时间</span> <span class='tpl'>at</span> <span class='blank'>地点</span><span class='tpl'>. It will begin with</span> <span class='blank'>环节一</span><span class='tpl'>, followed by</span> <span class='blank'>环节二</span><span class='tpl'>. By taking part, you will be able to</span> <span class='blank'>直接收获</span><span class='tpl'>.</span>",
+   "zh": "具体来说，【核心信息】。【事项】定于【时间】在【地点】举行。活动将以【环节一】开始，随后是【环节二】。参加后你将能够【直接收获】。",
+   "meta": "讲事情：适用于邀请、介绍、答复、活动安排；没有活动的信不要用。",
+   "tips": "【核心信息】a campus lecture on Chinese culture / a charity sale / an online meeting；【时间】on Sunday, Dec 20th / at 3 p.m. next Friday；【地点】in the student activity center / online；【环节一】an opening ceremony / a keynote speech / a brief introduction；【环节二】a group discussion / a Q&A session / a workshop；【直接收获】learn about Chinese culture / improve communication skills / meet like-minded people."
+  },
+  {
+   "id": "ns-p2-view",
+   "cat": "ns",
+   "grp": "第二段 · 南山三分法",
+   "slot": "南山 · 第二段 讲观点",
+   "lvl": 1,
+   "en": "<span class='tpl'>Among the available options,</span> <span class='blank'>对象</span> <span class='tpl'>would be particularly suitable for</span> <span class='blank'>对象或目的</span><span class='tpl'>. It closely matches the need for</span> <span class='blank'>需求</span><span class='tpl'>. More importantly,</span> <span class='blank'>独特优势</span><span class='tpl'>, which will help</span> <span class='blank'>受益者</span> <span class='blank'>实际结果</span><span class='tpl'>.</span>",
+   "zh": "在现有选择中，【对象】特别适合【对象或目的】。它非常契合对【需求】的需要。更重要的是，【独特优势】将帮助【受益者】【实际结果】。",
+   "meta": "讲观点：适用于推荐、建议、申请、选择说明；投诉/道歉不用。",
+   "tips": "【对象】this book / the art exhibition / the online course / the lecture；【对象或目的】your Chinese class / your presentation / your research；【需求】practical knowledge / cultural experience / reliable information；【独特优势】its clear structure / rich cultural content / hands-on design；【受益者】you / students / beginners；【实际结果】broaden your horizons / improve efficiency / understand Chinese culture."
+  },
+  {
+   "id": "ns-p2-problem",
+   "cat": "ns",
+   "grp": "第二段 · 南山三分法",
+   "slot": "南山 · 第二段 解决问题",
+   "lvl": 1,
+   "en": "<span class='tpl'>I am afraid that</span> <span class='blank'>问题</span><span class='tpl'>. This resulted from</span> <span class='blank'>原因</span> <span class='tpl'>and has affected</span> <span class='blank'>影响</span><span class='tpl'>. To make up for the inconvenience, I will</span> <span class='blank'>补救行动</span> <span class='tpl'>by</span> <span class='blank'>期限</span><span class='tpl'>. I would appreciate it if you could</span> <span class='blank'>请求</span><span class='tpl'>.</span>",
+   "zh": "恐怕【问题】。这源于【原因】，并影响了【影响】。为了弥补不便，我将在【期限】前【补救行动】。如果您能【请求】，我将不胜感激。",
+   "meta": "解决问题：适用于道歉、投诉、求助、情况说明；投诉可把 I am afraid that 换 Unfortunately / The main problem is that。",
+   "tips": "【问题】a delay in delivery / damage to the product / a change in the schedule；【原因】a sudden traffic jam / a technical problem / my carelessness；【影响】my presentation / our plan / the event；【补救行动】reschedule the meeting / send a replacement / provide a full refund；【期限】this Friday / the end of this week；【请求】confirm the new time / arrange a replacement / look into the matter."
+  },
+  {
    "id": "x-p3-1a",
    "cat": "p3",
    "grp": "第三段",
@@ -460,6 +504,17 @@
    "zh": "非常感谢您的及时回复。",
    "meta": "prompt 及时的；highly appreciated 非常感谢。",
    "tips": "备选：I would be grateful if you could reply at your earliest convenience. / I am looking forward to hearing from you soon."
+  },
+  {
+   "id": "ns-p3",
+   "cat": "ns",
+   "grp": "第三段 · 南山模板",
+   "slot": "南山 · 第三段 收尾",
+   "lvl": 1,
+   "en": "<span class='tpl'>Thank you for</span> <span class='blank'>considering my request / your understanding / your help</span><span class='tpl'>. I</span> <span class='blank'>look forward to your reply / hope the information will be useful / wish you every success</span><span class='tpl'>.</span>",
+   "zh": "感谢您【考虑我的请求/理解/帮助】。我【期待您的回复/希望以上信息有用/祝您一切顺利】。",
+   "meta": "南山模板第三段：态度/感谢 + 期待回信；通知不用这套。",
+   "tips": "第一个空三选一：considering my request（申请/求助）/ your understanding（道歉）/ your help（感谢）；第二个空三选一：look forward to your reply（申请/求助）/ hope the information will be useful（介绍/建议）/ wish you every success（祝贺/感谢）。"
   },
   {
    "id": "x-p3-3-suggestion",
