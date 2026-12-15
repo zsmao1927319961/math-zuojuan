@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": 20,
+  "version": 21,
   "updated": "2026-12-07",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
-  "note": "南山第二段讲观点细分为推荐/建议/申请三张卡；小作文共7张。"
+  "note": "南山小作文8张：增加第三段信息/建议类结尾（find ... helpful + contact me）。"
  },
  "sents": [
   {
@@ -83,6 +83,17 @@
    "zh": "感谢您【考虑我的请求/理解/帮助】。我【期待您的回复/希望以上信息有用/祝您一切顺利】。",
    "meta": "南山模板第三段：态度/感谢 + 期待回信；通知不用这套。",
    "tips": "第一个空三选一：considering my request（申请/求助）/ your understanding（道歉）/ your help（感谢）；第二个空三选一：look forward to your reply（申请/求助）/ hope the information will be useful（介绍/建议）/ wish you every success（祝贺/感谢）。"
+  },
+  {
+   "id": "ns-p3-info",
+   "cat": "ns",
+   "grp": "第三段 · 南山模板",
+   "slot": "南山 · 第三段 结尾（信息/建议类）",
+   "lvl": 1,
+   "en": "<span class='tpl'>I hope you will find</span> <span class='blank'>the information</span> <span class='tpl'>and the proposals above helpful. Please do not hesitate to contact me if you require any further information.</span>",
+   "zh": "希望以上信息和建议对你有帮助。如需更多信息，请随时联系我。",
+   "meta": "信息/建议类结尾：适合建议信、推荐信、答复信、介绍信；申请/道歉/投诉/邀请/感谢不用。",
+   "tips": "【】the information / the suggestions；推荐信把 proposals 换 recommendations；只给信息时删 and the proposals above；朋友信 require 可换 need。"
   }
  ]
 }
