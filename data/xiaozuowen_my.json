@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 23,
+  "version": 24,
   "updated": "2026-12-07",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
@@ -24,10 +24,20 @@
    "grp": "第二段 · 南山三分法",
    "slot": "南山 · 第二段 讲事情",
    "lvl": 1,
-   "en": "<span class='tpl'>To be specific,</span> <span class='blank'>核心信息</span><span class='tpl'>.</span> <span class='blank'>事项</span> <span class='tpl'>is scheduled for</span> <span class='blank'>时间</span> <span class='tpl'>at</span> <span class='blank'>地点</span><span class='tpl'>. It will begin with</span> <span class='blank'>环节一</span><span class='tpl'>, followed by</span> <span class='blank'>环节二</span><span class='tpl'>. By taking part, you will be able to</span> <span class='blank'>直接收获</span><span class='tpl'>.</span>",
+   "en": "<span class='tpl'>To be specific,</span> <span class='blank'>核心信息</span><span class='tpl'>.</span> <span class='blank'>事项</span> <span class='tpl'>is scheduled to take place at</span> <span class='blank'>时间</span> <span class='tpl'>at</span> <span class='blank'>地点</span><span class='tpl'>. It will begin with</span> <span class='blank'>环节一</span><span class='tpl'>, followed by</span> <span class='blank'>环节二</span><span class='tpl'>. By taking part, you will be able to</span> <span class='blank'>直接收获</span><span class='tpl'>.</span>",
    "zh": "具体来说，【核心信息】。【事项】定于【时间】在【地点】举行。活动将以【环节一】开始，随后是【环节二】。参加后你将能够【直接收获】。",
-   "meta": "讲事情：适用于邀请、介绍、答复、活动安排；没有活动的信不要用。",
-   "tips": "【核心信息】a campus lecture on Chinese culture / a charity sale / an online meeting；【时间】on Sunday, Dec 20th / at 3 p.m. next Friday；【地点】in the student activity center / online；【环节一】an opening ceremony / a keynote speech / a brief introduction；【环节二】a group discussion / a Q&A session / a workshop；【直接收获】learn about Chinese culture / improve communication skills / meet like-minded people."
+   "meta": "scheduled to take place 定于举行；at + 时间；at + 地点。",
+   "tips": "【核心信息】a campus lecture on Chinese culture / a charity sale / an online meeting；【时间】3 p.m. next Friday / on Sunday, Dec 20th；【地点】the student activity center / the library / online；【环节一/二】见下面的环节表；【直接收获】learn about Chinese culture / improve communication skills / meet like-minded people."
+  },
+  {
+   "id": "ns-p2-story-steps",
+   "cat": "ns",
+   "grp": "第二段 · 南山三分法",
+   "slot": "南山 · 第二段 讲事情 · 环节表",
+   "lvl": 2,
+   "en": "<table class='sltab'><colgroup><col style='width:55%'><col style='width:45%'></colgroup><thead><tr><th>环节</th><th>中文</th></tr></thead><tbody><tr><td class='p'>opening ceremony</td><td>开幕式</td></tr><tr><td class='p'>welcome address</td><td>欢迎辞</td></tr><tr><td class='p'>keynote speech</td><td>主题演讲</td></tr><tr><td class='p'>brief introduction</td><td>简要介绍</td></tr><tr><td class='p'>group discussion</td><td>分组讨论</td></tr><tr><td class='p'>workshop</td><td>工作坊</td></tr><tr><td class='p'>Q&A session</td><td>问答环节</td></tr><tr><td class='p'>campus tour</td><td>校园参观</td></tr><tr><td class='p'>exhibition tour</td><td>展览参观</td></tr><tr><td class='p'>performance</td><td>表演</td></tr><tr><td class='p'>hands-on session</td><td>动手环节</td></tr><tr><td class='p'>award presentation</td><td>颁奖</td></tr><tr><td class='p'>competition</td><td>比赛</td></tr><tr><td class='p'>networking session</td><td>交流环节</td></tr><tr><td class='p'>coffee break</td><td>茶歇</td></tr></tbody></table>",
+   "zh": "【环节一】和【环节二】从这张表里选两个。",
+   "meta": "按活动类型选：会议用 keynote speech / group discussion；展览用 exhibition tour / brief introduction；活动用 performance / competition / award presentation。"
   },
   {
    "id": "ns-p2-story-ext",
