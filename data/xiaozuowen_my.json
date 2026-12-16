@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": 22,
+  "version": 23,
   "updated": "2026-12-07",
   "exam": "2026-12-19",
   "source": "我的小作文模板（按 AI 归来 PDF 结构，逐句录入）",
@@ -28,6 +28,16 @@
    "zh": "具体来说，【核心信息】。【事项】定于【时间】在【地点】举行。活动将以【环节一】开始，随后是【环节二】。参加后你将能够【直接收获】。",
    "meta": "讲事情：适用于邀请、介绍、答复、活动安排；没有活动的信不要用。",
    "tips": "【核心信息】a campus lecture on Chinese culture / a charity sale / an online meeting；【时间】on Sunday, Dec 20th / at 3 p.m. next Friday；【地点】in the student activity center / online；【环节一】an opening ceremony / a keynote speech / a brief introduction；【环节二】a group discussion / a Q&A session / a workshop；【直接收获】learn about Chinese culture / improve communication skills / meet like-minded people."
+  },
+  {
+   "id": "ns-p2-story-ext",
+   "cat": "ns",
+   "grp": "第二段 · 南山三分法",
+   "slot": "南山 · 第二段 讲事情 · 扩写句（可选）",
+   "lvl": 2,
+   "en": "<table class='sltab'><colgroup><col style='width:18%'><col style='width:52%'><col style='width:30%'></colgroup><thead><tr><th>扩写方向</th><th>句子</th><th>中文</th></tr></thead><tbody><tr><td class='k'>内容细节</td><td class='p'>The 【活动】 will feature 【具体内容】, such as 【例子】.</td><td>活动将包含……，例如……</td></tr><tr><td class='k'>时长</td><td class='p'>The event is expected to last about 【时长】.</td><td>活动预计持续……</td></tr><tr><td class='k'>见面安排</td><td class='p'>We can meet at 【地点】 at 【时间】.</td><td>我们可以在【地点】【时间】见面。</td></tr><tr><td class='k'>参与方式</td><td class='p'>Please let me know if you can make it. / Please sign up by 【日期】.</td><td>请告诉我你能否参加 / 请在【日期】前报名。</td></tr><tr><td class='k'>意义</td><td class='p'>It provides an opportunity to 【收获】 firsthand.</td><td>它提供了亲身体验【收获】的机会。</td></tr></tbody></table>",
+   "zh": "讲事情觉得太短时，从这五句里加一句；不要全加。",
+   "meta": "只加一句：优先内容细节或见面安排；100 词以内不要加两句以上。"
   },
   {
    "id": "ns-p2-view-rec",
