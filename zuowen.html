@@ -152,7 +152,8 @@
   </div>
   <div class="tabs" id="tabs">
     <button data-mode="da" class="on">大作文</button>
-    <button data-mode="xiao">小作文</button>
+    <button data-mode="xiao">小作文 · 南山</button>
+    <button data-mode="xiaoOld">小作文 · 旧版</button>
   </div>
   <div class="chips">
     <span class="chip" id="cd"></span>
@@ -164,6 +165,8 @@
   <div class="foot" id="foot-da">大作文 v11.0 · 40/85/60 重排 ｜ 12-10 新增第7句例子 + 第三段第8–12句 ｜ 数据:data/zuowen_my.json(35句·200词版)</div>
   <div class="tipbox" id="tip-xiao" style="display:none"><b>用法</b>:南山小作文精简模板。第一段：背景 + 目的；第二段三选一（讲事情 / 讲观点 / 解决问题）；第三段：态度或感谢 + 期待回信。共 10 张卡，每个【】的词表在卡片 tips 里；看中文→<b>遮住默写英文</b>→点卡核对，支持「逐句过卡」。数据:data/xiaozuowen_my.json。</div>
   <div class="foot" id="foot-xiao" style="display:none">小作文 v2.3 · 南山精简模板 ｜ 10 张卡 ｜ 数据:data/xiaozuowen_my.json</div>
+  <div class="tipbox" id="tip-old" style="display:none"><b>用法</b>:旧版小作文（AI 归来体系）50 张卡。第一段：背景/自我介绍 + 目的；第二段：To begin with / In addition / Finally；第三段：情感 + 期待；另有通知与工具表。看中文→<b>遮住默写英文</b>→点卡核对，支持「逐句过卡」。数据:data/xiaozuowen_old.json。</div>
+  <div class="foot" id="foot-old" style="display:none">小作文 · 旧版 v1.1 ｜ 50 张卡 ｜ 数据:data/xiaozuowen_old.json</div>
 </div>
 
 <script>
@@ -226,6 +229,12 @@ const SECS_XIAO = [
   { tag:'P1', name:'第一段 · 背景 + 目的', pres:['第一段'], desc:'南山第一段：背景 + 目的；回复信可在句首加 Thanks for your email.' },
   { tag:'P2', name:'第二段 · 三选一（讲事情 / 讲观点 / 解决问题）', pres:['第二段'], desc:'南山第二段：讲事情（邀请/介绍/答复）、讲观点（推荐/建议/申请）、解决问题（道歉/投诉/求助）。' },
   { tag:'P3', name:'第三段 · 态度/感谢 + 期待回信', pres:['第三段'], desc:'南山第三段：选一个态度/感谢，再选一个结尾。' },
+];
+const SECS_XIAO_OLD = [
+  { tag:'P1', name:'第一段 · 背景/自我介绍 + 目的', pres:['第一段'], desc:'旧版第一段：两句。回信先用感谢 + 点题，再写 I am writing to；主动信先自我介绍，再写目的。' },
+  { tag:'P2', name:'第二段 · 三个要点', pres:['第二段'], desc:'旧版第二段：固定三句 To begin with / In addition / Finally。按题型填活动信息、目的、参与对象、流程、奖励或好处。' },
+  { tag:'P3', name:'第三段 · 情感 + 期待', pres:['第三段'], desc:'旧版第三段：四类情感各一句（感谢/歉意/致敬/问好），每篇选一句；再加一句期待回信。' },
+  { tag:'格式', name:'通知 / 纪要', pres:['通知'], desc:'旧版通知：Notice + 概况 + 目的 + 3 点 + 报名 + 署名/日期。' },
 ];
 let SECS = SECS_DA;
 
@@ -332,8 +341,10 @@ function applyMode(m){
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
   $('#tip-da').style.display = m === 'da' ? '' : 'none';
   $('#tip-xiao').style.display = m === 'xiao' ? '' : 'none';
+  $('#tip-old').style.display = m === 'xiaoOld' ? '' : 'none';
   $('#foot-da').style.display = m === 'da' ? '' : 'none';
   $('#foot-xiao').style.display = m === 'xiao' ? '' : 'none';
+  $('#foot-old').style.display = m === 'xiaoOld' ? '' : 'none';
   render();
 }
 
@@ -351,7 +362,8 @@ async function loadSet(key, url){
   if (!d || !Array.isArray(d.sents) || !d.meta) throw new Error('bad data');
   d.smap = {};
   d.sents.forEach(s => d.smap[s.id] = s);
-  SETS[key] = { data: d, meta: d.meta, secs: key === 'da' ? SECS_DA : SECS_XIAO };
+  const secs = key === 'da' ? SECS_DA : (key === 'xiao' ? SECS_XIAO : SECS_XIAO_OLD);
+  SETS[key] = { data: d, meta: d.meta, secs };
 }
 
 async function init(){
@@ -366,12 +378,18 @@ async function init(){
   } catch(e){
     SETS.xiao = { data: { meta: { exam: '2026-12-19' }, sents: [], smap: {} }, meta: { exam: '2026-12-19' }, secs: SECS_XIAO };
   }
-  const start = location.hash === '#xiao' ? 'xiao' : 'da';
+  try {
+    await loadSet('xiaoOld', 'data/xiaozuowen_old.json');
+  } catch(e){
+    SETS.xiaoOld = { data: { meta: { exam: '2026-12-19' }, sents: [], smap: {} }, meta: { exam: '2026-12-19' }, secs: SECS_XIAO_OLD };
+  }
+  const start = location.hash === '#xiao' ? 'xiao' : (location.hash === '#xiao-old' ? 'xiaoOld' : 'da');
   applyMode(start);
   document.querySelectorAll('#tabs button').forEach(b =>
     b.addEventListener('click', () => {
       const m = b.dataset.mode;
-      try { history.replaceState(null, '', m === 'xiao' ? '#xiao' : '#da'); } catch(e) {}
+      const hash = m === 'xiao' ? '#xiao' : (m === 'xiaoOld' ? '#xiao-old' : '#da');
+      try { history.replaceState(null, '', hash); } catch(e) {}
       applyMode(m);
     }));
 }
