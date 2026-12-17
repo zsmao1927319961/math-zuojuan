@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="27考研政治肖四第一套提炼背诵：马原2题、新思想2题、史纲2题，看关键词回答题骨架。">
+<meta name="theme-color" content="#faf8f4">
+<title>肖四第一套 · 提炼背诵 | 组题网</title>
+<script src="gate.js"></script>
+<style>
+  :root{
+    --bg:#faf8f4; --ink:#202938; --muted:#6c7483; --line:#e7e1d6;
+    --card:#fff; --red:#b5483d; --gold:#a66a12; --green:#1d7658;
+    --ma:#b45309; --ma-bg:#fff3df; --xs:#b33833; --xs-bg:#fdecea;
+    --sg:#2458a6; --sg-bg:#eef4ff;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:26px 18px 64px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+  .back{display:inline-flex;align-items:center;gap:5px;text-decoration:none;font-size:13px;color:#5b6474;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px}
+  .back:hover{border-color:#cfc7b8;color:#2b3a67}
+  .hero{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 26px 22px;box-shadow:0 2px 12px rgba(35,45,60,.04)}
+  .kicker{font-size:12px;letter-spacing:.16em;color:var(--red);font-weight:800;text-transform:uppercase}
+  h1{font-size:clamp(27px,4vw,38px);line-height:1.25;margin:8px 0 10px;letter-spacing:.01em}
+  .lead{margin:0;color:#566075;max-width:780px;font-size:15.5px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .chip{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:#586174;background:#fbfaf7}
+  .chip b{color:var(--ink)}
+  .scope{margin-top:14px;font-size:13px;color:#7d6d54;background:#fff9ec;border:1px solid #f0e1c4;border-radius:12px;padding:8px 12px}
+  .how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 0}
+  .how div{background:#f8f6f1;border:1px solid #eee9df;border-radius:12px;padding:10px 12px;font-size:13px;color:#626b79}
+  .how b{display:block;color:var(--ink);margin-bottom:2px}
+  .toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:22px 0 12px}
+  .filters{display:flex;flex-wrap:wrap;gap:8px}
+  .btn{appearance:none;border:1px solid var(--line);background:#fff;color:#566075;border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;cursor:pointer}
+  .btn:hover{border-color:#cfc7b8}
+  .btn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .btn.ghost{background:transparent}
+  .progress{font-size:13px;color:#5f6878;display:flex;align-items:center;gap:8px}
+  .progress b{color:var(--red)}
+  .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .qcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 19px 16px;box-shadow:0 2px 8px rgba(30,40,60,.03);display:flex;flex-direction:column}
+  .qtop{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .pill{font-size:12px;font-weight:800;border-radius:999px;padding:4px 10px;white-space:nowrap}
+  .pill.ma{color:var(--ma);background:var(--ma-bg)}
+  .pill.xs{color:var(--xs);background:var(--xs-bg)}
+  .pill.sg{color:var(--sg);background:var(--sg-bg)}
+  .done-btn{border:1px solid var(--line);background:#fff;color:#6b7280;border-radius:999px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer}
+  .done-btn.done{background:#eaf7f1;border-color:#bfe2d1;color:var(--green);font-weight:700}
+  h3{font-size:19px;line-height:1.42;margin:11px 0 6px}
+  .prompt{margin:0;color:#737b88;font-size:13px;line-height:1.65}
+  .trigger{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+  .trigger span{font-size:12px;background:#f7f4ef;border:1px solid #ece5da;border-radius:7px;padding:3px 7px;color:#6e6250}
+  .one{margin:13px 0 0;background:#fbf7ef;border-left:3px solid #d8a45b;border-radius:0 10px 10px 0;padding:9px 11px;font-size:14px;color:#4f4432}
+  .one b{display:block;font-size:11px;letter-spacing:.08em;color:#9b6b27;margin-bottom:1px}
+  .points{margin:12px 0 0;padding:0 0 0 19px;color:#3f4958;font-size:14px}
+  .points li{margin:5px 0}
+  details.full{margin-top:12px;border-top:1px dashed #e8e0d5;padding-top:10px}
+  details.full summary{cursor:pointer;font-size:12.5px;color:#677084;font-weight:700;outline:none}
+  details.full p{margin:8px 0 0;font-size:13.5px;line-height:1.72;color:#4f5968}
+  .reciting .points, .reciting details.full{filter:blur(6px);pointer-events:none;user-select:none}
+  .empty{grid-column:1/-1;text-align:center;color:#7d8591;padding:32px;border:1px dashed var(--line);border-radius:14px}
+  .foot{margin-top:30px;color:#8a8f9b;font-size:12px;line-height:1.8}
+  .foot a{color:#66728a}
+  .totop{position:fixed;right:18px;bottom:18px;border:1px solid var(--line);background:#fff;color:#566075;border-radius:50%;width:38px;height:38px;font-size:18px;cursor:pointer;box-shadow:0 3px 10px rgba(30,40,60,.08)}
+  @media (max-width:760px){
+    .wrap{padding-top:16px}
+    .hero{padding:20px 17px 17px;border-radius:18px}
+    .how{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr}
+    .top{align-items:flex-start;flex-wrap:wrap}
+  }
+  @media print{.toolbar,.totop,.back{display:none}.qcard{break-inside:avoid;box-shadow:none}.wrap{max-width:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="back" href="index.html">← 返回组题网</a>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="back" href="fenxi/index.html">肖四全量带背 →</a>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="kicker">27 考研政治 · 肖四第一套</div>
+    <h1>第一套 · 提炼背诵</h1>
+    <p class="lead">只提炼第一套：<b>马原 2 题 + 新思想 2 题 + 史纲 2 题</b>。每张卡都是：看到关键词 → 说出一句话骨架 → 回忆关键词链 → 展开对答案。</p>
+    <div class="meta">
+      <span class="chip"><b>6</b> 个小题</span>
+      <span class="chip">马原 / 新思想 / 史纲</span>
+      <span class="chip">关键词优先</span>
+      <span class="chip">进度存在本机</span>
+    </div>
+    <div class="scope"><b>资料范围：</b>按你提供的《27考研肖四马原分析题带背（手写课件）》《27肖四新思想分析题带背（无笔记）》《27肖四史纲分析题带背（无笔记版）》提炼；马原按第一套两小问选配对应原理。思修、当代资料未提供，暂未收入。</div>
+    <div class="how">
+      <div><b>① 先看触发词</b>材料里出现这些词，就调用这张卡。</div>
+      <div><b>② 背骨架</b>一句话说出答题方向，再回忆 3–4 个采分点。</div>
+      <div><b>③ 再对答案</b>展开完整答案，只补自己没说出的关键词。</div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="filters" id="filters" aria-label="按科目筛选">
+      <button class="btn on" data-filter="全部">全部 6</button>
+      <button class="btn" data-filter="马原">马原 2</button>
+      <button class="btn" data-filter="新思想">新思想 2</button>
+      <button class="btn" data-filter="史纲">史纲 2</button>
+    </div>
+    <div class="progress">
+      <span>已背 <b id="doneCount">0</b> / <span id="totalCount">6</span></span>
+      <button class="btn ghost" id="modeBtn" type="button">遮住关键词链</button>
+    </div>
+  </div>
+
+  <main id="cards" class="cards" aria-live="polite"></main>
+
+  <footer class="foot">
+    <p>用法：先看触发词和一句话骨架；关键词链与完整答案用于核对。<b>遮住关键词链</b>后可试着一口气说出来，再取消遮住对答案。</p>
+    <p>来源：肖四第一套带背资料提炼。全量带背（马原知识板块 + 新思想 + 史纲）见 <a href="fenxi/index.html">fenxi/index.html</a>。</p>
+  </footer>
+</div>
+<button class="totop" id="totop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+const DATA = [
+  {
+    id:"ma1", subject:"马原", code:"马原 · (1)", cls:"ma", tag:"辩证法 · 矛盾观",
+    title:"义乌经验：为什么不能照搬“具体做法”？",
+    prompt:"为什么说学习义乌发展经验主要不在于学习义乌的一些“具体做法和独特之处”，而是要宜粮则粮、宜农则农、宜工则工、宜商则商，“探索走出符合各自实际的高质量发展之路”？",
+    triggers:["因地制宜","宜粮则粮 / 宜工则工","各自实际","不照搬具体做法"],
+    skeleton:"矛盾的普遍性与特殊性：共性寓于个性，具体问题具体分析，不照搬照抄。",
+    points:[
+      "总：矛盾既具有普遍性，又具有特殊性，是二者的辩证统一。",
+      "普遍性＝共性：矛盾无处不在、无时不有。",
+      "特殊性＝个性：不同事物、不同阶段各有特点；特殊性决定事物性质。",
+      "关系：共性寓于个性之中，个性离不开共性。",
+      "方法论：具体问题具体分析，因地制宜，把一般规律同本地实际结合，走符合实际的发展之路。"
+    ],
+    full:"① 事物的矛盾既具有普遍性，又具有特殊性，是二者的辩证统一。② 矛盾的普遍性即共性，矛盾的特殊性即个性；共性寓于个性之中，个性离不开共性。只有具体分析矛盾的特殊性，才能认清事物的本质和发展规律。③ 因此，学习义乌经验不能照搬具体做法，而要坚持具体问题具体分析，因地制宜、宜粮则粮，把一般规律同本地实际结合起来，走符合各自实际的高质量发展之路。"
+  },
+  {
+    id:"ma2", subject:"马原", code:"马原 · (2)", cls:"ma", tag:"系统思维 + 群众史观",
+    title:"“从全局谋划一域”与“尊重群众首创精神”",
+    prompt:"“从全局谋划一域”，“尊重群众首创精神”对我们有何启示？",
+    triggers:["从全局谋划一域","牵一发而动全身","系统思维","群众首创精神"],
+    skeleton:"全局看联系 → 系统思维；发展靠人民 → 群众史观。",
+    points:[
+      "联系具有普遍性：要用系统观念、系统思维，把事物放在普遍联系的系统中把握。",
+      "从全局谋划一域：统筹全局与局部，把顶层设计与基层探索结合起来。",
+      "人民群众是历史发展的决定力量，是物质财富、精神财富的创造者，是社会变革的决定力量。",
+      "方法论：坚持群众路线，虚心向群众学习，尊重群众首创精神。"
+    ],
+    full:"① 事物联系具有普遍性。要坚持系统观念，用普遍联系的、全面系统的观点观察事物，把全局与一域统一起来，统筹谋划。② 人民群众是社会物质财富、精神财富的创造者，是社会变革的决定力量。必须坚持群众路线，尊重人民首创精神，虚心向群众学习，把顶层设计与基层探索结合起来。"
+  },
+  {
+    id:"xs1", subject:"新思想", code:"新思想 · (1)", cls:"xs", tag:"全面从严治党 · 重要性紧迫性",
+    title:"全面从严治党为什么“很有必要、正当其时”？",
+    prompt:"如何理解“研究持之以恒推进全面从严治党问题，很有必要，也正当其时”？（或：分析持之以恒推进全面从严治党的重要性紧迫性。）",
+    triggers:["全面从严治党","必要性 / 重要性 / 紧迫性","为什么"],
+    skeleton:"任务变难 → 能力不够 → 三个必然要求。",
+    points:[
+      "总：党的建设事关党的前途命运、党和国家事业兴衰成败。",
+      "任务变难：世情国情党情深刻变化；维护主权安全发展利益、推动改革发展维护稳定、保持先进性纯洁性三大任务更艰巨。",
+      "能力不够：对执政能力、领导水平、队伍素质、拒腐防变带来重大挑战。",
+      "三个必然要求：①保持先进性纯洁性、巩固长期执政地位；②巩固全党团结统一、党心军心民心凝聚的良好政治局面；③实现党的历史使命、推动党和国家事业行稳致远。"
+    ],
+    full:"党的建设事关党的前途命运、党和国家事业兴衰成败。随着世情国情党情发生深刻变化，全面从严治党也面临许多新情况新问题：维护国家主权、安全、发展利益任务更加艰巨；推动改革发展、维护社会和谐稳定任务更加艰巨；保持党的先进性和纯洁性任务更加艰巨。这些新情况新问题，对党的执政能力、领导水平、队伍素质、拒腐防变带来重大挑战。持之以恒推进全面从严治党，是保持党的先进性和纯洁性、巩固党的长期执政地位的必然要求；是巩固和发展全党高度团结统一、党心军心民心高度凝聚良好政治局面的必然要求；是实现党的历史使命、推动党和国家事业行稳致远的必然要求。"
+  },
+  {
+    id:"xs2", subject:"新思想", code:"新思想 · (2)", cls:"xs", tag:"全面从严治党 · 使命任务",
+    title:"全面从严治党为什么必须“坚持服务使命任务”？",
+    prompt:"持之以恒推进全面从严治党，为什么要“坚持服务使命任务”？",
+    triggers:["全面从严治党","使命任务 / 民族复兴 / 强国建设","为了什么 / 为了谁"],
+    skeleton:"初心使命 → 历史原则 → 围绕中心、服务大局 → 管党治党越有效，保障越有力。",
+    points:[
+      "源头：党的初心使命是为中国人民谋幸福、为中华民族谋复兴。",
+      "历史：服从服务党和国家事业发展，是党的建设的重要原则。",
+      "现在：着眼新时代新征程党的使命任务，各项部署围绕中心、服务大局；把握管党治党、兴党强党同强国建设、民族复兴的内在联系。",
+      "结论：管党治党越有效，经济社会发展的保障就越有力。"
+    ],
+    full:"中国共产党一经诞生，就把为中国人民谋幸福、为中华民族谋复兴确立为自己的初心使命。服从服务于党和国家事业发展，历来是党的建设的重要原则。持之以恒推进全面从严治党，必须坚持不忘初心、牢记使命，着眼于实现新时代新征程党的使命任务，注重把握管党治党、兴党强党和强国建设、民族复兴的内在联系，谋划提出各项政策举措都紧扣党和国家事业发展需要，确保持之以恒推进全面从严治党各方面部署都围绕中心、服务大局。新征程上，管党治党越有效，经济社会发展的保障就越有力。"
+  },
+  {
+    id:"sg1", subject:"史纲", code:"史纲 · (1)", cls:"sg", tag:"长征 · 马克思主义中国化",
+    title:"长征为什么能“翻越教条主义思想障碍”？",
+    prompt:"如何理解“长征走过的道路，不仅翻越了千山万水，而且翻越了把马克思主义当做一成不变的教条的错误思想障碍”？",
+    triggers:["长征","马克思主义中国化","教条主义","遵义会议"],
+    skeleton:"反面教训 → 遵义会议 / 正面实践 → 毛泽东思想 / 第一次飞跃 → 必须同具体实际结合。",
+    points:[
+      "反面教训：“左”倾教条主义错误导致第五次反“围剿”失败、长征初期受挫。",
+      "正面实践：遵义会议开始确立以毛泽东为主要代表的马克思主义正确路线在党中央的领导地位，开启独立自主解决中国革命实际问题的新阶段；是转危为安的关键。",
+      "实践结果：初步形成毛泽东思想，实现马克思主义中国化第一次历史性飞跃；指导新民主主义革命胜利、建立新中国。",
+      "结论：马克思主义基本原理只有同中国具体实际紧密结合，才能解决中国问题、展现强大生命力。"
+    ],
+    full:"① 反面教训：“左”倾教条主义错误，致使红军第五次反“围剿”失败和红军长征初期受挫，给中国革命带来巨大损失和惨痛教训。② 正面实践：遵义会议开始确立以毛泽东为主要代表的马克思主义正确路线在党中央的领导地位，开启了我们党独立自主解决中国革命实际问题的新阶段。遵义会议和长征的胜利，极大地促进了党在政治上和思想上的成熟，是中国革命转危为安的关键。③ 实践结果：遵义会议后，我们党把马克思主义基本原理同本国具体实际结合，初步形成了毛泽东思想，实现了马克思主义中国化的第一次历史性飞跃。有了科学理论的指导，党带领人民夺取了新民主主义革命的胜利，建立了新中国。实践证明，马克思主义基本原理只有同中国具体实际紧密结合，才能解决中国的问题，才能展现出强大生命力。"
+  },
+  {
+    id:"sg2", subject:"史纲", code:"史纲 · (2)", cls:"sg", tag:"社会主要矛盾 · 中心任务",
+    title:"党如何随社会主要矛盾变化确立中心任务？",
+    prompt:"结合中国革命、建设、改革的历史，说明中国共产党如何“适应社会主要矛盾变化确立中心任务，制定和实施正确的路线方针政策，确保牢牢掌握事业发展的领导权和主动权”。",
+    triggers:["各历史时期的主要矛盾","党的路线方针政策","四个历史时期"],
+    skeleton:"四个时期 → 四种主要矛盾 → 四条路线/任务。",
+    points:[
+      "新民主主义革命时期：帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾 → 两大历史任务、反帝反封建民主革命纲领、农村包围城市、武装夺取政权、建立新中国。",
+      "社会主义革命和建设时期：人民对经济文化迅速发展的需要同经济文化不能满足人民需要的状况之间的矛盾 → 社会主义改造、社会主义制度、“四个现代化”。",
+      "改革开放和社会主义现代化建设新时期：人民日益增长的物质文化需要同落后的社会生产之间的矛盾 → “一个中心、两个基本点”的基本路线。",
+      "新时代：人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾 → 全面建成小康社会、分两步走全面建成社会主义现代化强国。"
+    ],
+    full:"① 新民主主义革命时期，面对帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾，党确定了两大历史任务，制定了反帝反封建的民主革命纲领，找到了农村包围城市、武装夺取政权的道路，夺取了新民主主义革命胜利，建立了新中国。② 社会主义革命和建设时期，我们党团结带领人民完成社会主义改造，建立了社会主义制度。面对人民对经济文化迅速发展的需要同当时经济文化不能满足人民需要的状况之间的矛盾，党提出了实现“四个现代化”的目标并开始全面建设社会主义。③ 改革开放和社会主义现代化建设新时期，面对人民日益增长的物质文化需要同落后的社会生产之间的矛盾，党制定了“一个中心、两个基本点”的基本路线。④ 进入新时代，面对人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾，我们先后提出全面建成小康社会和分两步走全面建成社会主义现代化强国的目标。"
+  }
+];
+
+const LS_PREFIX = "xiaosi1_";
+const state = { filter: "全部", reciting: false };
+const cardsEl = document.getElementById("cards");
+const doneCountEl = document.getElementById("doneCount");
+document.getElementById("totalCount").textContent = DATA.length;
+
+function isDone(id){ return localStorage.getItem(LS_PREFIX + id) === "1"; }
+function setDone(id, v){
+  if(v) localStorage.setItem(LS_PREFIX + id, "1");
+  else localStorage.removeItem(LS_PREFIX + id);
+}
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+function cardHTML(it){
+  const done = isDone(it.id);
+  return `<article class="qcard" data-id="${it.id}">
+    <div class="qtop">
+      <span class="pill ${it.cls}">${esc(it.code)}</span>
+      <button class="done-btn${done ? " done" : ""}" data-done="${it.id}" type="button">${done ? "已背 ✓" : "标记已背"}</button>
+    </div>
+    <h3>${esc(it.title)}</h3>
+    <p class="prompt">题干：${esc(it.prompt)}</p>
+    <div class="trigger"><span style="background:none;border:0;padding:0;color:#8a6b43">看到这些词：</span>${it.triggers.map(x => `<span>${esc(x)}</span>`).join("")}</div>
+    <div class="one"><b>一句话骨架</b>${esc(it.skeleton)}</div>
+    <ol class="points">${it.points.map(x => `<li>${esc(x)}</li>`).join("")}</ol>
+    <details class="full"><summary>展开完整答案</summary><p>${esc(it.full)}</p></details>
+  </article>`;
+}
+
+function updateProgress(){
+  const done = DATA.filter(it => isDone(it.id)).length;
+  doneCountEl.textContent = done;
+}
+
+function render(){
+  const list = DATA.filter(it => state.filter === "全部" || it.subject === state.filter);
+  cardsEl.classList.toggle("reciting", state.reciting);
+  cardsEl.innerHTML = list.length ? list.map(cardHTML).join("") : `<div class="empty">这一科暂无内容。</div>`;
+  document.querySelectorAll("#filters .btn").forEach(b => b.classList.toggle("on", b.dataset.filter === state.filter));
+  updateProgress();
+}
+
+document.getElementById("filters").addEventListener("click", e => {
+  const b = e.target.closest("button[data-filter]");
+  if(!b) return;
+  state.filter = b.dataset.filter;
+  render();
+});
+
+cardsEl.addEventListener("click", e => {
+  const b = e.target.closest("button[data-done]");
+  if(!b) return;
+  const id = b.dataset.done;
+  const next = !isDone(id);
+  setDone(id, next);
+  b.classList.toggle("done", next);
+  b.textContent = next ? "已背 ✓" : "标记已背";
+  updateProgress();
+});
+
+document.getElementById("modeBtn").addEventListener("click", () => {
+  state.reciting = !state.reciting;
+  cardsEl.classList.toggle("reciting", state.reciting);
+  document.getElementById("modeBtn").textContent = state.reciting ? "显示关键词链" : "遮住关键词链";
+});
+document.getElementById("totop").addEventListener("click", () => window.scrollTo({top:0, behavior:"smooth"}));
+
+render();
+</script>
+</body>
+</html>
